@@ -1537,7 +1537,9 @@ public class JLanguageTool {
       return result;
     }
 
-    for (int i = 0; i < texts.size(); i++) {
+    // if the check was cancelled during analysis, only the first sentences are analyzed
+    int sentenceCount = Math.min(analyzedSentences.size(), texts.size());
+    for (int i = 0; i < sentenceCount; i++) {
       String sentence = texts.get(i);
       result.add(new SentenceData(analyzedSentences.get(i), sentence, charCount, lineCount, columnCount));
 

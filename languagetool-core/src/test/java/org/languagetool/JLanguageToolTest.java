@@ -27,9 +27,11 @@ import org.languagetool.rules.patterns.PatternToken;
 
 import java.io.IOException;
 import java.util.*;
+import java.util.concurrent.atomic.AtomicInteger;
 
 import static org.hamcrest.CoreMatchers.is;
 import static org.hamcrest.MatcherAssert.assertThat;
+import static org.junit.Assert.assertTrue;
 
 public class JLanguageToolTest {
 
@@ -74,6 +76,20 @@ public class JLanguageToolTest {
     jLanguageTool.setCheckCancelledCallback(() -> false);
     List<RuleMatch> ruleMatches = jLanguageTool.check("This is my test.");
     assertThat(ruleMatches.size(), is(1));
+  }
+
+  @Test
+  public void testCheckCancelledBetweenSentences() throws IOException {
+    String text = "This is my test. This is my test. This is my test.";
+    // cancel at every possible point, so that sentence analysis is also interrupted halfway
+    for (int i = 0; i < 20; i++) {
+      int allowedCalls = i;
+      AtomicInteger calls = new AtomicInteger();
+      JLanguageTool jLanguageTool = new JLanguageTool(LANG);
+      jLanguageTool.setCheckCancelledCallback(() -> calls.getAndIncrement() >= allowedCalls);
+      List<RuleMatch> ruleMatches = jLanguageTool.check(text);
+      assertTrue(ruleMatches.size() <= 3);
+    }
   }
 
 }
