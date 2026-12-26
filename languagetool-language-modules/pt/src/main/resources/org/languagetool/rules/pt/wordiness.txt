@@ -76,9 +76,7 @@ até ao momento em que=até que
 até aos dias atuais=até à atualidade
 até o presente momento=até o momento
 ativo valioso=ativo
-ativo valioso=ativo
-ativos valioso=ativos
-ativos valioso=ativos
+ativos valiosos=ativos
 breve momento=instante
 cada incidente separado=cada incidente
 capacidade de adaptação à mudança=resiliência
@@ -126,7 +124,6 @@ de acordo com as=conforme as|segundo as|consoante as
 de acordo com o=conforme o|segundo o|consoante o
 de acordo com os=conforme os|segundo os|consoante os
 de ambas as partes=mútuo
-de forma a=para
 de quando em vez=de vez em quando
 de seguida=a seguir
 de tempos a tempos=ocasionalmente
@@ -433,17 +430,6 @@ caminhou para a frente=avançou
 andaram para a frente=avançaram
 caminharam para a frente=avançaram
 # AVANÇAR/RECUAR *END*
-#
-# CAPACIDADE(S)/ESTRATÉGIA(S) ATAQUE/DEFESA *START*
-capacidade de ataque=capacidade ofensiva
-capacidades de ataque=capacidades ofensivas
-capacidade de defesa=capacidade defensiva
-capacidades de defesa=capacidades defensivas
-estratégia de ataque=estratégia ofensiva
-estratégias de ataque=estratégias ofensivas
-estratégia de defesa=estratégia defensiva
-estratégias de defesa=estratégias defensivas
-# CAPACIDADE(S)/ESTRATÉGIA(S) ATAQUE/DEFESA *END*
 #
 # COMO É OBSERVADO NA(S)/NO(S) *START*
 como é observado na=observável na

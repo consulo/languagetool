@@ -71,12 +71,12 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
 <!ENTITY informal "abéculas?|ajavardar|anhar|anjinhos?|bacan[ao]s?|badalos?|baita|baixinh[ao]s?|balof[ao]s?|baril|barracadas?|batelada|baza|bazam|bazas|bazaste|bazei|bazámos|bazamos|beijoqueir[ao]s?|bejecas?|bezanas?|bichan[ao]s?|bichinh[ao]s?|biscates?|bitaites?|blablablá|boazonas?|bonz(ão|ões)|bófias?|bonzudos?|bora|bués?|cadê|calhamaços?|camandros?|camisinhas?|caraças|carago|caramba|carangos?|carradas?|casinhas?|casórios?|caxamolas?|certinh[ao]s?|chaval[ao]s?|chilindrós?|cocó|coisar|copião|cornear|cum|cuscar|cusc[ao]s?|cuzinhos?|danad[ao]s?|drunfos?|encrencas?|engonhanço|engonhar|epa|esbardalhar|estrambótic[ao]s?|estrilho|fartazanas?|festarolas?|fezadas?|fixes|fixolas|fofinh[ao]s?|fónix|gabarolas?|gaj[ao]s?|garinas?|gatunar|gentinhas?|gosmas?|guit[ao]|gunas?|janad[ao]s?|javardices?|jolas?|larachas?|lavadinh[ao]s?|lelés?|mãezinhas?|malta|mamalhud[ao]s?|mamocas?|man[ao]s?|marad[ao]s?|maralhas?|marimbar|milhent[ao]s?|moinas?|motoqueir[ao]s?|népias?|oi|olhómetros?|paizinhos?|papão|papo|passarocas?|peid[ao]s?|peidar|petiza?|piegas|porra|porrada|porre|porreiros?|poucochinhos?|prenhas?|putos?|quecas?|queridinh[ao]s?|rabiosques?|rapaziadas?|tabefes?|tadinh[ao]s?|tanas|topar|trampas?|transar|traques?|tretas?|trouxas?|vaquinhas?|velhot[ae]s?|vó|vô|xi|xixi|zilh(ão|ões)">
 
 <!-- Estrangeirismos específicos pt_PT - the rule also tests with adding a "s" (plural) at the end of each word -->
-<!ENTITY barbarismos "abat-jour|accelerando|affair|afición|aficiones|aftershave|agitato|airbag|alibi|allegretto|allegro|amabile|anorak|anti-dumping|apfelstrudel|backup|badine|bavaroise|beagle|bip|blague|blister|boate|breakdance|brie|cache-sexe|calzone|camber|campus|caniche|cantabile|cantata|carpaccio|chaise-longue|charleston|chartreuse|cheddar|clarke|clear|clearance|cloisonné|coloratura|continuum|cookie|cordon-bleu|corpus|corpora|crawler|crevasse|croissant|cumbia|datcha|deficit|design|designer|doping|doppler|drive|duce|duplex|ecstasy|ensalada|ensemble|entente|evasé|fait-divers|fanfreluche|fatwa|fax|fermata|flamenco|flash|flashes|fondue|forint|fox|freeware|fugato|funk|gay|glamour|glide|gospel|gouda|grunge|guaracha|habanera|habitat|habitus|herder|hip-hop|hippie|hoax|hoaxes|homo|horseball|hype|ibidem|id|impedimenta|in-octavo|influenza|interferon|jamboree|jazz|joint-venture|junkie|kamikaze|karaoke|karting|kasba|ketchup|kina|kitchenette|kuna|kwacha|kwanza|lamé|larghetto|leasing|legato|lingerie|locus|maestoso|majorette|mambo|manager|maquis|marines|marketing|maser|matrioska|miserere|mister|modem|moderato|modus|mohair|muesli|mvdol|napalm|necessaire|net|new-age|noir|nomenklatura|nuance|nylon|offshore|opus|origami|ossobuco|ouguiya|paanga|pahoehoe|paparazzo|paparazzi|patchouli|pecorino|pence|perestroika|petit-suisse|pianoforte|pickle|piercing|pilé|pince-nez|pinscher|playboy|poche|pogrom|poodle|pop|posteriori|pot-pourri|priori|prise|promenade|punk|putter|puzzle|quantum|quark|quiche|ralenti|rallentando|rave|ready-made|reggae|rep|reprise|rickettsia|rinforzando|ritardando|rocaille|rodeo|rookie|rubato|régie|réveillon|sample|sashimi|scherzando|scherzo|scone|set|setter|sexy|sfogato|sforzando|shar-pei|shareware|shiatsu|shopping|sic|sidecar|single|skate|slalom|smorzando|socialite|sottovoce|soul|spa|spin|spray|sprue|staccato|stand|stock|stop|stress|stripper|superstar|surf|sushi|tai-chi|tandem|tavolatura|techno|telex|terylene|ticket|timeshare|tiramisu|tofu|toner|top|tori|trailer|tremolo|trial|triplex|tsunami|tutilimúndi|tutti|tutu|vaudeville|vernissage|vibrato|vintage|vitae|vitrine|vivace|volte-face|waffle|web|yang|yeti|yin|yuppie">
+<!ENTITY barbarismos "abat-jour|accelerando|affair|afición|aficiones|aftershave|agitato|airbag|alibi|allegretto|allegro|amabile|anorak|anti-dumping|apfelstrudel|backup|badine|bavaroise|beagle|bip|blague|blister|boate|breakdance|brie|cache-sexe|calzone|camber|campus|caniche|cantabile|cantata|carpaccio|chaise-longue|charleston|chartreuse|cheddar|clarke|clear|clearance|cloisonné|coloratura|continuum|cookie|cordon-bleu|corpus|corpora|crawler|crevasse|croissant|cumbia|datcha|deficit|design|designer|doping|doppler|drive|duce|duplex|ecstasy|ensalada|ensemble|entente|evasé|fait-divers|fanfreluche|fatwa|fax|fermata|flagship|flamenco|flash|flashes|fondue|forint|fox|freeware|fugato|funk|gay|glamour|glide|gospel|gouda|grunge|guaracha|habanera|habitat|habitus|herder|hip-hop|hippie|hoax|hoaxes|homo|horseball|hype|ibidem|id|impedimenta|in-octavo|influenza|interferon|jamboree|jazz|joint-venture|junkie|kamikaze|karaoke|karting|kasba|ketchup|kina|kitchenette|kuna|kwacha|kwanza|lamé|larghetto|leasing|legato|lingerie|locus|maestoso|majorette|mambo|manager|maquis|marines|marketing|maser|matrioska|miserere|mister|modem|moderato|modus|mohair|muesli|mvdol|napalm|necessaire|net|new-age|noir|nomenklatura|nuance|nylon|offshore|opus|origami|ossobuco|ouguiya|paanga|pahoehoe|paparazzo|paparazzi|patchouli|pecorino|pence|perestroika|petit-suisse|pianoforte|pickle|piercing|pilé|pince-nez|pinscher|playboy|poche|pogrom|poodle|pop|posteriori|pot-pourri|priori|prise|promenade|punk|putter|puzzle|quantum|quark|quiche|ralenti|rallentando|rave|ready-made|reggae|rep|reprise|rickettsia|rinforzando|ritardando|rocaille|rodeo|rookie|rubato|régie|réveillon|sample|sashimi|scherzando|scherzo|scone|set|setter|sexy|sfogato|sforzando|shar-pei|shareware|shiatsu|shopping|sic|sidecar|single|skate|slalom|smorzando|socialite|sottovoce|soul|spa|spin|spray|sprue|staccato|stand|stock|stop|stress|stripper|superstar|surf|sushi|tai-chi|tandem|tavolatura|techno|telex|terylene|ticket|timeshare|tiramisu|tofu|toner|top|tori|trailer|tremolo|trial|triplex|tsunami|tutilimúndi|tutti|tutu|vaudeville|vernissage|vibrato|vintage|vitae|vitrine|vivace|volte-face|waffle|web|yang|yeti|yin|yuppie">
 <!ENTITY barbarismos_rev2 "abstract|antitrust|apartheid|app|applet|aquaplaning|atelier|avant-garde|awareness|baby-doll|back-end|back-up|backbone|backdoor|backend|background|backstage|baconburger|badge|badminton|ballet|banner|barbecue|barman|benchmark|benchmarking|best-seller|bestseller|big-bang|bitcoin|bitmap|blackout|blazer|blitzkrieg|blockbuster|blockchain|blog|blogger|blueprint|body-building|bodyboard|bodyboarder|bogie|boid|bold|boom|boost|bot|botnet|bottom-up|bouncer|bowling|box-office|brainstorm|brainstorming|breakdown|briefing|broker|browser|brunch|budget|buffer|bug|build|bullying|bunkai|burnout|byte|cache|cameraman|camping|cappuccino|carjacking|case-study|cash|cash-flow|casting|catering|cent|chairman|chat|chatbot|check-in|check-up|checkbox|checkboxes|checkout|checkpoint|chip|chipset|clipboard|close-up|cloud|cluster|cockpit|commodity|commodities|contactless|cookie-cutter|copyright|copywriter|cover-up|cowboy|cracker|cracking|crash|crimeware|cross-country|crowdfunding|crowdsourcing|cyberbullying|cyberspace|cyborg|darknet|dashboard|dataset|deadline|dealer|debug|debugging|deepfake|default|déjà-vu|delivery|desktop|developer|dildo|display|dojo|downgrade|download|downtime|draft|driver|drone|drugstore|dumping|e-book|e-bullying|e-commerce|e-learning|e-mail|e-manual|e-newsletter|e-reader|e-zine|editing|emoticon|endpoint|entertainment|expertise|exploit|extranet|eyeliner|factoring|fair-play|fan|fanzine|feedback|feeder|flat|flyer|footprint|forward|forwarding|führer|gaming|gangbang|geek|goal|guest|hack|hacker|hacking|hardware|hit|homebanking|homepage|honeynet|honeypot|idem|idle|input|kit|know-how|lag|laser|layer|legacy|lob|login|loop|lossless|mailbombing|marketeer|milkshake|mindset|nerd|netiquette|networking|newsgroup|off-label|offline|offside|on-label|on-line|online|output|overbooking|overflow|palmier|paper|patch|patches|peer|player|ransomware|reboot|reggaeton|restart|roadmap|royalty|royalties|screenshot|scroll|shell|show|slogan|smartphone|snob|socket|software|spam|spammer|sprite|stalking|standard|stealth|step|streaming|string|strogonoff|suspense|swarm|tablet|tagging|task-force|telemarketing|threshold|time-sharing|tip|toolkit|topless|trigger|troll|tweeter|underscore|update|upgrade|uptime|user|wannabe|wargame|webpage|western|wiki|wireless|woofer">
 <!ENTITY barbarismos_rev3 "feeling|ferry|fingerprint|firewall|firmware|fitness|flag|flashback|flirt|flood|flop|follow-up|forecast|framework|freelance|freelancer|front-end|frontend|full-time|futon|gadget|gangster|gap|gateway|gentleman|geocacher|geocaching|ghetto|goal-average|goodwill|hall|hamburger|handicap|handling|happening|hard-core|hash|heavy-metal|high-tech|hijacking|hobby|holding|hooligan|hotspot|hoverboard|hovercraft|ice-cream|iceberg|impeachment|import-export|indoor|infotainment|input-output|insight|interface|intranet|jam-session|jeans|jet-lag|jet-set|jetpack|jingle|job|jockey|jogging|joystick|jukebox|kabuki|karaté|kart|kayak|kernel|kickboxing|kilim|kimono|kitsch|kiwi|knock-out|knowing-doing|kung-fu|laptop|layout|lead|leader|like|link|lobby|lockout|log|look|lounge|low-profile|mail|mailing|mainframe|mainstream|management|marketplace|master|master-slave|match|meeting|merchandising|middleware|motherboard|motocross|mouse|network|newsletter|non-stop|nude|office-boy|offset|ombudsman|open-source|outdoor|outlier|outsider|outsourcing|overclocking|pacemaker|package|paintball|palmtop|parking|part-time|password|patchwork|payload|pedigree|peer-to-peer|penalty|phisher|pick-up|pickpocket|picnic|pidgin|pin-up|pipeline|pixel|playback|playlist|playmaker|plug-in|plugin|podcast|pool|pop-up|portfolio|preprint|preview|prompt|proxy|pub|publisher|pullover|putsch|rafting|raid|rally|ranking|rap|rating|ratio|realpolitik|remake|replay|resort|review|riff|ring|roadshow|roaming|rock|router|rugby|runtime|sampler|scam|scammer|scan|scanner|score|script|self-service|serial-killer|server|set-point|show-off|showbiz|sitcom|site|sketch|skipper|smiley|sniffer|sniper|snowboard|spoof|spoofing|spread|spyware|staff|standby|start-up|startup|stick|storyboard|striptease|subwoofer|sudoku|survey|sweater|sweatshirt|swing|takeaway|takeover|talk-show|target|tatami|tattoo|team|teenager|thriller|tie-break|timer|timing|toast|token|top-down|tracking|trackpad|training|trojan|twist|underground|underwear|unisex|up-to-date|upload|videogame|voice-mail|voucher|voyeur|walkie-talkie|warm-up|webcam|webinar|webmail|webmaster|weekend|whalewatching|windsurf|winner|wok|workaholic|workflow|workshop|worm|yes-man|zapping|zeitgeist|zen|zip|zombie|zoom">
 
 <!-- Termos depreciativos específicos pt_PT - the rule uses inflected='yes' to get all forms -->
-<!ENTITY depreciativo_pt_pt "alarve|alarvezinho|aldrabão|aldrabãozinho|badalhoco|badalhocozinho|badameco|badamecozinho|baianada|baianadinha|bandalho|bandalhozinho|bêbadinho|bêbado|beleguim|betinho|bimbalhada|bimbalhadinha|bimbinho|bimbo|bocó|bocozinho|bosta|bostinha|brasuca|brasuquinha|brega|breguinha|bumbinho|bumbo|cabrão|cabrãozinho|cafajeste|caguinchas|caguinchinhas|calão|calãozinho|campónio|campóniozinho|caralhão|caralhãozinho|chacha|chachinha|charlatão|chico-espertinho|chico-esperto|china|chininha|chinoca|chinocinha|choninhas|chulo|chunga|chungaria|chunguice|chupista|ciganada|ciganagem|coirão|coninhas|crápula|cretino|escarumba|escória|escumalha|espertalhão|espertinho|estúpido|fanfarrão|fufa|gagá|gajo|gandulo|generaleco|gentalha|gentiaga|gordalhão|gordalhãozinho|idiota|idiotinha|imbecil|imbecilzinho|indigente|japa|japinha|labrego|labreguinho|lamechas|lamechinhas|larápio|larilas|larilinhas|lorpa|lorpinha|malditinho|maldito|maltrapilho|manientinho|maniento|maricão|maricãozinho|maricas|mariconcinho|mariconço|mariquinhas|mentecaptinho|mentecapto|mitra|mitrinha|molenga|molengão|molengãozinho|molenguinha|monhé|monhézinho|morcão|morcãozinho|negralhada|negralhadinha|nhurrice|nhurrinha|nhurrinho|nhurro|otário|pacóvio|palerma|palerminha|panaca|panaquinha|panasca|panasquinha|paneleirinho|paneleiro|panilas|panilinhas|parolinho|parolo|parvinho|parvo|parvozinho|patego|pateguinho|pelintra|pelintrinha|pindérico|pindéricozinho|pita|pitinha|pito|portuga|portuguinha|pretalhada|pretalhadinha|pretaria|pretarinha|prostituta|prostitutinha|pulha|pulhinha|puta|putinha|rabeta|rabetinha|ralé|reles|sacana|sacaninha|safardana|tansinho|tanso|tolinho|tolo|tótó|trapaceiro|tuga|tuguinha|velhaco|velhaquinho|vigarista|vigaristinha|zé-ninguém|zé-povinho">
+<!ENTITY depreciativo_pt_pt "alarve|alarvezinho|aldrabão|aldrabãozinho|badalhoco|badalhocozinho|badameco|badamecozinho|baianada|baianadinha|bandalho|bandalhozinho|bêbadinho|bêbado|beleguim|betinho|bimbalhada|bimbalhadinha|bimbinho|bimbo|bocó|bocozinho|bosta|bostinha|brasuca|brasuquinha|brega|breguinha|bumbinho|bumbo|cabrão|cabrãozinho|cafajeste|caguinchas|caguinchinhas|calão|calãozinho|campónio|campóniozinho|caralhão|caralhãozinho|chacha|chachinha|charlatão|chico-espertinho|chico-esperto|china|chininha|chinoca|chinocinha|choninhas|chulo|chunga|chungaria|chunguice|chupista|ciganada|ciganagem|coirão|coninhas|crápula|cretino|escarumba|escória|escumalha|espertalhão|espertinho|estúpido|fanfarrão|fufa|gagá|gajo|gandulo|generaleco|gentalha|gentiaga|gordalhão|gordalhãozinho|idiota|idiotinha|imbecil|imbecilzinho|indigente|japa|japinha|labrego|labreguinho|lamechas|lamechinhas|larápio|larilas|larilinhas|lorpa|lorpinha|malditinho|maldito|maltrapilho|manientinho|maniento|maricão|maricãozinho|maricas|mariconcinho|mariconço|mariquinhas|mentecaptinho|mentecapto|mitra|mitrinha|molenga|molengão|molengãozinho|molenguinha|monhé|monhézinho|morcão|morcãozinho|negralhada|negralhadinha|nhurrice|nhurrinha|nhurrinho|nhurro|otário|pacóvio|palerma|palerminha|panaca|panaquinha|panasca|panasquinha|paneleirinho|paneleiro|panilas|panilinhas|parolinho|parolo|parvinho|parvo|parvozinho|patego|pateguinho|pelintra|pelintrinha|pindérico|pindéricozinho|pita|pitinha|pito|portuga|portuguinha|pretalhada|pretalhadinha|pretaria|pretarinha|prostituta|prostitutinha|pulha|pulhinha|puta|putinha|rabeta|rabetinha|ralé|reles|sacana|sacaninha|safardana|salafrário|tansinho|tanso|tolinho|tolo|tótó|trapaceiro|tuga|tuguinha|velhaco|velhaquinho|vigarista|vigaristinha|zé-ninguém|zé-povinho">
 
 <!ENTITY verbos_informais "és|estás|tens|tenhas">
 
@@ -84,7 +84,10 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
 
 
 <rules lang="pt" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/languagetool-org/languagetool/master/languagetool-core/src/main/resources/org/languagetool/rules/rules.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-    <category id="STYLE" name="🇵🇹🖌️ Regras de Estilo" type="style">
+
+
+
+    <category id='STYLE' name="🇵🇹🖌️ Regras de Estilo" type='style'>
 
 
       <rule id='HABILITAÇÕES_LITERÁRIAS_ACADÉMICAS' name="🇵🇹🖌️ Habilitações 'literárias' → 'académicas'" type='style' tone_tags='objective'>
@@ -429,7 +432,123 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
 
 
 
-    <category id='FORMAL_SPEECH_PT_PT' name='🇵🇹🤵 Linguagem Formal' type='register' tone_tags="formal">
+    <category id='FORMAL_SPEECH_PT_PT' name='🇵🇹🤵 Linguagem Formal' type='style' tone_tags='formal'>
+
+
+    <rulegroup id='VERBO_PRONOMINAL_DE_V3' name="🇵🇹🤵 Omissão da preposição 'de' em verbos de denominação" type='style' tone_tags='formal'>
+        <!-- IDEA shorten_it -->
+        <!-- Rewritten with ChatGPT 6.2, 2026-12-17, for the new 2026+ disambiguator -->
+        <!-- Conservative approach: prefer precision over recall. -->
+
+        <rule>
+            <pattern>
+                <marker>
+                    <token inflected='yes' postag='VMP00.+' postag_regexp='yes'>denominar</token>
+                    <token>de</token>
+                </marker>
+                <token inflected='yes' regexp='yes' postag='NC.+|AQ.+' postag_regexp='yes'>algoritmo|doença|efeito|equação|fenómeno|função|hipótese|matemática|método|modelo|paradoxo|princípio|protocolo|síndrome|sistema|teorema
+                    <exception postag='NP.+' postag_regexp='yes'/>
+                </token>
+            </pattern>
+            <message>Em português europeu, pode optar por omitir a preposição &quot;de&quot; nesta construção, tornando a redação mais concisa.</message>
+            <suggestion>\1</suggestion>
+            <example correction="denominada">Temos uma teoria <marker>denominada de</marker> matemática.</example>
+            <example correction="denominado">Este fenómeno é <marker>denominado de</marker> efeito de estufa.</example>
+            <example correction="denominada">A expressão é <marker>denominada de</marker> equação diferencial.</example>
+            <example>Ele foi denominado de João.</example>
+            <example>A cidade foi denominada de Lisboa.</example>
+            <example>O conceito foi denominado de acordo com a terminologia existente.</example>
+            <example>O sistema foi denominado de forma diferente.</example>
+        </rule>
+
+        <rule>
+            <pattern>
+                <marker>
+                    <token inflected='yes' postag='VMP00.+' postag_regexp='yes'>chamar
+                        <exception scope='previous' postag='AO.+' postag_regexp='yes'/>
+                    </token>
+                    <token>de</token>
+                </marker>
+                <token inflected='yes' regexp='yes' postag='AQ.+|NC.+' postag_regexp='yes'>arrogante|cobarde|corrupto|desonesto|herói|hipócrita|idiota|impostor|incompetente|irresponsável|mentiroso|traidor
+                    <exception postag='NP.+' postag_regexp='yes'/>
+                </token>
+            </pattern>
+            <message>Em português europeu, pode omitir a preposição &quot;de&quot; nesta construção de natureza predicativa.</message>
+            <suggestion>\1</suggestion>
+            <example correction="chamado">Ele foi <marker>chamado de</marker> mentiroso.</example>
+            <example correction="chamada">A investigadora foi <marker>chamada de</marker> incompetente.</example>
+            <example correction="chamados">Os soldados foram <marker>chamados de</marker> heróis.</example>
+            <example>Ele foi chamado de volta.</example>
+            <example>Ele foi chamado de propósito.</example>
+            <example>O médico foi chamado de urgência.</example>
+            <example>O funcionário foi chamado de novo.</example>
+            <example>O que chamamos de efeito Joule pode ser facilmente entendido com o exemplo do chuveiro.</example>
+            <example>É possível fazer chamadas de vídeo no WhatsApp.</example>
+            <example>Simão recebe chamada de Augusto para ir a um jantar.</example>
+            <example>Chamadas de voz e vídeo de alta qualidade.</example>
+            <example>2ª CHAMADA DE HISTÓRIA, GEOGRAFIA, FILOSOFIA E SOCIOLOGIA.</example>
+        </rule>
+
+        <rule>
+            <pattern>
+                <marker>
+                    <token inflected='yes' postag='VMP00.+' postag_regexp='yes'>intitular</token>
+                    <token>de</token>
+                </marker>
+                <token regexp='yes'>["“«]</token>
+                <token postag='N.+|A.+|D.+|V.+' postag_regexp='yes'/>
+            </pattern>
+            <message>Na apresentação do título de uma obra ou de um documento, prefira a construção sem a preposição &quot;de&quot;.</message>
+            <suggestion>\1</suggestion>
+            <example correction="intitulado">Foi publicado um artigo <marker>intitulado de</marker> “A ciência moderna”.</example>
+            <example correction="intitulada">A dissertação foi <marker>intitulada de</marker> «Teoria da Informação».</example>
+            <example>Foi publicado um artigo intitulado “A ciência moderna”.</example>
+            <example>O documento foi intitulado de acordo com as normas.</example>
+            <example>O MNE é, comummente, apelidado de “Necessidades” em virtude da localização da sua sede.</example>
+        </rule>
+    </rulegroup>
+
+
+    <rulegroup id='SIMPLIFICAR_POR_ISSO_AÍ_ASSIM_DAÍ_ISSO_PT' name="🇵🇹🤵 Lamentar que algo tenha acontecido" type='style' tone_tags='formal' tags='picky'>
+        <!-- IDEA shorten_it -->
+        <!-- Rewritten with ChatGPT 6.2 and new disambiguator for 2026+, 2026-12-17 -->
+        <!-- Avoid replacing causal connectors with semantically different adverbs. -->
+        <!-- Restrict the rule to conservative sentence-initial constructions. -->
+
+        <rule>
+            <pattern>
+                <token postag='SENT_START'/>
+                <token min='0' regexp='yes'>eu|nós</token>
+                <token regexp='yes' postag='VMIP1[SP]0' postag_regexp='yes'>lamento|lamentamos</token>
+                <token min='0'>muito</token>
+                <marker>
+                    <token>por</token>
+                    <token>isso</token>
+                    <token>ter</token>
+                    <token regexp='yes'>acontecido|ocorrido|sucedido</token>
+                </marker>
+                <token regexp='yes'>[.!]</token>
+            </pattern>
+            <message>Para uma formulação mais natural, pondere utilizar uma oração subordinada introduzida por &quot;que&quot;.</message>
+            <suggestion>que isso tenha \8</suggestion>
+            <example correction="que isso tenha acontecido">Lamento <marker>por isso ter acontecido</marker>.</example>
+            <example correction="que isso tenha acontecido">Lamento muito <marker>por isso ter acontecido</marker>.</example>
+            <example correction="que isso tenha ocorrido">Eu lamento muito <marker>por isso ter ocorrido</marker>.</example>
+            <example correction="que isso tenha sucedido">Nós lamentamos <marker>por isso ter sucedido</marker>.</example>
+            <example>Lamento que isso tenha acontecido.</example>
+            <example>Lamento isso ter acontecido.</example>
+            <example>Lamento, por isso, ter informado a chefe.</example>
+            <example>Lamento por isso ter acontecido algo tão grave.</example>
+            <example>Queria por isso ter informado a chefe.</example>
+            <example>Deveria por isso eu ter informado a chefe.</example>
+            <example>Decidi por isso abandonar o projeto.</example>
+            <example>O meu lamento por isso ter acontecido é sincero.</example>
+            <example>Lamento por isso ter falado com a chefe.</example>
+            <example>É importante por isso analisar os resultados.</example>
+            <example>Devemos por isso ter cuidado.</example>
+            <example>Podemos por isso concluir que a teoria está correta.</example>
+        </rule>
+    </rulegroup>
 
 
         <rule id='BICHA_DE_ESPERA' name="🇵🇹🤵 'Bicha' de espera → fila" type='style' tone_tags='formal'>
@@ -446,6 +565,80 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <example correction="filas">Estou a ver tantas <marker>bichas</marker> de espera.</example>
             <example>Estou na fila de espera.</example>
         </rule>
+
+
+        <rulegroup id='IR_EMBORA_INFORMAL' name="🇵🇹🤵 Dar à sola/dar de frosques/bazar → ir embora" type='style' tone_tags='formal'>
+            <!-- ChatGPT 6 and new disambiguator for 2026+ -->
+
+            <short>Expressão coloquial</short>
+
+            <rule> <!-- #1: Dar à sola → ir embora. -->
+                <!-- Excluir utilizações literais de «sola», como a sola de um sapato. -->
+                <antipattern>
+                    <token>dar</token>
+                    <token>à</token>
+                    <token>sola</token>
+                    <token regexp='yes'>d[ao]s?|um|uns|umas?</token>
+                </antipattern>
+
+                <pattern>
+                    <token inflected='yes'>ir</token>
+                    <token regexp='yes' min='0'>já|agora|mesmo</token>
+                    <marker>
+                        <token>dar</token>
+                        <token>à</token>
+                        <token>sola</token>
+                    </marker>
+                </pattern>
+                <message>Esta expressão é coloquial. Num registo mais formal, prefira &quot;ir embora&quot;.</message>
+                <suggestion>embora</suggestion>
+                <example correction="embora">Vou <marker>dar à sola</marker>.</example>
+                <example correction="embora">Vou já <marker>dar à sola</marker>.</example>
+                <example correction="embora">Vamos <marker>dar à sola</marker> antes que seja tarde.</example>
+                <example correction="embora">Eles iam <marker>dar à sola</marker> quando começou a chover.</example>
+                <example>Vou dar à sola do sapato uma nova camada de borracha.</example>
+                <example>Vou dar à sola uma camada de tinta.</example>
+                <example>Vou embora antes que seja tarde.</example>
+            </rule>
+
+            <rule> <!-- #2: Dar de frosques → ir embora. -->
+                <pattern>
+                    <token inflected='yes'>ir</token>
+                    <token regexp='yes' min='0'>já|agora|mesmo</token>
+                    <marker>
+                        <token>dar</token>
+                        <token>de</token>
+                        <token>frosques</token>
+                    </marker>
+                </pattern>
+                <message>Esta expressão é coloquial. Num registo mais formal, prefira &quot;ir embora&quot;.</message>
+                <suggestion>embora</suggestion>
+                <example correction="embora">Vou <marker>dar de frosques</marker>.</example>
+                <example correction="embora">Vou já <marker>dar de frosques</marker>.</example>
+                <example correction="embora">Vamos <marker>dar de frosques</marker> antes da confusão.</example>
+                <example correction="embora">Eles iam <marker>dar de frosques</marker> quando a polícia chegou.</example>
+                <example>Vamos embora antes da confusão.</example>
+                <example>Ele foi embora sem dizer nada.</example>
+            </rule>
+
+            <rule> <!-- #3: Bazar → ir embora. -->
+                <pattern>
+                    <token inflected='yes'>ir</token>
+                    <token regexp='yes' min='0'>já|agora|mesmo</token>
+                    <marker>
+                        <token>bazar</token>
+                    </marker>
+                </pattern>
+                <message>O verbo «bazar» é informal. Num registo mais formal, prefira &quot;ir embora&quot;.</message>
+                <suggestion>embora</suggestion>
+                <example correction="embora">Vou <marker>bazar</marker>.</example>
+                <example correction="embora">Vou já <marker>bazar</marker>.</example>
+                <example correction="embora">Vamos <marker>bazar</marker> antes que seja tarde.</example>
+                <example correction="embora">Eles iam <marker>bazar</marker> quando chegámos.</example>
+                <example>Vou embora agora.</example>
+                <example>Vamos embora antes que seja tarde.</example>
+            </rule>
+        </rulegroup>
 
 
         <rule id='SER_CARO_ONEROSO_DISPENDIOSO' name="🇵🇹🤵 Ser 'caro' → oneroso/dispendioso" type='style' tone_tags='formal' tags='picky'>
@@ -2206,59 +2399,141 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
     </rulegroup>
 
 
-        <rulegroup id='GASTAR_DESPENDER_DESEMBOLSAR' name='🇵🇹🤵 gastar → despender/desembolsar' tone_tags='formal' is_goal_specific='true'>
-        <!-- Used ChatGPT 4o for enhancements and extra accuracy -->
+        <rulegroup id='GASTAR_DESPENDER_DESEMBOLSAR' name="🇵🇹🤵 Gastar → despender/desembolsar" type='style' tone_tags='formal' is_goal_specific='true'>
+            <!-- ChatGPT 6 and new disambiguator for 2026+ -->
 
-            <rule> <!-- #1: No past participle of "gastar" -->
+            <antipattern>
+                <token inflected='yes'>gastar</token>
+                <token min='0' max='2' regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                <token>e
+                    <exception scope='next' regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</exception>
+                </token>
+            </antipattern>
+
+            <!-- #1: Non-participial verb forms -->
+            <rule>
                 <antipattern>
-                    <token postag='SPS00|(SPS00:)?D.+|Z0.+|VM...P.+|_PUNCT' postag_regexp='yes'/>
-                    <token regexp='yes'>gastos?</token>
-                    <example>mas com inflação comendo o bolo e alguns gastos surgindo no meio do caminho,</example>
-                    <example>ocorrida entre a data do gasto e o efetivo pagamento é atualmente ajustada na fatura do mês posterior</example>
-                    <example>mas com inflação comendo o bolo e alguns gastos surgindo no meio do caminho, não acho absurdo duplicar.</example>
-                    <example>O e-commerce não possui tantos gastos, pois o aluguel de um prédio</example>
-                    <example>a variação cambial ocorrida entre a data do gasto e o efetivo pagamento é atualmente ajustada na fatura</example>
-                    <example>para que fosse feito as pressas, as trapalhadas dos estádios, qtos milhões gastos, </example>
-                    <example>terras e assumimos gastos públicos a favor do capital privado, na expectativa de novos milagres</example>
-                    <example>alimentado por um aumento dramático em construção, gastos do consumidor e investimento</example>
+                    <token regexp='yes' inflected='yes'>ter|haver|ser</token>
+                    <token regexp='yes'>gast[oa]s?|gastad[oa]s?</token>
+                </antipattern>
+                <antipattern>
+                    <token inflected='yes' postag='VM(?:I|S[PI]).+' postag_regexp='yes'>gastar</token>
+                    <token min='0' max='2' regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                    <token>e</token>
+                    <token regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                    <token regexp='yes' inflected='yes' postag='NC.+' postag_regexp='yes'>dinheiro|numerário|quantia|montante|verba|capital|cêntimo|centavo|euro|dólar|libra|escudo|franco|iene|yuan|rublo|rupia|real|kwanza|metical</token>
+                    <token min='0'>não</token>
+                    <token postag='V.[IS].+' postag_regexp='yes'/>
+                </antipattern>
+                <antipattern>
+                    <token regexp='yes'>se|quando|enquanto</token>
+                    <token min='0' max='4' postag='(D|NC|NP|AQ|PP|PI).+' postag_regexp='yes'/>
+                    <token inflected='yes' postag='VMSF.+' postag_regexp='yes'>gastar</token>
+                    <token min='0' max='2' regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                    <token>e</token>
+                    <token regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                    <token regexp='yes' inflected='yes' postag='NC.+' postag_regexp='yes'>dinheiro|numerário|quantia|montante|verba|capital|cêntimo|centavo|euro|dólar|libra|escudo|franco|iene|yuan|rublo|rupia|real|kwanza|metical</token>
+                    <token min='0'>não</token>
+                    <token postag='V.[IS].+' postag_regexp='yes'/>
+                </antipattern>
+                <antipattern>
+                    <token regexp='yes' inflected='yes' postag='VM(?:I|S[PI]).+' postag_regexp='yes'>poder|dever</token>
+                    <token inflected='yes' postag='VMN.+' postag_regexp='yes'>gastar</token>
+                    <token min='0' max='2' regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                    <token>e</token>
+                    <token regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                    <token regexp='yes' inflected='yes' postag='NC.+' postag_regexp='yes'>dinheiro|numerário|quantia|montante|verba|capital|cêntimo|centavo|euro|dólar|libra|escudo|franco|iene|yuan|rublo|rupia|real|kwanza|metical</token>
+                    <token min='0'>não</token>
+                    <token postag='V.[IS].+' postag_regexp='yes'/>
                 </antipattern>
                 <pattern>
                     <marker>
-                        <token skip='4' inflected='yes' regexp='no'>gastar
-                            <exception scope='previous' regexp='yes' inflected='yes'>ter|haver|ser</exception></token>
+                        <token inflected='yes' postag='VM[^P].+' postag_regexp='yes'>gastar</token>
                     </marker>
-                    <token regexp='yes' inflected='yes'>abono|ações|adiantamento|afegane|aluguel|aporte|ariary|ativos|baht|balboa|benefício|bem|birr|bitcoin|bolívar|boliviano|bolsa|cambial|câmbio|capital|capitalização|cartão|cartola|caução|cédula|cent|centavo|centésimo|cêntimo|cheque|cobrança|colón|comissão|conto|contraprestação|contribuição|conversão|cordoba|coroa|crédito|criptoativo|cruzado|cruzeiro|dalasi|debêntures|denar|despesa|diárias|dinar|dinheiro|dirham|dividendos|divisas|dízimo|doação|dólar|dong|dote|dram|empréstimo|escudo|ether|euro|fiança|financiamento|forint|franco|fundo|garantia|guarani|herança|honorário|hryvnia|iene|importância|imposto|intercâmbio|investimento|juro|kina|kip|krone|kuna|kwanza|kyat|lari|lastro|legado|leilão|lek|lempira|libra|litecoin|lucro|manat|mark|meio|mensalidade|mercado|mercadoria|metical|moeda|montante|nakfa|negócio|nota|numerário|obrigações|oferta|opção|ordenado|ouguiya|ouro|paanga|pagamento|pagável|parcelamento|pataca|patrim[óô]nio|pecúlio|pecúnia|penhor|pensão|peso|peso-convertível|poupança|prata|pr[éê]mio|prestação|propriedade|provento|pula|quantia|quetzal|rand|real|receita|recurso|reembolso|remessa|remuneração|rendimento|reserva|resgate|riel|ringgit|riqueza|royalties|rublo|rupia|salário|saldo|shekel|shilling|sol|som|somoni|subscrição|subsídio|subvenção|taka|tala|tarifa|taxa|título|toea|token|tributo|trocado|troco|tugrik|valor|valor-facial|valores-mobiliários|vatu|vencimento|won|yuan|zloty</token>
+                    <token min='0' max='5' regexp='yes'>o|a|os|as|um|uma|uns|umas|algum|alguma|alguns|algumas|muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos|tod[oa]s?|elevad[oa]s?|consideráve[li]s?|grandes?|pequenas?|pequenos?|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|treze|catorze|quatorze|quinze|dezasseis|dezassete|dezoito|dezanove|vinte|trinta|quarenta|cinquenta|sessenta|setenta|oitenta|noventa|cem|cento|duzent[oa]s|trezent[oa]s|quatrocent[oa]s|quinhent[oa]s|seiscent[oa]s|setecent[oa]s|oitocent[oa]s|novecent[oa]s|mil|milhão|milhões|milhar|milhares|bilião|biliões|trilião|triliões|de|e|\d+(?:[.,\p{Zs}]\d+)*</token>
+                    <token regexp='yes' inflected='yes' postag='NC.+' postag_regexp='yes'>dinheiro|numerário|quantia|montante|verba|capital|cêntimo|centavo|euro|dólar|libra|escudo|franco|iene|yuan|rublo|rupia|real|kwanza|metical</token>
                 </pattern>
-                <message>&informal_msg;</message>
+                <message>Num contexto formal, pondere utilizar &quot;despender&quot; ou, tratando-se de um pagamento efetivo, &quot;desembolsar&quot;.</message>
                 <suggestion><match no='1' postag='VM[^P].+' postag_regexp='yes'>despender</match></suggestion>
                 <suggestion><match no='1' postag='VM[^P].+' postag_regexp='yes'>desembolsar</match></suggestion>
                 <example correction="despendeu|desembolsou">A Ana <marker>gastou</marker> demasiado dinheiro no supermercado.</example>
                 <example correction="despende|desembolsa">Ela <marker>gasta</marker> bastante dinheiro em livros.</example>
-                <example>A empresa tinha gasto mil milhões de euros nessas compras.</example>
-                <example>Queria não ter gastado tanto dinheiro.</example>
-                <example>Tenho gastado muito dinheiro em minha casa.</example>
-                <example>Tom desejava não haver gasto tanto dinheiro. </example>
+                <example correction="despendeu|desembolsou">A empresa <marker>gastou</marker> dois milhões de euros.</example>
+                <example correction="despender|desembolsar">Não pretendo <marker>gastar</marker> mais de 100 euros.</example>
+                <example>O equipamento gasta muita energia.</example>
+                <example>Ele gastou muito tempo a contar o dinheiro.</example>
+                <example>Não devemos gastar água desnecessariamente.</example>
+                <example>Os pneus estão gastos.</example>
+                <example>Os gastos públicos aumentaram.</example>
+                <example>Os gastos do consumidor diminuíram.</example>
+                <example>A empresa tinha gasto muito dinheiro.</example>
+                <example>Tenho gastado muito dinheiro.</example>
+                <example correction="despendeu|desembolsou">A Ana <marker>gastou</marker> 1 000 euros.</example>
+                <example correction="despendeu|desembolsou">A Ana <marker>gastou</marker> vinte e cinco euros.</example>
+                <example correction="despendeu|desembolsou">A Ana <marker>gastou</marker> cento e dez euros.</example>
+                <example>Gastou muito e dinheiro não sobrou.</example>
+                <example correction="despendeu|desembolsou">A Ana <marker>gastou</marker> mais e mais dinheiro.</example>
+                <example>Gastou muito e dinheiro não sobrou.</example>
+                <example>O motor gastou muito e mais dinheiro foi necessário para o reparar.</example>
+                <example correction="Despender|Desembolsar"><marker>Gastar</marker> mais e mais dinheiro é insustentável.</example>
+                <example correction="Despender|Desembolsar"><marker>Gastar</marker> mais e mais dinheiro não é sustentável.</example>
+                <example>O motor gastou muito e mais dinheiro não foi necessário.</example>
+                <example>Se os motores gastarem muito e mais dinheiro for necessário, avisa.</example>
+                <example>O motor pode gastar muito e mais dinheiro será necessário para o reparar.</example>
             </rule>
 
-            <rule> <!-- #2: Past participle of "gastar" -->
+            <!-- #2: Past participles with auxiliaries -->
+            <rule>
                 <antipattern>
-                    <token postag='VMIP1.+' postag_regexp='yes'/>
-                    <token regexp='no'>gastos</token>
-                    <example>Tenho gastos e impostos a pagar todos os meses.</example>
-                    <example>Temos gastos e impostos a pagar todos os meses.</example>
+                    <token regexp='yes' inflected='yes' postag='VM(?:I|S[PIF]).+' postag_regexp='yes'>ter|haver|ser</token>
+                    <token inflected='yes' postag='VMP00.+' postag_regexp='yes'>gastar</token>
+                    <token min='0' max='2' regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                    <token>e</token>
+                    <token regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                    <token regexp='yes' inflected='yes' postag='NC.+' postag_regexp='yes'>dinheiro|numerário|quantia|montante|verba|capital|cêntimo|centavo|euro|dólar|libra|escudo|franco|iene|yuan|rublo|rupia|real|kwanza|metical</token>
+                    <token min='0'>não</token>
+                    <token postag='V.[IS].+' postag_regexp='yes'/>
+                </antipattern>
+                <antipattern>
+                    <token regexp='yes' inflected='yes' postag='VM(?:I|S[PI]).+' postag_regexp='yes'>poder|dever</token>
+                    <token regexp='yes' inflected='yes' postag='VMN.+' postag_regexp='yes'>ter|haver|ser</token>
+                    <token inflected='yes' postag='VMP00.+' postag_regexp='yes'>gastar</token>
+                    <token min='0' max='2' regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                    <token>e</token>
+                    <token regexp='yes'>muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos</token>
+                    <token regexp='yes' inflected='yes' postag='NC.+' postag_regexp='yes'>dinheiro|numerário|quantia|montante|verba|capital|cêntimo|centavo|euro|dólar|libra|escudo|franco|iene|yuan|rublo|rupia|real|kwanza|metical</token>
+                    <token min='0'>não</token>
+                    <token postag='V.[IS].+' postag_regexp='yes'/>
                 </antipattern>
                 <pattern>
-                    <token inflected='yes' regexp='yes'>ter|haver|ser</token>
+                    <token regexp='yes' inflected='yes'>ter|haver|ser</token>
                     <marker>
-                        <token skip='4' inflected='yes' regexp='no' postag_regexp='yes' postag='VMP00.+'>gastar</token>
+                        <token inflected='yes' postag='VMP00.+' postag_regexp='yes'>gastar</token>
                     </marker>
-                    <token regexp='yes' inflected='yes'>abono|ações|adiantamento|afegane|aluguel|aporte|ariary|ativos|baht|balboa|benefício|bem|birr|bitcoin|bolívar|boliviano|bolsa|cambial|câmbio|capital|capitalização|cartão|cartola|caução|cédula|cent|centavo|centésimo|cêntimo|cheque|cobrança|colón|comissão|conto|contraprestação|contribuição|conversão|cordoba|coroa|crédito|criptoativo|cruzado|cruzeiro|dalasi|debêntures|denar|despesa|diárias|dinar|dinheiro|dirham|dividendos|divisas|dízimo|doação|dólar|dong|dote|dram|empréstimo|escudo|ether|euro|fiança|financiamento|forint|franco|fundo|garantia|guarani|herança|honorário|hryvnia|iene|importância|imposto|intercâmbio|investimento|juro|kina|kip|krone|kuna|kwanza|kyat|lari|lastro|legado|leilão|lek|lempira|libra|litecoin|lucro|manat|mark|meio|mensalidade|mercado|mercadoria|metical|moeda|montante|nakfa|negócio|nota|numerário|obrigações|oferta|opção|ordenado|ouguiya|ouro|paanga|pagamento|pagável|parcelamento|pataca|patrim[óô]nio|pecúlio|pecúnia|penhor|pensão|peso|peso-convertível|poupança|prata|pr[éê]mio|prestação|propriedade|provento|pula|quantia|quetzal|rand|real|receita|recurso|reembolso|remessa|remuneração|rendimento|reserva|resgate|riel|ringgit|riqueza|royalties|rublo|rupia|salário|saldo|shekel|shilling|sol|som|somoni|subscrição|subsídio|subvenção|taka|tala|tarifa|taxa|título|toea|token|tributo|trocado|troco|tugrik|valor|valor-facial|valores-mobiliários|vatu|vencimento|won|yuan|zloty</token>
+                    <token min='0' max='5' regexp='yes'>o|a|os|as|um|uma|uns|umas|algum|alguma|alguns|algumas|muit[oa]s?|pouc[oa]s?|tant[oa]s?|demasiad[oa]s?|bastantes?|mais|menos|tod[oa]s?|elevad[oa]s?|consideráve[li]s?|grandes?|pequenas?|pequenos?|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|treze|catorze|quatorze|quinze|dezasseis|dezassete|dezoito|dezanove|vinte|trinta|quarenta|cinquenta|sessenta|setenta|oitenta|noventa|cem|cento|duzent[oa]s|trezent[oa]s|quatrocent[oa]s|quinhent[oa]s|seiscent[oa]s|setecent[oa]s|oitocent[oa]s|novecent[oa]s|mil|milhão|milhões|milhar|milhares|bilião|biliões|trilião|triliões|de|e|\d+(?:[.,\p{Zs}]\d+)*</token>
+                    <token regexp='yes' inflected='yes' postag='NC.+' postag_regexp='yes'>dinheiro|numerário|quantia|montante|verba|capital|cêntimo|centavo|euro|dólar|libra|escudo|franco|iene|yuan|rublo|rupia|real|kwanza|metical</token>
                 </pattern>
-                <message>&informal_msg;</message>
-                <suggestion><match no='2' postag='VMP.+' postag_regexp='yes'>despender</match></suggestion>
-                <suggestion><match no='2' postag='VMP.+' postag_regexp='yes'>desembolsar</match></suggestion>
+                <message>Num contexto formal, pondere utilizar &quot;despender&quot; ou, tratando-se de um pagamento efetivo, &quot;desembolsar&quot;.</message>
+                <suggestion><match no='2' postag='VMP00.+' postag_regexp='yes'>despender</match></suggestion>
+                <suggestion><match no='2' postag='VMP00.+' postag_regexp='yes'>desembolsar</match></suggestion>
                 <example correction="despendido|desembolsado">Ele tinha <marker>gasto</marker> muito dinheiro.</example>
                 <example correction="despendido|desembolsado">Ele havia <marker>gasto</marker> muito dinheiro.</example>
+                <example correction="despendido|desembolsado">A empresa tinha <marker>gasto</marker> mil milhões de euros.</example>
+                <example correction="despendido|desembolsado">Tenho <marker>gastado</marker> muito dinheiro.</example>
+                <example correction="despendidos|desembolsados">Foram <marker>gastos</marker> dois milhões de euros.</example>
+                <example>Tenho gastos e impostos a pagar todos os meses.</example>
+                <example>Temos gastos e impostos a pagar todos os meses.</example>
+                <example>Ele tinha gasto muito tempo a contabilizar as despesas.</example>
+                <example>Foram gastos muitos recursos naturais.</example>
+                <example correction="despendido|desembolsado">Ele tinha <marker>gasto</marker> 1 000 euros.</example>
+                <example correction="despendido|desembolsado">Ele tinha <marker>gasto</marker> vinte e cinco euros.</example>
+                <example correction="despendido|desembolsado">Ele tinha <marker>gasto</marker> mais e mais dinheiro.</example>
+                <example>O motor tinha gasto muito e mais dinheiro foi necessário para o reparar.</example>
+                <example correction="despendido|desembolsado">Ter <marker>gasto</marker> mais e mais dinheiro foi um erro.</example>
+                <example correction="despendido|desembolsado">Ter <marker>gasto</marker> mais e mais dinheiro não foi sensato.</example>
+                <example>O motor tinha gasto muito e mais dinheiro não foi necessário.</example>
+                <example>Se os motores tiverem gasto muito e mais dinheiro for necessário, avisa.</example>
+                <example>O motor pode ter gasto muito e mais dinheiro será necessário para o reparar.</example>
             </rule>
         </rulegroup>
 
@@ -2410,43 +2685,143 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
       </rulegroup>
 
 
-    <rule id='PÔR_FIM_TERMO' name="🇵🇹🤵 pôr 'fim' → 'termo/término'" tags="picky" tone_tags="formal">
-        <pattern>
-            <token skip='4' inflected='yes'>pôr</token>
-            <marker>
-                <token>fim</token>
-            </marker>
-            <token postag='SPS00|(SPS00:)?D[AI].+' postag_regexp='yes'>
-                <exception regexp='yes'>d[ao]s?</exception>
-            </token>
-        </pattern>
-        <message>&informal_msg;</message>
-        <suggestion>termo</suggestion>
-        <suggestion>término</suggestion>
-        <example correction="termo|término">O Rui pôs <marker>fim</marker> à vida.</example>
-        <example correction="termo|término">O Rui pôs um <marker>fim</marker> à vida.</example>
-        <example correction="termo|término">O Rui pôs <marker>fim</marker> ao contrato de trabalho.</example>
-        <example>Posto o fim das edições de Good Girl Gone Bad, no Brasil, a cantoras vendeu 330.000 cópias do mesmo.</example>
-        <example>A partícula era posta no cálice somente ao fim do "Agnus Dei" (Santo).</example>
-    </rule>
+    <rulegroup id='PÔR_FIM_TERMO' name="🇵🇹🤵 'pôr fim a' → 'pôr termo a'" type='style' tags='picky' tone_tags='formal'>
+        <!-- Rewritten with ChatGPT GPT-6.2 (2026-12-19) -->
+
+        <rule>
+            <pattern>
+                <token inflected='yes'>pôr</token>
+                <token min='0' max='3' postag='RG|RM|_PUNCT_COMMA' postag_regexp='yes'/>
+                <marker>
+                    <token min='0'>um</token>
+                    <token>fim</token>
+                </marker>
+                <token regexp='yes'>a|ao|aos|à|às</token>
+            </pattern>
+            <message>Num contexto formal, pondere utilizar a expressão &quot;pôr termo a&quot; como alternativa estilística a &quot;pôr fim a&quot;.</message>
+            <suggestion><match no='1' regexp_match='^.+$' regexp_replace='termo' case_conversion='alllower'/></suggestion>
+            <example correction="termo">O Rui pôs <marker>fim</marker> ao contrato de trabalho.</example>
+            <example correction="termo">O acordo pôs <marker>um fim</marker> à disputa.</example>
+            <example correction="termo">É necessário pôr <marker>fim</marker> a esta situação.</example>
+            <example correction="termo">O Governo pôs muito rapidamente <marker>fim</marker> ao conflito.</example>
+            <example correction="termo">O Governo pôs, finalmente, <marker>fim</marker> ao conflito.</example>
+            <example>O Rui pôs o livro no fim da prateleira.</example>
+            <example>O documento foi posto no fim do relatório.</example>
+            <example>O responsável pôs o fim do contrato em discussão.</example>
+        </rule>
+
+        <!-- Inverted subject -->
+        <rule>
+            <pattern>
+                <token inflected='yes'>pôr</token>
+                <token min='0' max='2' postag='RG|RM' postag_regexp='yes'/>
+                <token postag='DA.+' postag_regexp='yes'/>
+                <token postag='NC.+|NP.+' postag_regexp='yes'/>
+                <token min='0' max='3' postag='RG|RM|_PUNCT_COMMA' postag_regexp='yes'/>
+                <marker>
+                    <token min='0'>um</token>
+                    <token>fim</token>
+                </marker>
+                <token regexp='yes'>a|ao|aos|à|às</token>
+            </pattern>
+            <message>Num contexto formal, pondere utilizar a expressão &quot;pôr termo a&quot; como alternativa estilística a &quot;pôr fim a&quot;.</message>
+            <suggestion><match no='1' regexp_match='^.+$' regexp_replace='termo' case_conversion='alllower'/></suggestion>
+            <example correction="termo">Pôs o Governo <marker>fim</marker> ao conflito.</example>
+            <example correction="termo">Pôs a comissão <marker>fim</marker> ao impasse.</example>
+            <example correction="termo">Pôs finalmente o Governo <marker>fim</marker> à disputa.</example>
+            <example correction="termo">Pôs o Governo, finalmente, <marker>fim</marker> às hostilidades.</example>
+            <example>Pôs o funcionário os documentos no fim da gaveta.</example>
+        </rule>
+    </rulegroup>
 
 
-      <rule id='TER_QUE_DE' name="🇵🇹🤵 Ter 'que' infinitivo → 'de'" tone_tags='formal'>
-          <!-- ChatGPT 5 and new disambiguator for 2026+ -->
-          <pattern>
-              <token inflected='yes'>ter</token>
-              <marker>
-                  <token>que</token>
-              </marker>
-              <token postag='VMN000+' postag_regexp='yes'/>
-          </pattern>
-          <message>Em português europeu, recomenda-se &quot;ter de&quot; em vez de &quot;ter que&quot; em registo formal.</message>
-          <suggestion>de</suggestion>
-          <example correction="de">O Rui tem <marker>que</marker> ir à universidade.</example>
-      </rule>
+        <rulegroup id='TER_QUE_DE' name="🇵🇹🤵 Ter que + infinitivo → Ter de + infinitivo" type='style' tone_tags='formal'>
+            <!-- ChatGPT 6 and new disambiguator for 2026+ -->
+
+            <!-- Preserve the idiomatic expression "ter que ver com" -->
+            <antipattern>
+                <token>que</token>
+                <token>ver</token>
+                <token>com</token>
+            </antipattern>
+
+            <!-- Preserve potentially elliptical relative constructions -->
+            <antipattern>
+                <token inflected='yes'>ter</token>
+                <token min='0' regexp='yes'>ainda|atualmente|frequentemente|geralmente|habitualmente|normalmente|presentemente|raramente|sempre</token>
+                <token>que</token>
+                <token regexp='yes'>beber|calçar|comer|dizer|fazer|vestir</token>
+                <token regexp='yes'>[.,;!?]</token>
+            </antipattern>
+
+            <!-- No intervening adverb or a specific adverb -->
+            <rule>
+                <pattern>
+                    <token inflected='yes'>ter</token>
+                    <token min='0' regexp='yes'>ainda|apenas|até|certamente|efetivamente|eventualmente|finalmente|frequentemente|geralmente|habitualmente|impreterivelmente|mesmo|necessariamente|normalmente|obrigatoriamente|possivelmente|provavelmente|raramente|realmente|sempre|só|também</token>
+                    <marker>
+                        <token>que</token>
+                    </marker>
+                    <token postag='VMN000+|VMSF[13]S0' postag_regexp='yes'>
+                        <exception regexp='yes'>der|for|.*(?:couber|disser|estiver|fizer|houver|puder|puser|quiser|souber|tiver|trouxer|vier)</exception>
+                    </token>
+                </pattern>
+                <message>Em português europeu, num registo formal, recomenda-se a construção &quot;ter de&quot; para exprimir necessidade ou obrigação.</message>
+                <suggestion>de</suggestion>
+                <example correction="de">O Rui tem <marker>que</marker> ir à universidade.</example>
+                <example correction="de">O Rui tem mesmo <marker>que</marker> ir à universidade.</example>
+                <example correction="de">O Rui tem ainda <marker>que</marker> ir à universidade.</example>
+                <example correction="de">O Rui tem raramente <marker>que</marker> ir à universidade.</example>
+                <example correction="de">Temos sempre <marker>que</marker> respeitar as regras.</example>
+                <example correction="de">Tive finalmente <marker>que</marker> sair de casa.</example>
+                <example correction="de">Teremos certamente <marker>que</marker> rever o relatório.</example>
+                <example correction="de">Eles tinham também <marker>que</marker> apresentar os documentos.</example>
+                <example correction="de">O trabalho tem necessariamente <marker>que</marker> ser concluído hoje.</example>
+                <example correction="de">Temos obrigatoriamente <marker>que</marker> apresentar a documentação.</example>
+                <example correction="de">O pedido tem impreterivelmente <marker>que</marker> ser entregue amanhã.</example>
+                <example correction="de">A Maria teve <marker>que</marker> alterar os seus planos.</example>
+                <example correction="de">Não temos <marker>que</marker> aceitar essa decisão.</example>
+                <example correction="de">Temos obrigatoriamente <marker>que</marker> comer.</example>
+                <example>Temos sempre que comer.</example>
+                <example>Tenho muito que fazer.</example>
+                <example>Tenho pouco que acrescentar.</example>
+                <example>Tenho assuntos que resolver.</example>
+                <example>Não tenho nada que dizer.</example>
+                <example>Não temos que comer.</example>
+                <example>Isso não tem que ver com o problema.</example>
+                <example>Isso tem mesmo que ver com o problema.</example>
+                <example>O Rui tem mesmo de ir à universidade.</example>
+                <example>Não temos ainda que comer.</example>
+                <example>Não temos sempre que comer.</example>
+            </rule>
+
+            <!-- Intervening adverbs tagged as RM -->
+            <rule>
+                <pattern>
+                    <token inflected='yes'>ter</token>
+                    <token postag='RM'/>
+                    <marker>
+                        <token>que</token>
+                    </marker>
+                    <token postag='VMN000+|VMSF[13]S0' postag_regexp='yes'>
+                        <exception regexp='yes'>der|for|.*(?:couber|disser|estiver|fizer|houver|puder|puser|quiser|souber|tiver|trouxer|vier)</exception>
+                    </token>
+                </pattern>
+                <message>Em português europeu, num registo formal, recomenda-se a construção &quot;ter de&quot; para exprimir necessidade ou obrigação.</message>
+                <suggestion>de</suggestion>
+                <example correction="de">Temos urgentemente <marker>que</marker> resolver o problema.</example>
+                <example correction="de">Tive finalmente <marker>que</marker> sair de casa.</example>
+                <example correction="de">Temos obrigatoriamente <marker>que</marker> apresentar a documentação.</example>
+                <example>Isso tem diretamente que ver com o problema.</example>
+                <example>O agricultor tem semente que plantar.</example>
+                <example>Temos urgentemente de resolver o problema.</example>
+                <example>Não temos presentemente que comer.</example>
+                <example correction="de">Temos urgentemente <marker>que</marker> comer.</example>
+            </rule>
+        </rulegroup>
 
 
-        <rule id='FORMAL_DEPRECIATIVO' name="🇵🇹🤵 Termos depreciativos">
+        <rule id='FORMAL_DEPRECIATIVO' name="🇵🇹🤵👎 Termos depreciativos">
             <!-- IDEA inclusive -->
             <pattern>
                 <token regexp='yes' inflected="yes">&depreciativo_pt_pt;<exception postag_regexp='yes' postag='NP.+'/></token>
@@ -3496,162 +3871,137 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
       </rulegroup>
 
 
-        <rule id='PARA_NADA_DESNECESSARIAMENTE' name="🇵🇹🤵 Para nada → desnecessariamente" tone_tags='formal'>
-            <!-- Used ChatGPT 4o for enhancements and extra accuracy -->
-            <antipattern>
-                <token>não</token>
-                <token regexp='yes' inflected='yes'>conceder|concluir|determinar|esperar|finalizar|obter</token> <!-- Exceptions for below -->
-                <token min='0' max='1' postag='V.+' postag_regexp='yes'/>
-                <token min='0' regexp='yes'>[ao]s?|u(m|ns)|umas?|nu(m|ns)|numas?</token>
-                <token postag='N.[MF].+' postag_regexp='yes'/>
-                <example>Quando você vai para o treinamento de futebol, não espera conseguir nomeações presidenciais para nada.</example>
-            </antipattern>
+        <rule id='PARA_NADA_EM_VAO' name="🇵🇹🤵 Para nada → em vão" type='style' tone_tags='formal'>
+            <!-- Rewritten with ChatGPT 6.2, 2026-12-18, for the 2026+ disambiguator -->
+
             <pattern>
-                <token regexp='yes' inflected='yes'>adjudicar|administrar|afligir|aguardar|ajudar|analisar|antecipar|aplicar|arranjar|assentar|assistir|assumir|atuar|atribuir|auxiliar|avaliar|causar|coagir|comandar|completar|complicar|conceder|concluir|conduzir|conseguir|conservar|considerar|consumir|coordenar|criar|decidir|delegar|desenvolver|desenhar|desencadear|despender|desperdiçar|determinar|dirigir|dispor|dissipar|efec?tuar|elaborar|embaralhar|embaraçar|empregar|encarregar|entregar|entravar|esbanjar|esculpir|esperar|estimular|estruturar|exercer|executar|explicar|ficar|finalizar|forçar|formular|funcionar|gerar|gerenciar|gerir|governar|guiar|incentivar|induzir|iniciar|insistir|justificar|lidar|liderar|manipular|manusear|misturar|modelar|moldar|motivar|obrigar|obter|operar|optar|organizar|originar|permanecer|performar|persuadir|planear|planejar|praticar|preservar|preparar|prever|produzir|programar|projec?tar|provocar|realizar|reafirmar|resolver|reiterar|solucionar|suportar|suscitar|teimar|terminar|tratar|utilizar|usar</token>
-                <token min='0' regexp='yes'>[ao]s?|u(m|ns)|umas?|nu(m|ns)|numas?</token>
-                <token skip='4' postag='N.[MF].+' postag_regexp='yes'/>
+                <token postag='SENT_START'/>
+                <token min='0' max='1' regexp='yes'>eu|tu|ele|ela|nós|vós|eles|elas</token>
+                <token regexp='yes' inflected='yes' postag='VMIS[123][SP]0P?' postag_regexp='yes'>aguardar|esperar</token>
+                <token regexp='yes'>um|uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|vários|várias|alguns|algumas|muitos|muitas|\d+</token>
+                <token regexp='yes'>&expressoes_de_tempo_simples;</token>
                 <marker>
                     <token>para</token>
                     <token>nada</token>
                 </marker>
+                <token regexp='yes'>[.!?]</token>
             </pattern>
-            <message>Num contexto formal empregue <suggestion>desnecessariamente</suggestion>.</message>
-            <example correction="desnecessariamente">A Ana utiliza equações complicadas <marker>para nada</marker>.</example>
-            <example correction="desnecessariamente">O Pedro cria os mapas com demasiadas cores <marker>para nada</marker>.</example>
+            <message>Num contexto formal, pondere empregar <suggestion>em vão</suggestion> para exprimir a ausência do resultado pretendido.</message>
+            <example correction="em vão">Esperei duas horas <marker>para nada</marker>.</example>
+            <example correction="em vão">Nós esperámos vários dias <marker>para nada</marker>.</example>
+            <example correction="em vão">Aguardei uma hora <marker>para nada</marker>.</example>
+            <example>Não esperei duas horas para nada.</example>
+            <example>Esperei duas horas para nada acontecer.</example>
+            <example>Este equipamento não serve para nada.</example>
+            <example>Não preciso dessa ferramenta para nada.</example>
+            <example>A Ana utiliza equações complicadas para nada.</example>
+            <example>O Pedro cria os mapas com demasiadas cores para nada.</example>
         </rule>
 
 
-        <rulegroup id='PASSAR_TEMPO_DECORRER_TEMPO' name="🇵🇹🤵 'passar' tempo → decorrer">
+        <rulegroup id='PASSAR_TEMPO_DECORRER_TEMPO' name="🇵🇹🤵 'Passar' tempo → 'decorrer'" type='style' tags='picky' tone_tags='formal'>
+            <!-- Rewritten for European Portuguese with ChatGPT 6.2, 2026-12-15 -->
+            <!-- Prefer conservative patterns that distinguish elapsed time
+                 from time spent performing an activity. -->
 
-            <antipattern>
-                <token regexp='yes'>&expressoes_de_tempo_simples;
-                <exception scope='previous' postag_regexp='yes' postag='Z0.+'/>
-            </token>
-            <token postag='VMP00.+' postag_regexp='yes'/>
-            <example>O casamento deles acabou ano passado.</example>
-            <example>A minha irmã morreu no ano passado.</example>
-            <example>Segundo o jornal, houve um grande incêndio na noite passada.</example>
-            <example>Nossa amiga viajou a uma cidade pequena na semana passada.</example>
-            <example>Meu irmão casou-se com a mulher do seu amigo no ano passado.</example>
-            <example>Quanto tempo você dormiu na noite passada?</example>
-        </antipattern>
+            <rule> <!-- Temporal subject + verb + desde -->
+                <antipattern>
+                    <token regexp='yes'>em|por|durante|após|entre|no|na|nos|nas|num|numa|nuns|numas</token>
+                    <token min='0' max='3' postag='DA.+|DI.+|Z0.+|AQ.+' postag_regexp='yes'/>
+                    <token regexp='yes'>segundos?|minutos?|horas?|dias?|semanas?|mês|meses|anos?|décadas?|séculos?|tempo</token>
+                    <token inflected='yes'>passar</token>
+                    <example>Em dois dias passaram desde a fronteira até ao litoral.</example>
+                </antipattern>
 
-        <antipattern>
-            <token inflected='yes'>passar
-            <exception scope='previous' postag_regexp='yes' postag='SENT_START|RG|CS|_PUNCT|RM'/>
-        </token>
-        <token min="0" max="1" postag='DA.+|DI.+' postag_regexp='yes'/>
-        <token min="0" max="1" postag='Z0.+' postag_regexp='yes'/>
-        <token regexp='yes'>&expressoes_de_tempo_simples;</token>
-        <token postag='SPS00|(SPS00:)?D[AI].+|V.+|NC.+|AQ.+|RG' postag_regexp='yes'>
-        </token>
-        <example>Eu passei doze horas no trem.</example>
-        <example>Onde você vai passar o Dia das Mães?</example>
-        <example>No ano passado, ele passou três meses no mar.</example>
-        <example>Ele passou três anos na prisão.</example>
-        <example>Preferiria passar o dia em casa, dormindo.</example>
-        <example>Consigo passar meses sem uma bebida alcoólica, mas nem mesmo uma hora sem um cigarro.</example>
-        <example>Tom passou alguns anos em Boston quando estava na faculdade.</example>
-        <example>Nós passamos três dias em Bagdá.</example>
-        <example>Neste ano passei dias tão bonitos no exterior como no ano passado.</example>
-        <example>Minha mãe passa o dia inteiro limpando.</example>
-        <example>Tom passou o dia inteiro lendo na cama.</example>
-        <example>Ontem Tom passou o dia todo mandriando.</example>
-        <example>Ele acreditava que era macaco, e passava dias inteiros nas árvores.</example>
-    </antipattern>
-
-    <antipattern>
-        <token postag='RG|CS|NC.+|AQ.+' postag_regexp='yes'/>
-        <token inflected='yes'>passar
-        <exception postag_regexp='yes' postag='VMP00.+'/>
-        <exception scope="previous" postag_regexp='no' postag='SENT_START'/>
-    </token>
-    <token min="0" max="1" postag='DA.+|DI.+' postag_regexp='yes'/>
-    <token min="0" max="1" postag='Z0.+' postag_regexp='yes'/>
-    <token regexp='yes'>&expressoes_de_tempo_simples;</token>
-    <token postag='SPS00|(SPS00:)?D[AI].+|DA.+|DI.+|V.+|_PUNCT' postag_regexp='yes'>
-        <exception regexp='no'>desde</exception>
-        <exception scope="next" regexp='yes'>&meses_ano_abrev;|&meses_ano;|&dias_semana_abrev;|&dias_semana;|&partes_do_dia;|&expressoes_de_tempo;</exception>
-    </token>
-    <example>Após passar quatro anos sem recrutar novos astronautas, a Nasa anunciou hoje que voltará a aceitar inscrições d...</example>
-    <example>Após passar dezoito meses em treino na Cidade das Estrelas, Sharman subiu ao espaço em 18 de Maio de 1991 na mi...</example>
-    <example>Passou o dia dos pais em branco.</example>
-    <example>Passo algumas horas do meu dia mantendo o meu site.</example>
-    <example>Passa dois anos na Argélia, primeiro em Orléansville (Chlef) e depois em Argel.</example>
-    <example>Passo o dia inteiro na praia.</example>
-    <example>Passava o dia inteiro lá, tentando se superar a cada dia e assim o fez.</example>
-</antipattern>
-
-<antipattern>
-    <token postag='SENT_START|SPS00' postag_regexp='yes'/>
-    <token inflected='yes'>passar
-    <exception postag_regexp='yes' postag='VMP00.+'/>
-</token>
-<token min="0" max="1" postag='DA.+|DI.+' postag_regexp='yes'/>
-<token min="0" max="1" postag='Z0.+' postag_regexp='yes'/>
-<token regexp='yes'>&expressoes_de_tempo_simples;</token>
-<token postag='SENT_END|SPS00|(SPS00:)?D[AI].+|PD.+|V.+' postag_regexp='yes'>
-    <exception regexp='no'>desde</exception>
-    <exception scope="next" regexp='yes'>&meses_ano_abrev;|&meses_ano;|&dias_semana_abrev;|&dias_semana;|&partes_do_dia;|&expressoes_de_tempo;</exception>
-</token>
-<example>Passo semana sem acessar a conta do facebook e, se saio sem celular, muitas vezes nem faz diferença para ...</example>
-<example>Passo algumas horas do meu dia mantendo o meu site.</example>
-<example>Passa dois anos na Argélia, primeiro em Orléansville (Chlef) e depois em Argel.</example>
-<example>Passo muitas horas a escrever frases para o Tatoeba.</example>
-<example>Eu gosto de pescar; é uma maneira muito relaxante de passar o dia.</example>
-            </antipattern>
-
-            <antipattern>
-                <token inflected='yes'>passar</token>
-                <token postag='(SPS00:)?[DP][ADIPRT].+' postag_regexp='yes'/>
-                <token regexp='yes'>&expressoes_de_tempo_simples;</token>
-                <token postag='(SPS00:)?[DP][ADIPRT].+' postag_regexp='yes'/>
-                <token postag='V.+' postag_regexp='yes'/>
-                <example>Ela chega e passa o dia a gritar com o Rui.</example>
-            </antipattern>
-
-            <!-- Subrule1: -->
-            <rule>
                 <pattern>
-                    <token regexp='yes'>&expressoes_de_tempo_simples;</token>
+                    <token regexp='yes'>segundos?|minutos?|horas?|dias?|semanas?|mês|meses|anos?|décadas?|séculos?|tempo</token>
                     <marker>
-                        <token inflected='yes'>passar
-                        <exception postag_regexp='yes' postag='VMIS[12].+|VMIP1.+'/>
-                    </token>
-                </marker>
-                <token>
-                    <exception postag_regexp='yes' postag='NC.+|AQ.+|DA.+|DI.+'/>
-                    <exception regexp='yes'>a|por</exception> <!-- SPS00 can't be used above or will remove good results -->
-                </token>
-            </pattern>
-            <message>Num contexto formal, é preferível escrever 'decorrer'.</message>
-            <suggestion><match no='2' postag='V.+' postag_regexp='yes'>decorrer</match></suggestion>
-            <example correction="decorreram">Dez minutos <marker>passaram</marker> desde o início do show.</example>
-        </rule>
+                        <token inflected='yes' postag='VM[IS].3[SP]0' postag_regexp='yes'>passar</token>
+                    </marker>
+                    <token>desde</token>
+                </pattern>
+                <message>Num contexto formal, quando se refere ao tempo decorrido, prefira o verbo «decorrer».</message>
+                <suggestion><match no='2' postag='VM[IS].3[SP]0' postag_regexp='yes'>decorrer</match></suggestion>
+                <example correction="decorreram">Dez minutos <marker>passaram</marker> desde o início da apresentação.</example>
+                <example correction="decorreu">Um ano <marker>passou</marker> desde a publicação do artigo.</example>
+                <example correction="decorreram">Várias semanas <marker>passaram</marker> desde que iniciámos a investigação.</example>
+                <example>As horas passaram a ser contabilizadas de outra forma.</example>
+                <example>As semanas passaram depressa.</example>
+                <example>O casamento deles acabou no ano passado.</example>
+            </rule>
 
-        <!-- Subrule2: -->
-        <rule>
-            <pattern>
-                <marker>
-                    <token inflected='yes'>passar
-                    <exception scope='previous' regexp='yes'>&pronomes_retos;|sempre|para|que</exception>
-                    <exception scope='previous' postag_regexp='yes' postag='SPS00:DA.+'/> <!-- "no passado dia" -->
-                    <exception scope='previous' postag_regexp='yes' postag='VMIP3.+|VMN0000'/>
-                    <exception postag_regexp='yes' postag='VMI[CFI].+|VMIS[12].+|VMIP1.+'/>
-                </token>
-            </marker>
-            <token min="0" max="1" postag='DA.+|DI.+' postag_regexp='yes'/>
-            <token min="0" max="1" postag='Z0.+' postag_regexp='yes'/>
-            <token regexp='yes'>&expressoes_de_tempo_simples;
-            <exception scope='next' postag_regexp='yes' postag='V.+|CC|Z0.+'/>
-            <exception scope='next' regexp='no'>ao</exception> <!-- "ao lado de" (SPS00+SPS00+SPS00: SPS00 can't be used above or will remove good results) -->
-        </token>
-    </pattern>
-    <message>Num contexto formal, é preferível escrever 'decorrer'.</message>
-    <suggestion><match no='1' postag='V.+' postag_regexp='yes'>decorrer</match></suggestion>
-    <example correction="Decorridos"><marker>Passados</marker> os 30 dias tudo mudou.</example>
-    <example correction="Decorreram"><marker>Passaram</marker> horas desde o início do show.</example>
-</rule>
+            <rule> <!-- Temporal subject + verb + sentence-ending punctuation -->
+                <pattern>
+                    <token postag='SENT_START'/>
+                    <token postag='DA.+|DI.+|Z0.+' postag_regexp='yes'/>
+                    <token regexp='yes'>segundos?|minutos?|horas?|dias?|semanas?|mês|meses|anos?|décadas?|séculos?</token>
+                    <marker>
+                        <token inflected='yes' postag='VMIS3[SP]0' postag_regexp='yes'>passar</token>
+                    </marker>
+                    <token regexp='yes'>[.!?]</token>
+                </pattern>
+                <message>Num contexto formal, quando se refere ao tempo decorrido, prefira o verbo «decorrer».</message>
+                <suggestion><match no='4' postag='VMIS3[SP]0' postag_regexp='yes'>decorrer</match></suggestion>
+                <example correction="decorreram">Dois anos <marker>passaram</marker>.</example>
+                <example correction="decorreu">Um mês <marker>passou</marker>.</example>
+                <example correction="decorreram">Várias semanas <marker>passaram</marker>.</example>
+                <example>As horas passaram a ser registadas automaticamente.</example>
+                <example>Os dias passaram rapidamente.</example>
+                <example>O tempo passa depressa.</example>
+            </rule>
+
+            <rule> <!-- Sentence-initial verb + temporal subject + desde -->
+                <pattern>
+                    <token postag='SENT_START'/>
+                    <marker>
+                        <token inflected='yes' postag='VM[IS].3[SP]0' postag_regexp='yes'>passar</token>
+                    </marker>
+                    <token min='0' max='1' postag='DA.+|DI.+' postag_regexp='yes'/>
+                    <token min='0' max='1' postag='Z0.+' postag_regexp='yes'/>
+                    <token regexp='yes'>segundos?|minutos?|horas?|dias?|semanas?|mês|meses|anos?|décadas?|séculos?|tempo</token>
+                    <token>desde</token>
+                </pattern>
+                <message>Num contexto formal, quando se refere ao tempo decorrido, prefira o verbo «decorrer».</message>
+                <suggestion><match no='2' postag='VM[IS].3[SP]0' postag_regexp='yes'>decorrer</match></suggestion>
+                <example correction="Decorreram"><marker>Passaram</marker> horas desde o início da apresentação.</example>
+                <example correction="Decorreram"><marker>Passaram</marker> três anos desde a publicação do estudo.</example>
+                <example correction="Decorreu"><marker>Passou</marker> um mês desde a última reunião.</example>
+                <example correction="Decorreram"><marker>Passaram</marker> várias semanas desde o incidente.</example>
+                <example>Passou três anos na prisão.</example>
+                <example>Passou o dia inteiro na praia.</example>
+                <example>Passo muitas horas a escrever artigos.</example>
+                <example>Passaram três dias em Lisboa.</example>
+                <example>Passou algumas horas a estudar.</example>
+                <example>Passou o dia dos pais em casa.</example>
+                <example>Ele passou três meses no estrangeiro.</example>
+                <example>Ela chega e passa o dia a gritar com o Rui.</example>
+                <example>Passaram três dias.</example>
+            </rule>
+
+            <rule> <!-- Absolute participial construction -->
+                <pattern>
+                    <token postag='SENT_START'/>
+                    <marker>
+                        <token inflected='yes' postag='VMP00[SP][MF]' postag_regexp='yes'>passar</token>
+                    </marker>
+                    <token min='0' max='1' postag='DA.+|DI.+' postag_regexp='yes'/>
+                    <token min='0' max='1' postag='Z0.+' postag_regexp='yes'/>
+                    <token regexp='yes'>segundos?|minutos?|horas?|dias?|semanas?|mês|meses|anos?|décadas?|séculos?|tempo</token>
+                    <token regexp='yes'>,|tudo|nada</token>
+                </pattern>
+                <message>Num contexto formal, quando se refere ao tempo decorrido, prefira o verbo «decorrer».</message>
+                <suggestion><match no='2' postag='VMP00[SP][MF]' postag_regexp='yes'>decorrer</match></suggestion>
+                <example correction="Decorridos"><marker>Passados</marker> os 30 dias tudo mudou.</example>
+                <example correction="Decorridas"><marker>Passadas</marker> algumas horas, retomámos a investigação.</example>
+                <example correction="Decorrido"><marker>Passado</marker> um ano, publicámos os resultados.</example>
+                <example correction="Decorrida"><marker>Passada</marker> uma semana, repetimos a experiência.</example>
+                <example correction="Decorridos"><marker>Passados</marker> três meses, recebemos uma resposta.</example>
+                <example>Passados três dias na praia, regressámos a casa.</example>
+                <example>Passadas várias horas a estudar, decidiu descansar.</example>
+                <example>Passado o dia em Lisboa, regressou à Amadora.</example>
+                <example>A minha irmã visitou-me no ano passado.</example>
+                <example>Na semana passada, publicámos um artigo.</example>
+            </rule>
 
         </rulegroup>
 
@@ -3693,35 +4043,93 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
       </rule>
 
 
-    <rule id='TIVER_ESTIVER' name='🇵🇹🤵 tiver/estiver' tone_tags="formal">
+    <rule id='TIVER_ESTIVER' name="🇵🇹🤵 'Ter a + infinitivo' → 'Estar a + infinitivo'" type='style' tone_tags='formal'>
+        <!-- Rewritten with ChatGPT 6.2 for enhanced accuracy and compatibility with the 2026+ disambiguator -->
+
         <antipattern>
-            <token postag='NC.+|AQ.+|CS|RG' postag_regexp='yes'/>
-            <token regexp='yes'>teve|tiveste|tiver|tiveres|tiverem|tivermos|tiveram</token>
-            <token regexp='no'>a</token>
-            <token postag='VMN0000' postag_regexp='no'/>
-            <token postag='SPS00|CS' postag_regexp='yes'/>
-            <example>Quando tiver a ver com isso.</example>
-            <example>Faz o que tiveres a fazer com o documento.</example>
-            <example>Faz o que tiveres a fazer que isso basta.</example>
-            <example>Faz o que tiveres a fazer desde que seja o certo.</example>
-            <example>Alguns dos meus filmes tiveram a ver com lares desfeitos.</example>
+            <token regexp='yes'>o|a|os|as|aquilo|tudo|algo|nada</token>
+            <token>que</token>
+            <token min='0' max='4' postag='R.+|PP.+|D.+|N.+' postag_regexp='yes'/>
+            <token regexp='yes'>tive|tiveste|teve|tivemos|tivestes|tiveram|tiver|tiveres|tivermos|tiverdes|tiverem</token>
+            <token>a</token>
+            <token postag='VMN0000'/>
         </antipattern>
+
+        <antipattern>
+            <token postag='NC.+' postag_regexp='yes'/>
+            <token postag='PR.+' postag_regexp='yes'>que</token>
+            <token min='0' max='4' postag='R.+|PP.+|D.+|N.+' postag_regexp='yes'/>
+            <token regexp='yes'>tive|tiveste|teve|tivemos|tivestes|tiveram|tiver|tiveres|tivermos|tiverdes|tiverem</token>
+            <token>a</token>
+            <token postag='VMN0000'/>
+        </antipattern>
+
+        <antipattern>
+            <token regexp='yes'>quanto|algo|nada|tudo|muito|pouco|mais|menos</token>
+            <token min='0' max='2' postag='R.+|PP.+' postag_regexp='yes'/>
+            <token regexp='yes'>tive|tiveste|teve|tivemos|tivestes|tiveram|tiver|tiveres|tivermos|tiverdes|tiverem</token>
+            <token>a</token>
+            <token postag='VMN0000'/>
+        </antipattern>
+
+        <antipattern>
+            <token regexp='yes'>me|te|o|a|nos|vos|os|as</token>
+            <token regexp='yes'>tive|tiveste|teve|tivemos|tivestes|tiveram|tiver|tiveres|tivermos|tiverdes|tiverem</token>
+            <token>a</token>
+            <token postag='VMN0000'/>
+        </antipattern>
+
+        <antipattern>
+            <token regexp='yes'>tive|tiveste|teve|tivemos|tivestes|tiveram|tiver|tiveres|tivermos|tiverdes|tiverem</token>
+            <token>a</token>
+            <token>ver</token>
+            <token min='0' max='2' postag='R.+' postag_regexp='yes'/>
+            <token postag='SPS00|CC|CS' postag_regexp='yes'/>
+        </antipattern>
+
         <pattern>
             <marker>
-                <token regexp='yes'>teve|tiveste|tiver|tiveres|tiverem|tivermos|tiveram</token>
+                <token regexp='yes'>tive|tiveste|teve|tivemos|tivestes|tiveram|tiver|tiveres|tivermos|tiverdes|tiverem</token>
             </marker>
-            <token regexp='no'>a</token>
-            <token postag='VMN0000' postag_regexp='no'/>
+            <token>a</token>
+            <token postag='VMN0000'/>
         </pattern>
-        <message>Possível confusão de termos.</message>
+        <message>Para exprimir uma ação em curso, pondere utilizar o verbo &quot;estar&quot; em vez de &quot;ter&quot;.</message>
         <suggestion><match no='1' postag='V.+' postag_regexp='yes'>estar</match></suggestion>
+        <example correction="Estive"><marker>Tive</marker> a estudar durante toda a manhã.</example>
+        <example correction="estiveste">Ontem <marker>tiveste</marker> a trabalhar até tarde.</example>
+        <example correction="esteve">Ele <marker>teve</marker> a dormir toda a tarde.</example>
+        <example correction="estivemos">Nós <marker>tivemos</marker> a conversar durante horas.</example>
+        <example correction="estiver">Quando <marker>tiver</marker> a estudar, não me incomodes.</example>
+        <example correction="estiveres">Quando <marker>tiveres</marker> a trabalhar, desliga o telemóvel.</example>
+        <example correction="estivermos">Quando <marker>tivermos</marker> a viajar, enviaremos fotografias.</example>
+        <example correction="estiverem">Quando <marker>tiverem</marker> a jogar, não os perturbes.</example>
         <example correction="esteve">Ele <marker>teve</marker> a ver TV.</example>
-        <example correction="estiveste">Quando <marker>tiveste</marker> a ver TV.</example>
-        <example correction="estiver">Quando <marker>tiver</marker> a ver TV.</example>
-        <example correction="estiveres">Quando <marker>tiveres</marker> a ver TV.</example>
-        <example correction="estiverem">Quando <marker>tiverem</marker> a ver TV.</example>
-        <example correction="estivermos">Quando <marker>tivermos</marker> a ver TV.</example>
+        <example correction="estiveste">Ontem <marker>tiveste</marker> a ver televisão.</example>
+        <example correction="estiver">Quando <marker>tiver</marker> a ver televisão, não me incomodes.</example>
         <example correction="estiveram">Elas <marker>tiveram</marker> a ver TV.</example>
+        <example correction="esteve">Ele disse que <marker>teve</marker> a ver TV.</example>
+        <example correction="estiveste">Soube que <marker>tiveste</marker> a trabalhar ontem.</example>
+        <example correction="esteve">Ele disse que a equipa <marker>teve</marker> a ver televisão.</example>
+        <example correction="esteve">Ele disse que lhe <marker>teve</marker> a explicar a matéria.</example>
+        <example correction="esteve">Ele disse que lhes <marker>teve</marker> a explicar o problema.</example>
+        <example>Faz o que tiveres a fazer.</example>
+        <example>Faz o que a equipa tiver a fazer.</example>
+        <example>Os funcionários que teve a trabalhar na empresa eram competentes.</example>
+        <example>Os trabalhos que a equipa tiver a fazer serão registados.</example>
+        <example>Quando tiveres a oportunidade de estudar, aproveita-a.</example>
+        <example>Quando tiver a ver com isso, avisa-me.</example>
+        <example>Alguns dos meus filmes tiveram a ver com lares desfeitos.</example>
+        <example>Não sei o que isso pode ter a ver com o assunto.</example>
+        <example>Tudo o que tiver a ver com informática interessa-me.</example>
+        <example>O problema teve diretamente a ver com a decisão anterior.</example>
+        <example>O problema teve a ver diretamente com a decisão anterior.</example>
+        <example>O resultado teve a ver e não com a sorte.</example>
+        <example>Se nada tiver a acrescentar, podemos terminar a reunião.</example>
+        <example>Se muito tiver a ganhar com a decisão, deverá ponderá-la.</example>
+        <example>Ela disse que os teve a trabalhar na empresa.</example>
+        <example>O diretor afirmou que nos teve a trabalhar durante o fim de semana.</example>
+        <example>O treinador disse que me teve a correr durante duas horas.</example>
     </rule>
 
 
@@ -3752,7 +4160,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
 
 
 
-  <category id='ACADEMIC_SCIENTIFIC_PT_PT' name="🇵🇹🎓🔬 Regras académicas e científicas" type="other">
+  <category id='ACADEMIC_SCIENTIFIC_PT_PT' name="🇵🇹🎓🔬 Regras académicas e científicas" type='style' tone_tags='academic'>
 
 
       <rule id='CIENTÍFICO_ROUBAR_FURTAR_IDENTIDADE_USURPAR' name="🇵🇹🔬 Roubar/furtar identidade → usurpar" type='style' tone_tags='academic'>
@@ -4194,11 +4602,11 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
 
 
 
-    <category id='REDUNDANCY_PT_PT' name="🇵🇹 Pleonasmos/Redundância" tone_tags="clarity">
+    <category id='REDUNDANCY_PT_PT' name="🇵🇹💬 Pleonasmos/Redundância" type='style' tone_tags='clarity'>
         <!-- IDEA shorten_it -->
 
 
-        <rule id='REDUNDANCY_24' name="🇵🇹[Pleonasmo] 24 horas por dia">
+        <rule id='REDUNDANCY_24' name="🇵🇹💬 24 horas por dia">
             <pattern>
                 <token>24</token>
                 <token regexp='yes'>horas?</token>
@@ -4211,7 +4619,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_5_AGRAVAR' name='🇵🇹[Pleonasmo] agravar ainda mais'>
+        <rule id='REDUNDANCY_5_AGRAVAR' name='🇵🇹💬 agravar ainda mais'>
             <pattern>
                 <token inflected='yes'>agravar</token>
                 <token>ainda</token>
@@ -4223,7 +4631,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_8_AUMENTAR' name='🇵🇹[Pleonasmo] aumentar ainda mais'>
+        <rule id='REDUNDANCY_8_AUMENTAR' name='🇵🇹💬 aumentar ainda mais'>
             <pattern>
                 <token inflected='yes'>aumentar</token>
                 <token>ainda</token>
@@ -4235,7 +4643,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_11_AVISAR' name='🇵🇹[Pleonasmo] avisar com antecedência'>
+        <rule id='REDUNDANCY_11_AVISAR' name='🇵🇹💬 avisar com antecedência'>
             <pattern>
                 <token inflected='yes'>avisar</token>
                 <token>com</token>
@@ -4247,7 +4655,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_PALMAS' name="🇵🇹[Pleonasmo] Bater palmas">
+        <rule id='REDUNDANCY_PALMAS' name="🇵🇹💬 Bater palmas">
             <pattern>
                 <token inflected='yes'>bater</token>
                 <token>palmas</token>
@@ -4261,7 +4669,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_12_CLASSIFICAR' name='🇵🇹[Pleonasmo] classificar em grupos'>
+        <rule id='REDUNDANCY_12_CLASSIFICAR' name='🇵🇹💬 classificar em grupos'>
             <pattern>
                 <token inflected='yes'>classificar</token>
                 <token>em</token>
@@ -4273,7 +4681,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_11_COMPARECER' name='🇵🇹[Pleonasmo] Comparecer em pessoa'>
+        <rule id='REDUNDANCY_11_COMPARECER' name='🇵🇹💬 Comparecer em pessoa'>
             <pattern>
                 <token inflected='yes'>comparecer</token>
                 <token>em</token>
@@ -4285,7 +4693,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_COMPARECER' name="🇵🇹[Pleonasmo] Comparecer pessoalmente">
+        <rule id='REDUNDANCY_COMPARECER' name="🇵🇹💬 Comparecer pessoalmente">
             <pattern>
                 <token inflected='yes'>comparecer</token>
                 <token>pessoalmente</token>
@@ -4296,7 +4704,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_16_COMPETIR' name='🇵🇹[Pleonasmo] competir uns com os outros'>
+        <rule id='REDUNDANCY_16_COMPETIR' name='🇵🇹💬 competir uns com os outros'>
             <pattern>
                 <token inflected='yes'>competir</token>
                 <token>uns</token>
@@ -4310,7 +4718,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_CONVIVER' name="🇵🇹[Pleonasmo] Conviver juntos">
+        <rule id='REDUNDANCY_CONVIVER' name="🇵🇹💬 Conviver juntos">
             <pattern>
                 <token inflected='yes'>conviver</token>
                 <token regexp='yes'>juntos?</token>
@@ -4321,7 +4729,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_CRIAR' name="🇵🇹[Pleonasmo] Criar novas">
+        <rule id='REDUNDANCY_CRIAR' name="🇵🇹💬 Criar novas">
             <pattern>
                 <token inflected='yes'>criar</token>
                 <token min='0' regexp='yes'>u[nm]a?s?</token>
@@ -4334,7 +4742,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_CHAPEU' name="🇵🇹[Pleonasmo] De chapéu">
+        <rule id='REDUNDANCY_CHAPEU' name="🇵🇹💬 De chapéu">
             <pattern>
                 <token>de</token>
                 <token inflected='yes'>chapéu</token>
@@ -4347,7 +4755,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_19_DETALHES' name='🇵🇹[Pleonasmo] Detalhes minuciosos'>
+        <rule id='REDUNDANCY_19_DETALHES' name='🇵🇹💬 Detalhes minuciosos'>
             <pattern>
                 <token regexp='yes'>detalhes?</token>
                 <token regexp='yes'>minuciosos?</token>
@@ -4358,7 +4766,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_ELO' name="🇵🇹[Pleonasmo] Elo de ligação">
+        <rule id='REDUNDANCY_ELO' name="🇵🇹💬 Elo de ligação">
             <pattern>
                 <token inflected='yes'>elo</token>
                 <token>de</token>
@@ -4370,7 +4778,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_27_EXPRESSAMENTE' name='🇵🇹[Pleonasmo] Expressamente proibido'>
+        <rule id='REDUNDANCY_27_EXPRESSAMENTE' name='🇵🇹💬 Expressamente proibido'>
             <pattern>
                 <token>expressamente</token>
                 <token regexp='yes'>proibid[ao]s?</token>
@@ -4381,7 +4789,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_28_EXULTAR' name='🇵🇹[Pleonasmo] Exultar de alegria'>
+        <rule id='REDUNDANCY_28_EXULTAR' name='🇵🇹💬 Exultar de alegria'>
             <pattern>
                 <token regexp='yes'>exult.+</token>
                 <token>de</token>
@@ -4393,7 +4801,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_22_EXULTAR' name='🇵🇹[Pleonasmo] exultar de felicidade'>
+        <rule id='REDUNDANCY_22_EXULTAR' name='🇵🇹💬 exultar de felicidade'>
             <pattern>
                 <token inflected='yes'>exultar</token>
                 <token>de</token>
@@ -4405,7 +4813,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_32_HABITAT' name='🇵🇹[Pleonasmo] Habitat natural'>
+        <rule id='REDUNDANCY_32_HABITAT' name='🇵🇹💬 Habitat natural'>
             <pattern>
                 <token regexp='yes'>habitats?</token>
                 <token regexp='yes'>natura(?:l|is)</token>
@@ -4416,7 +4824,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_NAO_HAVER_MAIS' name="🇵🇹[Pleonasmo] Já não há mais">
+        <rule id='REDUNDANCY_NAO_HAVER_MAIS' name="🇵🇹💬 Já não há mais">
             <pattern>
                 <token>já</token>
                 <token>não</token>
@@ -4429,7 +4837,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_34_JUNTAMENTE' name='🇵🇹[Pleonasmo] Juntamente com'>
+        <rule id='REDUNDANCY_34_JUNTAMENTE' name='🇵🇹💬 Juntamente com'>
             <pattern>
                 <token inflected='yes'>juntamente</token>
                 <token>com</token>
@@ -4440,7 +4848,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_35_LIVRE' name='🇵🇹[Pleonasmo] Livre escolha' default='off'>
+        <rule id='REDUNDANCY_35_LIVRE' name='🇵🇹💬 Livre escolha' default='off'>
             <pattern>
                 <token inflected='yes'>livre</token>
                 <token>escolha</token>
@@ -4451,7 +4859,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_24_MANTER' name='🇵🇹[Pleonasmo] manter a mesma'>
+        <rule id='REDUNDANCY_24_MANTER' name='🇵🇹💬 manter a mesma'>
             <pattern>
                 <token inflected='yes'>manter</token>
                 <token regexp='yes'>[ao]s?</token>
@@ -4463,7 +4871,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_39_OPINIÃO' name='🇵🇹[Pleonasmo] Opinião individual'>
+        <rule id='REDUNDANCY_39_OPINIÃO' name='🇵🇹💬 Opinião individual'>
             <pattern>
                 <token regexp='yes'>opini(?:ão|ões)</token>
                 <token regexp='yes'>individu(?:al|ais)</token>
@@ -4474,7 +4882,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_PAÍSES' name="🇵🇹[Pleonasmo] Países do mundo">
+        <rule id='REDUNDANCY_PAÍSES' name="🇵🇹💬 Países do mundo">
             <antipattern>
                 <token><exception postag='Z.+|DI.+|DA.+' postag_regexp='yes'/></token>
                 <token inflected='yes'>país</token>
@@ -4495,7 +4903,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_48_PROPRIEDADES' name='🇵🇹[Pleonasmo] Propriedades características'>
+        <rule id='REDUNDANCY_48_PROPRIEDADES' name='🇵🇹💬 Propriedades características'>
             <pattern>
                 <token regexp='yes'>propriedades?</token>
                 <token regexp='yes'>carac?terísticas?</token>
@@ -4506,7 +4914,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_32_RECORDAR' name='🇵🇹[Pleonasmo] recordar o passado'>
+        <rule id='REDUNDANCY_32_RECORDAR' name='🇵🇹💬 recordar o passado'>
             <pattern>
                 <token inflected='yes'>recordar</token>
                 <token>o</token>
@@ -4518,7 +4926,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_37_REPETIR' name='🇵🇹[Pleonasmo] repetir novamente'>
+        <rule id='REDUNDANCY_37_REPETIR' name='🇵🇹💬 repetir novamente'>
             <pattern>
                 <token inflected='yes'>repetir</token>
                 <token>novamente</token>
@@ -4529,7 +4937,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_SEGUIR_EM_FRENTE' name="🇵🇹[Pleonasmo] Seguir em frente">
+        <rule id='REDUNDANCY_SEGUIR_EM_FRENTE' name="🇵🇹💬 Seguir em frente">
             <pattern>
                 <marker>
                     <token inflected='yes'>seguir</token>
@@ -4544,7 +4952,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_SI_MESMO' name="🇵🇹[Pleonasmo] Si mesmo" default="off">
+        <rule id='REDUNDANCY_SI_MESMO' name="🇵🇹💬 Si mesmo" default="off">
             <pattern>
                 <token>si</token>
                 <token inflected='yes'>mesmo</token>
@@ -4555,7 +4963,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_41_SOLETRAR' name='🇵🇹[Pleonasmo] soletrar em detalhe'>
+        <rule id='REDUNDANCY_41_SOLETRAR' name='🇵🇹💬 soletrar em detalhe'>
             <pattern>
                 <token inflected='yes'>soletrar</token>
                 <token min='0'>em</token>
@@ -4567,7 +4975,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_42_TESTEMUNHAR' name='🇵🇹[Pleonasmo] testemunhar in loco o facto'>
+        <rule id='REDUNDANCY_42_TESTEMUNHAR' name='🇵🇹💬 testemunhar in loco o facto'>
             <pattern>
                 <token inflected='yes'>testemunhar</token>
                 <token min='0' regexp='yes'>os?</token>
@@ -4583,7 +4991,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='REDUNDANCY_63_VIVER' name='🇵🇹[Pleonasmo] Viver a vida'>
+        <rule id='REDUNDANCY_63_VIVER' name='🇵🇹💬 Viver a vida'>
             <pattern>
                 <token inflected='yes'>viver</token>
                 <token>a</token>
@@ -4593,11 +5001,13 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <suggestion>\1</suggestion>
             <example correction='viver'><marker>viver a vida</marker>.</example>
         </rule>
+
+
     </category>
 
 
 
-    <category id='SHORTEN_IT_PT_PT' name="🇵🇹✂️ Linguagem concisa" type="style">
+    <category id='SHORTEN_IT_PT_PT' name="🇵🇹✂️ Linguagem concisa" type='style'>
 
 
     <rulegroup id='SIMPLIFICAR_DE_VOCÊS_VOSSO_SEU' name="🇵🇹✂️ 'de vocês' → vosso/seu" tone_tags='objective'>
@@ -4683,19 +5093,40 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
     </rulegroup>
 
 
-    <rule id='AVIÃO_DE_COMBATE_PT_PT' name="🇵🇹✂️ Avião de combate → caça" tone_tags="objective">
-        <!-- Used ChatGPT 4o for enhancements and extra accuracy -->
-        <!-- With "aeronave" there was the problem of it being a female word messing the suggestions -->
-        <pattern>
-            <token regexp='yes'>avi(ão|ões)|aeroplanos?|caças?|jac?tos?</token>
-            <token>de</token>
-            <token regexp='yes'>combate|guerra</token>
-        </pattern>
-        <message>Substitua o termo por &quot;caça&quot; apenas quando se referir a aeronaves de combate aéreo.</message>
-        <suggestion><match no='1' postag='NC.(.)000' postag_replace='NCC$1000'>caça</match></suggestion>
-        <example correction="caça">O <marker>avião de combate</marker> é muito rápido.</example>
-        <example correction="caças">Os <marker>aviões de combate</marker> são muito rápidos.</example>
-    </rule>
+    <rulegroup id='AVIÃO_DE_COMBATE_PT_PT' name="🇵🇹✂️ Avião de combate → caça" type='style' tone_tags='objective' tags='picky'>
+        <!-- IDEA shorten_it -->
+        <!-- Rewritten with ChatGPT 6.2 and new disambiguator for 2026+ -->
+
+        <rule>
+            <pattern>
+                <token regexp='yes'>avião|aeroplano</token>
+                <token>de</token>
+                <token>combate
+                    <exception scope='next' regexp='yes'>a|ao|aos|à|às</exception>
+                </token>
+            </pattern>
+            <message>Para tornar a frase mais concisa, pondere utilizar &quot;caça&quot;, caso se refira especificamente a um avião de caça.</message>
+            <suggestion>caça</suggestion>
+            <example correction="caça">O <marker>avião de combate</marker> é muito rápido.</example>
+            <example>O avião de combate a incêndios sobrevoou a região.</example>
+            <example>O avião de guerra foi desativado.</example>
+        </rule>
+
+        <rule>
+            <pattern>
+                <token regexp='yes'>aviões|aeroplanos</token>
+                <token>de</token>
+                <token>combate
+                    <exception scope='next' regexp='yes'>a|ao|aos|à|às</exception>
+                </token>
+            </pattern>
+            <message>Para tornar a frase mais concisa, pondere utilizar &quot;caças&quot;, caso se refira especificamente a aviões de caça.</message>
+            <suggestion>caças</suggestion>
+            <example correction="caças">Os <marker>aviões de combate</marker> são muito rápidos.</example>
+            <example>Os aviões de combate a incêndios chegaram ontem.</example>
+            <example>Os aviões de guerra foram desativados.</example>
+        </rule>
+    </rulegroup>
 
 
     <rule id='CHEGAR_AO_FIM_FINDAR_TERMINAR' name="🇵🇹✂️ Chegar ao fim → findar/terminar/acabar" type='style' tone_tags='objective'>
@@ -4750,78 +5181,125 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
       </rule>
 
 
-    <rulegroup id='SIMPLIFICAR_E_ESTAS_ESTES_QUE_PT_PT' name="🇵🇹✂️ E est(a/e)(s) → que" type='style'>
-    <!-- IDEA shorten_it -->
-    <!-- Created by Marco A.G.Pinto with Ricardo Joseh Lima suggestions, Portuguese rule 2022-10-12 (25-JUL-2022+) -->
-    <!--
-        A equação é fulcral no nosso estudo e este suporta diversas variáveis. → A equação é fulcral no nosso estudo que suporta diversas variáveis.
-        A equação é fulcral no nosso estudo e este não suporta diversas variáveis. → A equação é fulcral no nosso estudo que não suporta diversas variáveis.
-        A equação é fulcral na nossa investigação e esta suporta diversas variáveis. → A equação é fulcral na nossa investigação que suporta diversas variáveis.
-        A equação é fulcral na nossa investigação e esta não suporta diversas variáveis. → A equação é fulcral na nossa investigação que não suporta diversas variáveis.
-    -->
+    <rulegroup id='SIMPLIFICAR_E_ESTAS_ESTES_QUE_PT_PT' name="🇵🇹🤵✂️ 'e + pronome demonstrativo' → ', que'" type='style' tone_tags='formal'>
+        <!-- IDEA shorten_it -->
+        <!-- Created by Marco A.G.Pinto with Ricardo Joseh Lima suggestions, 2022-10-12 -->
+        <!-- Rewritten with ChatGPT 6.2 and new disambiguator for 2026+, 2026-12-19 -->
 
-    <!-- global antipatterns to try to avoid false positives by using number agreement -->
+        <!-- Protect gender agreement with common-gender nouns -->
         <antipattern>
-            <token postag='AQ..S.+|NC.S.+' postag_regexp='yes'/>
+            <token postag='D..F[SP].*|AQ.F[SP].*' postag_regexp='yes'/>
+            <token postag='NCC[SP].+' postag_regexp='yes'/>
             <token>e</token>
-            <token postag='PD0.P.+' postag_regexp='yes'/>
-        </antipattern>
-        <antipattern>
-            <token postag='AQ..P.+|NC.P.+' postag_regexp='yes'/>
-            <token>e</token>
-            <token postag='PD0.S.+' postag_regexp='yes'/>
+            <token regexp='yes'>este|estes|esse|esses</token>
         </antipattern>
 
-        <!-- MALE -->
+        <antipattern>
+            <token postag='D..M[SP].*|AQ.M[SP].*' postag_regexp='yes'/>
+            <token postag='NCC[SP].+' postag_regexp='yes'/>
+            <token>e</token>
+            <token regexp='yes'>esta|estas|essa|essas</token>
+        </antipattern>
+
+        <!-- MASCULINE SINGULAR -->
         <rule>
             <pattern>
-                <token postag='AQ.[CM].+|NC[CM].+' postag_regexp='yes'/>
                 <marker>
+                    <token postag='NC[CM]S.+' postag_regexp='yes'/>
                     <token>e</token>
-                    <token postag='PD0M.+' postag_regexp='yes'>
-                        <exception regexp='yes'>[ao]s?|aquel[ae]s?</exception>
-                    </token>
+                    <token regexp='yes' postag='PD0MS.+' postag_regexp='yes'>este|esse</token>
                 </marker>
-                <token min="0" max="2" postag='RN|RG' postag_regexp='yes'> <!-- muitas vezes morriam RG + RG + VMII3P0 -->
-                    <exception postag_regexp='yes' postag='AQ.+|NC.+'/>
+                <token min='0' max='2' postag='RN|RG|RM' postag_regexp='yes'>
+                    <exception postag='AQ.+|NC.+' postag_regexp='yes'/>
                 </token>
-                <token postag='VMI.3.+' postag_regexp='yes'>
-                    <exception regexp='no'>é</exception>
-                    <exception scope="next" regexp='no'>por</exception>
+                <token regexp='yes' postag='VMI.3S.+' postag_regexp='yes'>\p{L}+
+                    <exception>é</exception>
+                    <exception scope='next' regexp='yes'>por|[-‐‑].*</exception>
+                    <exception scope='next' postag='PP...[AD].*' postag_regexp='yes'/>
                 </token>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>que</suggestion>
-            <example correction="que">A equação é fulcral no nosso estudo <marker>e este</marker> suporta diversas variáveis.</example>
-            <example correction="que">A equação é fulcral no nosso estudo <marker>e esse</marker> suporta diversas variáveis.</example>
-            <example correction="que">A equação é fulcral no nosso estudo <marker>e este</marker> não suporta diversas variáveis.</example>
-            <example correction="que">A equação é fulcral no nosso estudo <marker>e esse</marker> não suporta diversas variáveis.</example>
+            <message>Para tornar a frase mais concisa, pondere utilizar uma oração relativa explicativa, caso o pronome demonstrativo retome o nome imediatamente anterior.</message>
+            <suggestion>\1, que</suggestion>
+            <example correction="estudo, que">A equação é fulcral no nosso <marker>estudo e este</marker> suporta diversas variáveis.</example>
+            <example correction="estudo, que">A equação é fulcral no nosso <marker>estudo e esse</marker> não suporta diversas variáveis.</example>
+            <example>O relatório descreve o procedimento e este revelou-se eficaz.</example>
+            <example>O relatório menciona os estudos e este apresenta novas conclusões.</example>
+            <example correction="estudo, que">A equação é fulcral no nosso <marker>estudo e este</marker> geralmente suporta diversas variáveis.</example>
+            <example correction="estudo, que">A equação é fulcral no nosso <marker>estudo e este</marker> normalmente não suporta diversas variáveis.</example>
         </rule>
 
-        <!-- FEMALE -->
+        <!-- FEMININE SINGULAR -->
         <rule>
             <pattern>
-                <token postag='AQ.[CF].+|NC[CF].+' postag_regexp='yes'/>
                 <marker>
+                    <token postag='NC[CF]S.+' postag_regexp='yes'/>
                     <token>e</token>
-                    <token postag='PD0F.+' postag_regexp='yes'>
-                        <exception regexp='yes'>[ao]s?|aquel[ae]s?</exception>
-                    </token>
+                    <token regexp='yes' postag='PD0FS.+' postag_regexp='yes'>esta|essa</token>
                 </marker>
-                <token min="0" max="2" postag='RN|RG' postag_regexp='yes'> <!-- muitas vezes morriam RG + RG + VMII3P0 -->
-                    <exception postag_regexp='yes' postag='AQ.+|NC.+'/>
+                <token min='0' max='2' postag='RN|RG|RM' postag_regexp='yes'>
+                    <exception postag='AQ.+|NC.+' postag_regexp='yes'/>
                 </token>
-                <token postag='VMI.3.+' postag_regexp='yes'>
-                    <exception regexp='no'>é</exception>
-                    <exception scope="next" regexp='no'>por</exception>
+                <token regexp='yes' postag='VMI.3S.+' postag_regexp='yes'>\p{L}+
+                    <exception>é</exception>
+                    <exception scope='next' regexp='yes'>por|[-‐‑].*</exception>
+                    <exception scope='next' postag='PP...[AD].*' postag_regexp='yes'/>
                 </token>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>que</suggestion>
-            <example correction="que">A equação é fulcral na nossa investigação <marker>e esta</marker> suporta diversas variáveis.</example>
-            <example correction="que">A equação é fulcral na nossa investigação <marker>e essa</marker> suporta diversas variáveis.</example>
-            <example correction="que">A equação é fulcral na nossa investigação <marker>e esta</marker> não suporta diversas variáveis.</example>
-            <example correction="que">A equação é fulcral na nossa investigação <marker>e essa</marker> não suporta diversas variáveis.</example>
+            <message>Para tornar a frase mais concisa, pondere utilizar uma oração relativa explicativa, caso o pronome demonstrativo retome o nome imediatamente anterior.</message>
+            <suggestion>\1, que</suggestion>
+            <example correction="investigação, que">A equação é fulcral na nossa <marker>investigação e esta</marker> suporta diversas variáveis.</example>
+            <example correction="investigação, que">A equação é fulcral na nossa <marker>investigação e essa</marker> não suporta diversas variáveis.</example>
+            <example>O investigador apresentou a proposta e esta revelou-se adequada.</example>
+            <example>A investigadora apresentou o estudo e esta respondeu às perguntas.</example>
+        </rule>
+
+        <!-- MASCULINE PLURAL -->
+        <rule>
+            <pattern>
+                <marker>
+                    <token postag='NC[CM]P.+' postag_regexp='yes'/>
+                    <token>e</token>
+                    <token regexp='yes' postag='PD0MP.+' postag_regexp='yes'>estes|esses</token>
+                </marker>
+                <token min='0' max='2' postag='RN|RG|RM' postag_regexp='yes'>
+                    <exception postag='AQ.+|NC.+' postag_regexp='yes'/>
+                </token>
+                <token regexp='yes' postag='VMI.3P.+' postag_regexp='yes'>\p{L}+
+                    <exception scope='next' regexp='yes'>por|[-‐‑].*</exception>
+                    <exception scope='next' postag='PP...[AD].*' postag_regexp='yes'/>
+                </token>
+            </pattern>
+            <message>Para tornar a frase mais concisa, pondere utilizar uma oração relativa explicativa, caso o pronome demonstrativo retome o nome imediatamente anterior.</message>
+            <suggestion>\1, que</suggestion>
+            <example correction="modelos, que">O relatório apresenta vários <marker>modelos e estes</marker> permitem efetuar simulações.</example>
+            <example correction="modelos, que">O relatório apresenta vários <marker>modelos e esses</marker> não incluem todas as variáveis.</example>
+            <example>O relatório descreve os procedimentos e estes revelaram-se eficazes.</example>
+            <example>Os investigadores analisaram o modelo e estes publicaram os resultados.</example>
+        </rule>
+
+        <!-- FEMININE PLURAL -->
+        <rule>
+            <pattern>
+                <marker>
+                    <token postag='NC[CF]P.+' postag_regexp='yes'/>
+                    <token>e</token>
+                    <token regexp='yes' postag='PD0FP.+' postag_regexp='yes'>estas|essas</token>
+                </marker>
+                <token min='0' max='2' postag='RN|RG|RM' postag_regexp='yes'>
+                    <exception postag='AQ.+|NC.+' postag_regexp='yes'/>
+                </token>
+                <token regexp='yes' postag='VMI.3P.+' postag_regexp='yes'>\p{L}+
+                    <exception scope='next' regexp='yes'>por|[-‐‑].*</exception>
+                    <exception scope='next' postag='PP...[AD].*' postag_regexp='yes'/>
+                </token>
+            </pattern>
+            <message>Para tornar a frase mais concisa, pondere utilizar uma oração relativa explicativa, caso o pronome demonstrativo retome o nome imediatamente anterior.</message>
+            <suggestion>\1, que</suggestion>
+            <example correction="equações, que">O estudo apresenta várias <marker>equações e estas</marker> permitem calcular os resultados.</example>
+            <example correction="equações, que">O estudo apresenta várias <marker>equações e essas</marker> ainda não incluem todas as variáveis.</example>
+            <example correction="agentes, que">A comissão ouviu as <marker>agentes e estas</marker> apresentaram propostas.</example>
+            <example>O relatório apresenta as soluções e estas revelaram-se adequadas.</example>
+            <example>As investigadoras analisaram o modelo e estas publicaram os resultados.</example>
         </rule>
 
     </rulegroup>
@@ -4867,160 +5345,154 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
       </rulegroup>
 
 
-<rule id='E_QUE_VERBO_REMOVER_E_PT_PT' name="🇵🇹✂️ E que → que" type="style">
-    <!-- IDEA shorten_it -->
-    <!-- Created by Marco A.G.Pinto with Ricardo Joseh Lima suggestions, Portuguese rule 2022-11-06 (25-JUL-2022+) -->
-    <!--
-        Atenção àquilo que transmite e que permite ao recetor agir corretamente. → Atenção àquilo que transmite que permite ao recetor agir corretamente.
-    -->
+        <rule id='E_QUE_VERBO_REMOVER_E_PT_PT' name="🇵🇹✂️🤵 'e que' → 'que' após nome e adjetivo" type='style' tone_tags='formal'>
+            <!-- IDEA shorten_it -->
+            <!-- Created by Marco A.G.Pinto with Ricardo Joseh Lima suggestions, Portuguese rule 2022-11-06 (25-JUL-2022+) -->
+            <!-- Rewritten with ChatGPT 6.2 and new disambiguator for 2026+ (2026-12-19) -->
 
-    <antipattern>
-        <token postag='DA.+|SPS00:DA.+|CC|RN|RG|V.+|NC.+|AQ.+|NP.+' postag_regexp='yes'>
-            <exception postag_regexp='yes' postag='DI.+'/>
-            <exception scope="previous" postag_regexp='yes' postag='DI.+'/>
-        </token>
-        <token min="0" max="1" postag='_PUNCT' postag_regexp='no'/>
-        <token postag='NC.+|AQ.+|NP.+|V.+|RN' postag_regexp='yes'/>
-        <token>e</token>
-        <token>que</token>
-        <token postag='VMIP3.+' postag_regexp='yes'/>
-        <example>Além disso, as corretoras de valores oferecem profissionais que acompanham os investimentos e que tem o compromisso de auxiliar e assessorar o investidor.</example>
-        <example>...sem dúvida a pior elite que existe hoje no Brasil é a elite política que domina atualmente o Brasil e que faz da corrupção desavergonhada, do aparelhamento do Estado e das Estatais e da nefasta política do...</example>
-        <example>...lhar ou para a aventura, porque um carro que lhe dá duas opções de motorização, gasolina ou híbrido e que inova na sua classe, dá para todos.</example>
-        <example>...olar protege a pele, além do sol, de pequenas sujeiras durante o dia, poeirinhas que a gente não vê e que penetram na pele.</example>
-        <example>...rmar os desejos mais difíceis em sonhos reais, que alimentam sua alma através da essência da poesia e que penetra o nosso íntimo arrancando lágrimas e sorrisos.</example>
-        <example>A melancolia existente em cada encontro, que persiste na paixão e que permanece na despedida.</example>
-        <example>A imagem é apenas um sinal visível do que é bem maior e que transcende o sensível.</example>
-        <example>expliquei a situação para a inspetora a mesma disse que não pode fazer nada e que precisa do DOC.</example>
-        <example>...panhola Fiabee, e que é um sistema corporativo de arquivos na nuvem que permite a colaboração móvel e que cuida da segurança dos dados trocados por seus usuários.</example>
-        <example>Tom disse que não gosta de livros digitais e que prefere os livros físicos.</example>
-        <example>...iberais em geral, é a premissa de que existe um capitalismo puro, bom, saudável, que se auto-regula e que é contaminado e deturpado pelas mãos sujas do Estado ( não seria essa a idéia fixa de maluco?).</example>
-        <example>Dentro dos sistemas de incêndio , existem os painéis de controle, que inteligentes, endereçáveis e que possuem saídas com protocolo aberto (Ethernet TCP IP e Modbus TCP IP) e dentre outros.</example>
-    </antipattern>
-
-    <antipattern>
-        <token postag='SPS00|V.+|DA.+|SPS00:DA.+' postag_regexp='yes'/>
-        <token postag='NC.+|AQ.+|V.+|SPS00' postag_regexp='yes'/>
-        <token min="0" max="1" postag='_PUNCT' postag_regexp='no'/>
-        <token postag='SPS00|SPS00:DA.+|CS' postag_regexp='yes'/>
-        <token postag='NC.+|AQ.+|NP.+|UNKNOWN|V.+' postag_regexp='yes'/>
-        <token>e</token>
-        <token>que</token>
-        <token postag='VMIP3.+' postag_regexp='yes'/>
-        <example>... ou comentário do cliente, aceita que as suas submissões não estão protegidas por direitos de autor e que autoriza a sua publicação no nosso Website.</example>
-        <example>Toda autoridade é delegada por Deus e que precisa ser exercida”, finalizou.</example>
-        <example>Em nota, a AGU (Advogacia-Geral da União) afirmou que ainda não foi intimada sobre a decisão e que vai entrar com um recurso assim que isso acontecer.</example>
-        <example>... acontecerá se houver por parte do usuário a manifestação de que não concorda com a decisão do INSS e que deseja apresentar defesa para embasar o seu recurso.</example>
-        <example>Os tamanhos disponíveis são os mostrados na web em negrito e que permitem selecionar.</example>
-        <example>...tos, os que choram e os que são odiados enquanto “ai” daqueles que são ricos, têm fartura, que riem e que são elogiados?</example>
-    </antipattern>
-
-    <antipattern>
-        <token>e</token>
-        <token>que</token>
-        <token postag='VMIP3.+' postag_regexp='yes'/>
-        <token postag='DA.+|SPS00:DA.+|VMN0000|VMP00.+|NC.+|AQ.+' postag_regexp='yes'/>
-        <token postag='SPS00' postag_regexp='no'/>
-        <token postag='V.+' postag_regexp='yes'/>
-        <example>Dizem que o mulo tem um caráter muito especial e que é difícil de conduzir.</example>
-    </antipattern>
-
-    <pattern>
-        <marker>
-            <token>e
-            <exception scope='previous' postag_regexp='no' postag='SENT_START'/>
-        </token>
-        <token>que</token>
-    </marker>
-    <token postag='VMIP3.+' postag_regexp='yes'/>
-    <token postag='DA.+|SPS00:DA.+|VMN0000|VMP00.+|NC.+|AQ.+' postag_regexp='yes'>
-        <exception postag_regexp='no' postag='RG'/>
-    </token>
-</pattern>
-<message>Em português (europeu) poderá omitir a conjunção 'e'.</message>
-<suggestion>\2</suggestion>
-<suggestion>\1</suggestion>
-<example correction="que|e">Atenção àquilo que transmite <marker>e que</marker> permite ao recetor agir corretamente.</example>
-<example correction="que|e">São regras muito simples <marker>e que</marker> permitem agir corretamente.</example>
-<example>Algo pelo qual você pode se guiar, se orientar e que é algo compartilhado.</example>
-<example>Bolsonaro possui alguém que se comporta dessa maneira e que age conforme os requisitos para o cargo – tanto que foi devidamente reconhecido pelo filho do deput...</example>
-
+            <pattern>
+                <token postag='SENT_START'/>
+                <token regexp='yes' postag='V.+' postag_regexp='yes'>é|são</token>
+                <token min='0' max='1' postag='DA.+|DI.+' postag_regexp='yes'/>
+                <token postag='NC.+' postag_regexp='yes'/>
+                <token min='0' max='1' regexp='yes'>muito|bastante|extremamente|particularmente|relativamente</token>
+                <token postag='AQ.+' postag_regexp='yes'/>
+                <marker>
+                    <token>e</token>
+                    <token>que</token>
+                </marker>
+                <token min='0' max='1'>não</token>
+                <token postag='VMIP3.+' postag_regexp='yes'/>
+            </pattern>
+            <message>Para tornar a frase mais concisa, pondere omitir a conjunção &quot;e&quot;, caso não seja necessário preservar a coordenação da construção original.</message>
+            <suggestion>\8</suggestion>
+            <example correction="que">São regras muito simples <marker>e que</marker> permitem agir corretamente.</example>
+            <example correction="que">É uma ferramenta útil <marker>e que</marker> facilita o trabalho.</example>
+            <example correction="que">É uma solução prática <marker>e que</marker> não exige alterações.</example>
+            <example correction="que">São estratégias eficazes <marker>e que</marker> reduzem os custos.</example>
+            <example correction="que">São medidas eficazes <marker>e que</marker> reduzem os custos.</example>
+            <example>Atenção àquilo que transmite e que permite ao recetor agir corretamente.</example>
+            <example>Tom disse que não gosta de livros digitais e que prefere os livros físicos.</example>
+            <example>É uma ferramenta que analisa os textos e que identifica os erros.</example>
+            <example>São regras simples, claras e que permitem agir corretamente.</example>
+            <example>É uma solução que funciona e que apresenta bons resultados.</example>
+            <example>É uma ferramenta útil que facilita o trabalho.</example>
+            <example>Sei que é uma ferramenta útil e que existem alternativas.</example>
+            <example>Sei que esta é uma ferramenta útil e que existem alternativas.</example>
+            <example>Sei que realmente é uma ferramenta útil e que existem alternativas.</example>
         </rule>
 
 
-    <rulegroup id='SIMPLIFICAR_REPETICAO_AUXILIAR_VERBO' name="🇵🇹✂️ Eliminação da redundância de auxiliar" type='style' tone_tags="objective">
+    <rulegroup id='SIMPLIFICAR_REPETICAO_AUXILIAR_VERBO' name="🇵🇹✂️ Simplificação da repetição do verbo auxiliar" type='style' tone_tags='objective'>
         <!-- IDEA shorten_it -->
         <!-- Created by Marco A.G.Pinto with Ricardo Joseh Lima suggestions, Portuguese rule 2022-10-14 (25-JUL-2022+) -->
-        <!--
-            Após eu insistir muito, o que me foi dito foi para aguardar. → Após eu insistir muito, foi-me dito para aguardar.
-            Após eu insistir muito, o que foi dito foi para aguardar. → Após eu insistir muito, foi dito para aguardar.
-        -->
+        <!-- Rewritten with ChatGPT 6.2 and adapted to the new disambiguator for 2026+ (2026-12-19) -->
 
-        <!-- WITH PRONOUN -->
+        <!-- WITH PRONOUN: SENTENCE START -->
         <rule>
             <pattern>
+                <token postag='SENT_START'/>
                 <marker>
-                    <token regexp='yes'>[ao]s?</token>
+                    <token>o</token>
                     <token>que</token>
-                    <token regexp='yes'>&pronomes_obliquos_sem_a_as_o_os;</token>
-                    <token postag='V.+' postag_regexp='yes'/>
-                    <token postag='V.+' postag_regexp='yes'>
-                        <exception postag_regexp='yes' postag='NC.+|AQ.+'/>
-                    </token>
-                    <token><match no="3"/>
-                        <exception scope='next' postag_regexp='yes' postag='V.+'/>
-                    </token>
+                    <token regexp='yes'>me|te|lhe|nos|vos|lhes</token>
+                    <token regexp='yes'>é|era|foi|fora</token>
+                    <token regexp='yes'>aconselhado|dito|indicado|ordenado|pedido|recomendado|solicitado|sugerido</token>
+                    <token><match no='4'/></token>
                 </marker>
+                <token>para</token>
+                <token postag='VMN0000'/>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>\4-\3 \5</suggestion>
+            <message>Para tornar a frase mais concisa, pondere eliminar a repetição do verbo auxiliar, caso não seja necessário preservar a ênfase da construção original.</message>
+            <suggestion><match no='5' case_conversion='startupper'/>-\4 \6</suggestion>
+            <example correction="Foi-me dito"><marker>O que me foi dito foi</marker> para aguardar.</example>
+            <example correction="Foi-nos recomendado"><marker>O que nos foi recomendado foi</marker> para estudar.</example>
+            <example>O que me foi dito foi uma mentira.</example>
+            <example>O que me foi dito será analisado.</example>
+            <example>O que me será pedido será para aguardar.</example>
+        </rule>
+
+        <!-- WITH PRONOUN: AFTER AN INITIAL TEMPORAL ADJUNCT -->
+        <rule>
+            <pattern>
+                <token postag='SENT_START'/>
+                <token regexp='yes' skip='8'>após|depois|antes</token>
+                <token>,</token>
+                <marker>
+                    <token>o</token>
+                    <token>que</token>
+                    <token regexp='yes'>me|te|lhe|nos|vos|lhes</token>
+                    <token>foi</token>
+                    <token regexp='yes'>aconselhado|dito|indicado|ordenado|pedido|recomendado|solicitado|sugerido</token>
+                    <token>foi</token>
+                </marker>
+                <token>para</token>
+                <token postag='VMN0000'/>
+            </pattern>
+            <message>Para tornar a frase mais concisa, pondere eliminar a repetição do verbo auxiliar, caso não seja necessário preservar a ênfase da construção original.</message>
+            <suggestion>foi-\6 \8</suggestion>
             <example correction="foi-me dito">Após eu insistir muito, <marker>o que me foi dito foi</marker> para aguardar.</example>
+            <example correction="foi-nos pedido">Depois da reunião, <marker>o que nos foi pedido foi</marker> para regressar.</example>
+            <example>Disse que, após a reunião, o que me foi pedido foi para aguardar.</example>
+            <example>Após a reunião, o que me foi dito era para aguardar.</example>
         </rule>
 
-        <!-- WITHOUT PRONOUN (SUGGESTED BY RICARDO JOSEH LIMA)-->
+        <!-- WITHOUT PRONOUN -->
         <rule>
             <pattern>
+                <or>
+                    <token postag='SENT_START'/>
+                    <token regexp='yes'>[,;:]</token>
+                </or>
                 <marker>
-                    <token regexp='yes'>[ao]s?</token>
+                    <token>o</token>
                     <token>que</token>
-                    <token postag='V.+' postag_regexp='yes'/>
-                    <token postag='V.+' postag_regexp='yes'>
-                        <exception postag_regexp='yes' postag='NC.+|AQ.+'/>
-                    </token>
-                    <token><match no="2"/>
-                        <exception scope='next' postag_regexp='yes' postag='V.+'/>
-                    </token>
+                    <token regexp='yes'>é|era|foi|fora|será|seria</token>
+                    <token regexp='yes'>aconselhado|dito|indicado|ordenado|pedido|recomendado|solicitado|sugerido</token>
+                    <token><match no='3'/></token>
                 </marker>
+                <token>para</token>
+                <token postag='VMN0000'/>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>\3 \4</suggestion>
+            <message>Para tornar a frase mais concisa, pondere eliminar a repetição do verbo auxiliar, caso não seja necessário preservar a ênfase da construção original.</message>
+            <suggestion>\4 \5</suggestion>
             <example correction="foi dito">Após eu insistir muito, <marker>o que foi dito foi</marker> para aguardar.</example>
+            <example correction="Foi recomendado"><marker>O que foi recomendado foi</marker> para descansar.</example>
+            <example>O que foi dito foi importante.</example>
+            <example>O que foi feito foi uma obra de arte.</example>
+            <example>O que foi dito foi divulgado ontem.</example>
         </rule>
-
     </rulegroup>
 
 
-    <rule id='SIMPLIFICAR_TAMBÉM_O_VERBO_PT_PT' name="🇵🇹✂️ Evitar redundância de adjetivos" tone_tags='clarity'>
-        <!-- IDEA shorten_it -->
-        <!-- ChatGPT 5 and new disambiguator for 2026+ -->
-        <pattern>
-            <token postag='N.+|AQ.+' postag_regexp='yes'/>
-            <token>que</token>
-            <token postag='V.+' postag_regexp='yes'/>
-            <token min='1' max='2' postag='NC.+|AQ.+' postag_regexp='yes'/>
-            <token min='1' max='3' postag='_PUNCT'/> <!-- max='3' for _TRESPONTOS -->
-            <marker>
-                <token postag='PD.+|DD.+|PP3.+' postag_regexp='yes'/>
-                <token regexp='yes'>até|igualmente|inclusive|também</token>
-                <token><match no='2'/></token>
-                <token><match no='3'/></token>
-            </marker>
-        </pattern>
-        <message>Evite a redundância para melhorar a clareza da perífrase.</message>
-        <suggestion>\6 \7 o \8</suggestion>
-        <example correction="esta também o é">Fiz a formação MULTIBANCO que é obrigatória; <marker>esta também é obrigatória</marker>?</example>
-        <example correction="esta igualmente o é">Fiz a formação que é obrigatória... <marker>esta igualmente é obrigatória</marker>?</example>
-    </rule>
+        <rule id='SIMPLIFICAR_TAMBÉM_O_VERBO_PT_PT' name="🇵🇹✂️ Evitar a repetição do predicativo" type='style' tone_tags='clarity'>
+            <!-- IDEA shorten_it -->
+            <!-- Rewritten with ChatGPT 6.2 and new disambiguator for 2026+ (2026-12-18) -->
+
+            <pattern>
+                <token postag='N.+|AQ.+' postag_regexp='yes'/>
+                <token>que</token>
+                <token regexp='yes'>é|são|era|eram|foi|foram|será|serão|seria|seriam</token>
+                <token postag='AQ.+' postag_regexp='yes'/>
+                <token min='1' max='3' regexp='yes'>[,;:!?…]|\.{1,3}</token>
+                <marker>
+                    <token regexp='yes'>est[ea]s?|ess[ea]s?|aquel[ea]s?|el[ea]s?|isto|isso|aquilo</token>
+                    <token regexp='yes'>até|igualmente|inclusive|inclusivamente|também</token>
+                    <token><match no='2'/></token>
+                    <token postag='AQ.+' postag_regexp='yes'><match no='3'/></token>
+                </marker>
+                <token regexp='yes'>[.!?;…]|\.{2,3}</token>
+            </pattern>
+            <message>Para evitar a repetição do adjetivo, pondere substituí-lo pelo pronome invariável &quot;o&quot;.</message>
+            <suggestion>\6 \7 o \8</suggestion>
+            <example correction="esta também o é">Fiz a formação MULTIBANCO que é obrigatória; <marker>esta também é obrigatória</marker>?</example>
+            <example correction="esta igualmente o é">Fiz a formação que é obrigatória... <marker>esta igualmente é obrigatória</marker>?</example>
+            <example correction="estes também o são">Conheço os procedimentos que são obrigatórios; <marker>estes também são obrigatórios</marker>?</example>
+            <example correction="este também o era">Conheci um método que era eficaz; <marker>este também era eficaz</marker>.</example>
+            <example>Conheço um método que parece eficaz; este também parece eficaz.</example>
+            <example>Fiz a formação que é obrigatória; esta também é necessária.</example>
+            <example>Fiz a formação que é obrigatória; esta também é obrigatória para os técnicos.</example>
+        </rule>
 
 
       <rule id='SIMPLIFICAR_A_SER_PP_A_INF' name="🇵🇹✂️ há + [Adv.] + Quant. + 'a ser Part.P.' → 'a Inf." type='style'>
@@ -5058,55 +5530,6 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         <example correction="a melhorar">Outra limitação <marker>para ser melhorada</marker> passa pela inclusão de novas equações.</example>
         <example correction="a melhorar">Outro ponto <marker>a ser melhorado</marker> é a inclusão de novas equações.</example>
     </rule>
-
-
-    <rulegroup id='SIMPLIFICAR_POR_ISSO_AÍ_ASSIM_DAÍ_ISSO_PT' name="🇵🇹✂️ por isso → aí/assim/daí/isso" type='style'>
-    <!-- IDEA shorten_it -->
-    <!--      Created by Marco A.G.Pinto, Portuguese rule 2022-01-24/25 (Checked/Enhanced) (1-JAN-2022+)      -->
-    <!--
-        Queria por isso ter informado a chefe. → Queria daí ter informado a chefe.
-        Deveria por isso eu ter informado a chefe. → Deveria aí eu ter informado a chefe.
-    -->
-        <rule>
-            <pattern>
-                <token negate_pos="yes" postag='VMIP.+|NC.+|AQ.+|DI.+|PI.+|RG' postag_regexp='yes'/>
-                <marker>
-                    <token>por</token>
-                    <token>isso</token>
-                </marker>
-                <token min="0" max="1" negate_pos="yes" postag='V.+' postag_regexp='yes'/>
-                <token postag='VMN0000|VMN03.+|VMIS2.+' postag_regexp='yes'/>
-            </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>aí</suggestion>
-            <suggestion>assim</suggestion>
-            <suggestion>daí</suggestion>
-            <example correction="aí|assim|daí">Queria <marker>por isso</marker> ter informado a chefe.</example>
-            <example>Quero assim saber a verdade.</example>
-        </rule>
-
-        <!--
-            Lamento por isso ter acontecido. → Lamento isso ter acontecido.
-            Lamento muito por isso ter acontecido. → Lamento muito isso ter acontecido.
-        -->
-        <rule>
-            <pattern>
-                <token postag='VMIP.+' postag_regexp='yes'/>
-                <token min="0" max="1" negate="yes">por</token>
-                <marker>
-                    <token>por</token>
-                    <token>isso</token>
-                </marker>
-                <token min="0" max="1" negate_pos="yes" postag='V.+' postag_regexp='yes'/>
-                <token postag='VMN0000'/>
-            </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>isso</suggestion>
-            <example correction="isso">Lamento <marker>por isso</marker> ter acontecido.</example>
-            <example correction="isso">Lamento muito <marker>por isso</marker> ter acontecido.</example>
-            <example>Lamento isso ter acontecido.</example>
-        </rule>
-    </rulegroup>
 
 
     <rulegroup id='SIMPLIFICAR_PP_OBJ_IND_V2' name="🇵🇹✂️ Pronome pessoal no dativo" type='style' tone_tags="objective">
@@ -5252,380 +5675,500 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
       </rule>
 
 
-        <rule id='QUE_SE_VERBO_PART_PASSADO' name="🇵🇹✂️ 'Que se Verbo' → Verbo Part. Passado">
-           <pattern>
-                <token postag='NC[^C].+' postag_regexp='yes'><exception postag_regexp='yes' postag='RG|SPS0.+'/></token>
-                <marker>
-                    <token>que</token>
-                    <token>se</token>
-                    <token postag='VMIP3.+' postag_regexp='yes' regexp='yes' inflected='yes'>abater|abrir|acumular|aguçar|alojar|aplicar|apressar|assemelhar|associar|atirar|atribuir|basear|carregar|chamar|concentrar|concluir|converter|cruzar|dançar|depositar|depreender|desejar|denominar|desenvolver|designar|destacar|dever|disputar|distinguir|distribuir|dividir|efetivar|elevar|encaixar|encarregar|entregar|envolver|erguer|esconder|escrever|escutar|esperar|expandir|falar|formar|gastar|inclinar|infiltrar|inserir|interessar|juntar|lançar|levar|ligar|localizar|manifestar|materializar|movimentar|observar|obter|ofender|oferecer|ouvir|pagar|perder|pregar|preocupar|projetar|ramificar|realizar|referir|reger|repetir|reunir|situar|sobrepor|sofrer|somar|tecer|transmitir|usar|utilizar|ver|viver</token> <!-- Add verbs as found -->
-                    
-                </marker>
-                <token regexp='yes'>[àa]s?|aos?|com|em|n[ao]s?|n(um|uns)|numas?|para|por</token>
-                <token postag='V.+|NP.+|NC.+|AQ.+|Z0.+|SPS00|(SPS00:)?[DP].+' postag_regexp='yes'/>
-            </pattern>
-            <filter class="org.languagetool.rules.pt.AdvancedSynthesizerFilter" args="lemmaFrom:4 lemmaSelect:V.* postagFrom:1 postagSelect:NC(.)(.).* postagReplace:VMP00[\b2][\b1].*" />
-            <message>Com esta sugestão, ambas as frases comunicam a mesma ideia-base e podem ser usadas intercambiavelmente na maioria dos contextos.</message>
-            <suggestion>{suggestion}</suggestion>
-            <example correction="levado">O Rui calcula o tempo <marker>que se leva</marker> a percorrer cada cidade.</example>
-        </rule>
+        <rulegroup id='QUE_SE_VERBO_PART_PASSADO' name="🇵🇹✂️ 'Que se + verbo' → Particípio passado" type='style'>
+            <!-- IDEA shorten_it -->
+            <!-- Rewritten with ChatGPT 6.2 and new disambiguator for 2026+ (2026-12-18) -->
+
+            <!-- Singular -->
+            <rule>
+                <pattern>
+                    <token postag='NC[MF]S.*' postag_regexp='yes'
+                           regexp='yes'>abordagem|algoritmo|amostra|dado|documento|equipamento|estratégia|ferramenta|instrumento|material|metodologia|método|modelo|procedimento|processo|recurso|técnica|tecnologia</token>
+                    <marker>
+                        <token>que</token>
+                        <token>se</token>
+                        <token postag='VMIP3S.*' postag_regexp='yes'
+                               regexp='yes' inflected='yes'>adotar|analisar|aplicar|avaliar|empregar|examinar|implementar|usar|utilizar</token>
+                    </marker>
+                    <token regexp='yes'>em|n[ao]s?|num|nuns|numas?</token>
+                    <token min='0' postag='AQ.+|D.+' postag_regexp='yes'/>
+                    <token postag='NC.+|NP.+' postag_regexp='yes'/>
+                    <token min='0' postag='AQ.+|NC.+' postag_regexp='yes'/>
+                    <token regexp='yes'>[.!?]</token>
+                </pattern>
+                <filter class="org.languagetool.rules.pt.AdvancedSynthesizerFilter"
+                        args="lemmaFrom:4 lemmaSelect:V.* postagFrom:1 postagSelect:NC(.)(.).* postagReplace:VMP00[\b2][\b1].*" />
+                <message>Para tornar a frase mais concisa, pondere utilizar o particípio passado, caso não seja necessário preservar o valor temporal da oração relativa.</message>
+                <suggestion>{suggestion}</suggestion>
+                <example correction="utilizado">O manual descreve o método <marker>que se utiliza</marker> no laboratório.</example>
+                <example correction="empregada">O relatório identifica a técnica <marker>que se emprega</marker> na análise.</example>
+                <example correction="aplicada">Esta é a metodologia <marker>que se aplica</marker> em contexto académico.</example>
+                <example>Conheço uma pessoa que se preocupa com os animais.</example>
+                <example>O Rui calcula o tempo que se leva a percorrer cada cidade.</example>
+                <example>O manual descreve o método que se utiliza no laboratório e que permite obter melhores resultados.</example>
+                <example>O relatório apresenta o método que se deve utilizar.</example>
+            </rule>
+
+            <!-- Plural -->
+            <rule>
+                <pattern>
+                    <token postag='NC[MF]P.*' postag_regexp='yes'
+                           regexp='yes'>abordagens|algoritmos|amostras|dados|documentos|equipamentos|estratégias|ferramentas|instrumentos|materiais|metodologias|métodos|modelos|procedimentos|processos|recursos|técnicas|tecnologias</token>
+                    <marker>
+                        <token>que</token>
+                        <token>se</token>
+                        <token postag='VMIP3P.*' postag_regexp='yes'
+                               regexp='yes' inflected='yes'>adotar|analisar|aplicar|avaliar|empregar|examinar|implementar|usar|utilizar</token>
+                    </marker>
+                    <token regexp='yes'>em|n[ao]s?|num|nuns|numas?</token>
+                    <token min='0' postag='AQ.+|D.+' postag_regexp='yes'/>
+                    <token postag='NC.+|NP.+' postag_regexp='yes'/>
+                    <token min='0' postag='AQ.+|NC.+' postag_regexp='yes'/>
+                    <token regexp='yes'>[.!?]</token>
+                </pattern>
+                <filter class="org.languagetool.rules.pt.AdvancedSynthesizerFilter"
+                        args="lemmaFrom:4 lemmaSelect:V.* postagFrom:1 postagSelect:NC(.)(.).* postagReplace:VMP00[\b2][\b1].*" />
+                <message>Para tornar a frase mais concisa, pondere utilizar o particípio passado, caso não seja necessário preservar o valor temporal da oração relativa.</message>
+                <suggestion>{suggestion}</suggestion>
+                <example correction="utilizados">O manual descreve os métodos <marker>que se utilizam</marker> no laboratório.</example>
+                <example correction="aplicadas">O relatório identifica as técnicas <marker>que se aplicam</marker> no setor.</example>
+                <example correction="empregadas">Estas são as ferramentas <marker>que se empregam</marker> na investigação.</example>
+                <example>As pessoas que se interessam pela ciência são curiosas.</example>
+                <example>O relatório descreve os métodos que se utilizam no laboratório e que permitem analisar os dados.</example>
+                <example>Estes são os procedimentos que se devem implementar.</example>
+            </rule>
+        </rulegroup>
 
 
     <rulegroup id='SIMPLIFICAR_SER_IGUAL_IGUALAR' name="🇵🇹✂️ Ser igual a → igualar" type='style'>
         <!-- IDEA shorten_it -->
-        <!-- Created by Marco A.G.Pinto, Portuguese rule 2022-10-15 (25-JUL-2022+) -->
-        <!--
-            A soma tem de ser igual a zero. → A soma tem de igualar zero.
-            Esta mulher é igual a 10. → Esta mulher iguala 10.
-            Esta mulher foi igual a 10. → Esta mulher igualou 10.
+        <!-- Rewritten with ChatGPT 6.2 for the new Portuguese disambiguator (2026+), 2026-12-18 -->
+        <!-- Restrict suggestions to performance comparisons and benchmarks. -->
 
-            A Inteligência Artificial é igual ou excede a humana. → A Inteligência Artificial iguala ou excede a humana.
-
-            A soma tem de ser igual à soma de zeros. → A soma tem de igualar a soma de zeros.
-            A soma tem de ser igual às somas de zeros. → A soma tem de igualar as somas de zeros.
-            A soma tem de ser igual ao número de zeros. → A soma tem de igualar o número de zeros.
-            A soma tem de ser igual aos números usados. → A soma tem de igualar os números usados.
-        -->
-        <!-- global antipatterns for subrules -->
-
-        <antipattern>
-            <token postag='Z0.+|SPS00:DA.+|CC|CS' postag_regexp='yes'/>
-            <token postag='RG|AQ.+|NC.+|Z0.+' postag_regexp='yes'/>
-            <token inflected='yes'>ser</token>
-            <token regexp='yes'>igual|iguais</token>
-            <token regexp='yes'>a|e|ou</token>
-            <token postag='DI.+|Z0.+' postag_regexp='yes'/>
-            <example>Três ao cubo é igual a vinte e sete.</example>
-            <example>"Sabemos que alfa é igual a 60 graus. Logo, beta só pode ser 120!", concluiu o estudante.</example>
-            <example>Um dólar é igual a cem centavos.</example>
-            <example>Uma jarda é igual a três pés.</example>
-            <example>Uma dúzia é igual a doze unidades.</example>
-            <example>A soma de todos os ângulos de um triângulo é igual a 180 graus.</example>
-            <example>A soma dos ângulos internos de um triângulo é igual a 180 graus.</example>
-            <example>A quantidade de frutas produzidas em janeiro e fevereiro é igual a 370.</example>
-            <example>Três quartos mais três oitavos é igual a um e um oitavo.</example>
-            <example>A soma dos ângulos de um triângulo é igual a dois ângulos retos.</example>
-        </antipattern>
-
-        <antipattern>
-            <token postag='DP.+' postag_regexp='yes'/>
-            <token postag='RG|AQ.+|NC.+|Z0.+|UNKNOWN' postag_regexp='yes'/>
-            <token inflected='yes'>ser</token>
-            <token regexp='yes'>igual|iguais</token>
-            <token regexp='yes'>às?|aos?</token>
-            <token postag='DP.+' postag_regexp='yes'/>
-            <example>Que coincidência! Minha gravata é igual à sua!</example>
-        </antipattern>
-
-        <antipattern>
-            <token postag='SPS00' postag_regexp='no'/>
-            <token postag='DP.+' postag_regexp='yes'/>
-            <token postag='RG|AQ.+|NC.+|Z0.+|UNKNOWN' postag_regexp='yes'/>
-            <token inflected='yes'>ser</token>
-            <token regexp='yes'>igual|iguais</token>
-            <token regexp='yes'>a|e|ou|às?|aos?</token>
-            <token postag='DI.+|Z0.+|DP.+' postag_regexp='yes'/>
-            <token postag='_PUNCT' postag_regexp='no'/>
-            <example>Há dez anos, João tinha o dobro da idade de Maria. Se hoje a soma de suas idades é igual a 50, quantos anos tinham Maria e João na referida data?</example>
-        </antipattern>
-
-        <antipattern>
-            <token postag='AQ.+|NC.+|UNKNOWN' postag_regexp='yes'/>
-            <token postag='AQ.+|NC.+|UNKNOWN' postag_regexp='yes'/>
-            <token inflected='yes'>ser</token>
-            <token regexp='yes'>igual|iguais</token>
-            <token regexp='no'>a</token>
-            <token postag='AQ.+|NC.+' postag_regexp='yes'/>
-            <example>A mistura das três cores primárias é igual a MARROM, que poderá ter uma tonalidade mais clara ou mais escura, dependendo da quantidade de pigmen...</example>
-        </antipattern>
-
-        <antipattern>
-            <token postag='DD.+' postag_regexp='yes'/>
-            <token postag='RG|AQ.+|NC.+|Z0.+|UNKNOWN' postag_regexp='yes'/>
-            <token inflected='yes'>ser</token>
-            <token regexp='yes'>igual|iguais</token>
-            <token regexp='yes'>a|e|ou|às?|aos?</token>
-            <token postag='DI.+' postag_regexp='yes'/>
-            <token postag='AQ.+|NC.+' postag_regexp='yes'/>
-            <example>Este carro é igual a um novo.</example>
-        </antipattern>
-
-        <!-- WITH "IGUAL A" -->
+        <!-- IGUAL AO(S) RECORDE(S) -->
         <rule>
             <pattern>
-                <token postag='RG|AQ.+|NC.+|NP.+|SPS00|UNKNOWN' postag_regexp='yes'>
-                    <exception postag_regexp='yes' postag='Z0.+'/>
-                </token>
+                <token regexp='yes'>[ao]s?</token>
+                <token regexp='yes'>desempenhos?|resultados?|pontuaç(ão|ões)|rendimentos?|tempos?|produç(ão|ões)</token>
                 <marker>
-                    <and>
-                        <token inflected='yes'>ser</token>
-                        <token postag='VMN0000|VMN03.+|VMSF3.+|VMI[SP]3.+' postag_regexp='yes'/>
-                    </and>
+                    <token regexp='yes'>é|são|foi|foram</token>
                     <token regexp='yes'>igual|iguais</token>
-                    <token>a</token>
+                    <token regexp='yes'>aos?</token>
                 </marker>
-                <token postag='AQ.+|NC.+|Z0.+|V.+' postag_regexp='yes'/>
+                <token regexp='yes'>recordes?</token>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion><match no='2' postag='V.+' postag_regexp='yes'>igualar</match></suggestion>
-            <example correction="igualar">A soma tem de <marker>ser igual a</marker> zero.</example>
-            <example correction="iguala">Esta mulher <marker>é igual a</marker> 10.</example>
-            <example correction="igualou">Esta mulher <marker>foi igual a</marker> 10.</example>
+            <message>Se se refere à obtenção de um resultado equivalente, pondere utilizar o verbo &quot;igualar&quot;.</message>
+            <suggestion><match no='3' postag='V.+' postag_regexp='yes'>igualar</match> <match no='5' regexp_match='(?iu)^a' regexp_replace='' case_conversion='alllower'/></suggestion>
+            <example correction="igualou o">A pontuação <marker>foi igual ao</marker> recorde anterior.</example>
+            <example correction="igualaram os">Os tempos <marker>foram iguais aos</marker> recordes nacionais.</example>
+            <example correction="iguala o">O resultado <marker>é igual ao</marker> recorde mundial.</example>
+            <example correction="iguala o">O resultado <marker>é igual AO</marker> recorde mundial.</example>
+            <example correction="igualaram os">Os tempos <marker>foram iguais AOS</marker> recordes nacionais.</example>
+            <example>A soma é igual a zero.</example>
+            <example>O resultado é igual ao valor esperado.</example>
+            <example>O meu carro é igual ao teu.</example>
+            <example>A pressão é igual ao dobro da pressão inicial.</example>
+            <example>O comprimento é igual ao do outro objeto.</example>
         </rule>
 
-        <!-- WITH "IGUAL E/OU" -->
+        <!-- IGUAL À(S) MARCA(S) -->
         <rule>
             <pattern>
-                <token postag='RG|AQ.+|NC.+|NP.+|SPS00|UNKNOWN' postag_regexp='yes'>
-                    <exception postag_regexp='yes' postag='Z0.+'/>
-                </token>
+                <token regexp='yes'>[ao]s?</token>
+                <token regexp='yes'>desempenhos?|resultados?|pontuaç(ão|ões)|rendimentos?|tempos?|produç(ão|ões)</token>
                 <marker>
-                    <and>
-                        <token inflected='yes'>ser</token>
-                        <token postag='VMN0000|VMN03.+|VMSF3.+|VMI[SP]3.+' postag_regexp='yes'/>
-                    </and>
+                    <token regexp='yes'>é|são|foi|foram</token>
                     <token regexp='yes'>igual|iguais</token>
+                    <token regexp='yes'>às?</token>
                 </marker>
-                <token regexp='yes'>e|ou</token>
-                <token postag='AQ.+|NC.+|Z0.+|V.+' postag_regexp='yes'>
-                    <exception scope="next" postag_regexp='yes' postag='SPS00:DA.+'/>
-                </token>
+                <token regexp='yes'>marcas?</token>
+                <token regexp='yes'>anterior(es)?|históric[ao]s?|naciona(l|is)|mundia(l|is)|olímpic[ao]s?</token>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion><match no='2' postag='V.+' postag_regexp='yes'>igualar</match></suggestion>
-            <example correction="iguala">A Inteligência Artificial <marker>é igual</marker> ou excede a humana.</example>
+            <message>Se se refere à obtenção de um resultado equivalente, pondere utilizar o verbo &quot;igualar&quot;.</message>
+            <suggestion><match no='3' postag='V.+' postag_regexp='yes'>igualar</match> <match no='5' regexp_match='(?iu)^à' regexp_replace='a' case_conversion='alllower'/></suggestion>
+            <example correction="igualou a">A pontuação <marker>foi igual à</marker> marca anterior.</example>
+            <example correction="igualaram as">As pontuações <marker>foram iguais às</marker> marcas anteriores.</example>
+            <example correction="igualou a">A pontuação <marker>foi igual À</marker> marca anterior.</example>
+            <example correction="igualaram as">As pontuações <marker>foram iguais ÀS</marker> marcas anteriores.</example>
+            <example>Esta camisola é igual à minha.</example>
+            <example>A soma é igual à soma dos valores anteriores.</example>
+            <example>A qualidade é igual à da versão anterior.</example>
+            <example>O logótipo é igual à marca anterior.</example>
         </rule>
 
-        <!-- WITH "IGUAL À(S)/AO(S)" -->
+        <!-- É IGUAL OU EXCEDE/SUPERA/ULTRAPASSA -->
         <rule>
             <pattern>
-                <token postag='RG|AQ.+|NC.+|NP.+|SPS00|UNKNOWN' postag_regexp='yes'>
-                    <exception postag_regexp='yes' postag='Z0.+'/>
-                </token>
                 <marker>
-                    <and>
-                        <token inflected='yes'>ser</token>
-                        <token postag='VMN0000|VMN03.+|VMSF3.+|VMI[SP]3.+' postag_regexp='yes'/>
-                    </and>
-                    <token regexp='yes'>igual|iguais</token>
-                    <token regexp='yes'>às?|aos?</token>
+                    <token>é</token>
+                    <token>igual</token>
                 </marker>
-                <token postag='AQ.+|NC.+|Z0.+|V.+' postag_regexp='yes'/>
+                <token>ou</token>
+                <token regexp='yes'>excede|supera|ultrapassa</token>
+                <token regexp='yes'>[ao]s?</token>
+                <token postag='NC.+|AQ.+' postag_regexp='yes'/>
             </pattern>
             <message>&simplify_msg;</message>
-            <suggestion><match no='2' postag='V.+' postag_regexp='yes'>igualar</match> <match no='4' postag='SPS00:DA0(..)0' postag_replace='DA0$10'>o</match></suggestion>
-            <example correction="igualar a">A soma tem de <marker>ser igual à</marker> soma de zeros.</example>
-            <example correction="igualar as">A soma tem de <marker>ser igual às</marker> somas de zeros.</example>
-            <example correction="igualar o">A soma tem de <marker>ser igual ao</marker> número de zeros.</example>
-            <example correction="igualar os">A soma tem de <marker>ser igual aos</marker> números usados.</example>
+            <suggestion>iguala</suggestion>
+            <example correction="iguala">A inteligência artificial <marker>é igual</marker> ou excede a humana.</example>
+            <example correction="iguala">O desempenho <marker>é igual</marker> ou supera o anterior.</example>
+            <example>O resultado é igual ou superior ao esperado.</example>
+            <example>O modelo é igual ou semelhante ao anterior.</example>
+            <example>Não sei se é igual ou diferente.</example>
         </rule>
 
+        <!-- SÃO IGUAIS OU EXCEDEM/SUPERAM/ULTRAPASSAM -->
+        <rule>
+            <pattern>
+                <marker>
+                    <token>são</token>
+                    <token>iguais</token>
+                </marker>
+                <token>ou</token>
+                <token regexp='yes'>excedem|superam|ultrapassam</token>
+                <token regexp='yes'>[ao]s?</token>
+                <token postag='NC.+|AQ.+' postag_regexp='yes'/>
+            </pattern>
+            <message>&simplify_msg;</message>
+            <suggestion>igualam</suggestion>
+            <example correction="igualam">Os resultados <marker>são iguais</marker> ou superam os anteriores.</example>
+            <example>Os valores são iguais ou superiores aos previstos.</example>
+            <example>Os gémeos são iguais ou muito semelhantes.</example>
+        </rule>
     </rulegroup>
 
 
-    <rulegroup id='VERBO_PARA_PRONOME_PESSOAL_V2' name="🇵🇹✂️ Verbo + para + pronome → verbo com pronome hifenizado" type='style' tone_tags='formal'>
-        <!-- Used ChatGPT 4o for enhancements and extra accuracy -->
-        <!-- 2026: Replace the pronouns in the APs with PP.+ and test, also try to use all verbs after disambiguator is all fixed -->
+    <rulegroup id='VERBO_PARA_PRONOME_PESSOAL_V2' name="🇵🇹🤵✂️ Verbo de comunicação + para + pronome → verbo com pronome átono" type='style' tone_tags='formal'>
+        <!-- IDEA shorten_it -->
+        <!-- Rewritten with ChatGPT 6.2 and new disambiguator for 2026+ (2026-12-18) -->
+        <!--
+            Restrict the rule to safe cases of enclisis.
+            Avoid semantic changes, proclisis, mesoclisis,
+            coordinated complements and emphatic pronouns.
+        -->
 
-        <antipattern> <!-- Limit the rule to specific verbs (ChatGPT 4o) -->
-            <token postag='V.+' postag_regexp='yes'>
-                <exception inflected='yes' regexp='yes'>agradecer|anunciar|apresentar|atribuir|avisar|cobrar|comunicar|confessar|confiar|contar|dar|devolver|dizer|emprestar|ensinar|entregar|enviar|escrever|explicar|informar|ligar|mostrar|oferecer|pagar|pedir|perguntar|prometer|propor|recomendar|responder|telefonar</exception></token>
+        <antipattern> <!-- Protect verbs with attached clitic pronouns -->
+            <token postag='V[^:]*:.+' postag_regexp='yes'/>
             <token>para</token>
-            <token postag='PP.+' postag_regexp='yes'/>
+            <token regexp='yes'>mim|ti|el[ae]s?|nós|vós|vocês?</token>
+            <example>Explica-o para mim.</example>
+            <example>Explicou-o para ti.</example>
+            <example>Explicou-o para ela.</example>
+            <example>Explicou-o para você.</example>
+            <example>Explicou-o para eles.</example>
+            <example>Explicou-o para vocês.</example>
+            <example>Explicaram-no para nós.</example>
+            <example>Explicou-o para vós.</example>
         </antipattern>
 
-        <antipattern> <!-- The gerund doesn't sound very fluid or natural in European Portuguese -->
-            <token postag='VMG0000' postag_regexp='no'/>
-            <token>para</token>
-            <token regexp='yes'>mim|tu|ti|si|vocês?|el[ae]s?|nós|vós</token>
-            <example>Justamente agora estou telefonando para você.</example>
-            <example>Estive ligando para você a noite toda.</example>
-            <example>Eu realmente não entendo o que você está dizendo para mim.</example>
-            <example>Estou escrevendo para ela.</example>
-            <example>O que você está pedindo para nós exatamente?</example>
-            <example>Estão ligando para você.</example>
-            <example>O que ela está dando para você?</example>
-        </antipattern>
-
-        <antipattern>
-            <token postag='VMSP3.+|VMIS1.+' postag_regexp='yes'/>
-            <token>para</token>
-            <token regexp='yes'>ti|si|vocês?|vós</token>
-            <token postag='RN|DD.+|PI.+|NC.+|AQ.+' postag_regexp='yes'><exception postag='RG|PD.+' postag_regexp='yes'/></token>
-            <example>"Eu quero esse livro", disse para si mesmo.</example>
-            <example>Eu disse para vocês não se mexerem.</example>
-            <example>Tom, eu disse para você não me ligar.</example>
-            <example>Diga algumas palavras sábias. Se ninguém estiver por perto para ouvi-las, então as diga para si mesmo.</example>
-            <example>Flavia disse para si mesma que não devia esperar mais para instalar o interfone.</example>
-            <example>"O que eu devo fazer agora?" Ela disse para si própria.</example>
-            <example>Ela disse para si mesma que não havia motivo para pânico.</example>
-        </antipattern>
-
-        <antipattern>
+        <antipattern> <!-- Protect ambiguous sentence-initial noun phrases -->
+            <token postag='SENT_START'/>
             <token postag='NC.+' postag_regexp='yes'/>
             <token>para</token>
-            <token regexp='yes'>ti|si|vocês?|vós</token>
-            <example>Recomendado para você: Muçulmanos podem celebrar festas não-religiosas?</example>
-            <example>Telefone para você.</example>
-            <example>Eu tomei conta para você.</example>
-            <example>"Mary, telefone para ti." "Deixa-me adivinhar: é o Tom?"</example>
-            <example>É bom utilizar essas guloseimas como um disfarce, caso não dê para você escovar os dentes e a língua.</example>
+            <token regexp='yes'>mim|ti|el[ae]s?|nós|vós|vocês?</token>
+            <example>Telefone para mim.</example>
+            <example>Pergunta para vocês.</example>
+            <example>Conta para ti.</example>
         </antipattern>
 
-        <antipattern>
-            <token postag='V......:.+' postag_regexp='yes'/>
-            <token>para</token>
-            <token postag='PP.+' postag_regexp='yes'/>
-            <example>Mostre-o para mim no mapa.</example>
-            <example>Por favor, envie-o para mim por fax.</example>
-            <example>Mostre-o para mim.</example>
-            <example>Não, eu não vou dá-lo para você.</example>
-            <example>Vou dá-los para você.</example>
-            <example>Você pode explicá-lo para mim?</example>
-            <example>Enviá-lo para mim.</example>
-        </antipattern>
-
-        <antipattern>
-            <token postag='V.+' postag_regexp='yes'/>
-            <token>para</token>
-            <token min='1' max='4' postag='PP.+|RN|CS' postag_regexp='yes'><exception regexp='yes'>como|mim|quando</exception></token>
-            <token postag='VMN0000|VMN03.+' postag_regexp='yes'><exception scope='previous' regexp='yes'>[ao]s?|que</exception></token>
-            <example>Pedi para ele parar, ele continuou.</example>
-            <example>O médico dele disse para ele descansar.</example>
-            <example>Eu sempre pensei que ter um ataque do coração era a forma da natureza dizer para você morrer.</example>
-            <example>Tom está na porta. Por favor peça para ele entrar.</example>
-            <example>Não dava para ele conseguir o emprego.</example>
-            <example>Incontáveis vezes pedi para ele não mentir pra mim, ser sempre sincero.</example>
-            <example>"Devo dizer para ele te ligar quando chegar?" "Sim, por favor."</example>
-            <example>Por favor peça para ele me ligar.</example>
-            <example>Eu disse para ela não soltar a corda, mas foi isso o que ela fez.</example>
-            <example>Pedi para ele não falar alto.</example>
-            <example>Olhe nos olhos dele, diga o nome dele, e depois peça para ele se sentar.</example>
-            <example>Sabia que às vezes eu peço para ela me chamar de Kevin?</example>
-            <example>Peça para eles não brigarem.</example>
-            <example>Eu disse para vocês irem embora.</example>
-            <example>Pedi para eles consertarem o meu carro.</example>
-        </antipattern>
-
-        <antipattern>
-            <token postag='VMP00.+|VMI[FS].+|N.+|AQ.+' postag_regexp='yes'/>
-            <token postag='VMP00.+' postag_regexp='yes'/>
-            <token>para</token>
-            <token postag='PP.+' postag_regexp='yes'/>
-            <example>A história deste livro foi escrita para ela.</example>
-            <example>Essa canção parece ter sido escrita para nós dois.</example>
-            <example>... em vez de um formulário regular da empresa de custódia (este formulário será enviado para você).</example>
-            <example>A carta foi escrita para ela.</example>
-            <example>O senhor podia pedir uma chávena de chá emprestada para mim?</example>
-        </antipattern>
-
-        <rule> <!-- EU -->
+        <rule> <!-- MIM → ME -->
             <pattern>
-                <token postag='V.+' postag_regexp='yes'/>
-                <token>para</token>
-                <token>mim</token>
+                <token postag='SENT_START'/>
+                <token min='0' max='1' regexp='yes'>eu|tu|el[ae]s?|nós|vós|vocês?</token>
+                <marker>
+                    <token inflected='yes' regexp='yes' postag='VMI[PIS].+|VMM0[123][SP]0.*' postag_regexp='yes'>confessar|contar|dizer|explicar|falar|gritar|ligar|murmurar|perguntar|prometer|responder|sussurrar|telefonar</token>
+                    <token>para</token>
+                    <token>mim</token>
+                </marker>
+                <token min='0' max='1' regexp='yes'>ontem|hoje|amanhã|novamente|frequentemente|recentemente</token>
+                <token regexp='yes'>[.!?]</token>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>\1-me</suggestion>
+            <message>Num contexto formal, pondere empregar o pronome pessoal átono para tornar a frase mais concisa.</message>
+            <suggestion>\3-me</suggestion>
             <example correction="Telefona-me"><marker>Telefona para mim</marker>.</example>
+            <example correction="ligou-me">Ela <marker>ligou para mim</marker> ontem.</example>
+            <example correction="Gritou-me"><marker>Gritou para mim</marker>.</example>
+            <example correction="Sussurrou-me"><marker>Sussurrou para mim</marker>.</example>
+            <example>Ela não telefonou para mim.</example>
+            <example>Quem telefonou para mim?</example>
+            <example>Telefonou para mim e para ela.</example>
+            <example>Telefonou para mim, não para ti.</example>
+            <example>Mostre-o para mim.</example>
+            <example>Escreveu este artigo para mim.</example>
+            <example>Telefonará para mim amanhã.</example>
         </rule>
 
-        <rule> <!-- TU/VOCÊ -->
+        <rule> <!-- TI → TE -->
             <pattern>
-                <token postag='V.+' postag_regexp='yes'/>
-                <token>para</token>
-                <token regexp='yes'>tu|ti|si|você</token>
+                <token postag='SENT_START'/>
+                <token min='0' max='1' regexp='yes'>eu|tu|el[ae]s?|nós|vós|vocês?</token>
+                <marker>
+                    <token inflected='yes' regexp='yes' postag='VMI[PIS].+|VMM0[123][SP]0.*' postag_regexp='yes'>confessar|contar|dizer|explicar|falar|gritar|ligar|murmurar|perguntar|prometer|responder|sussurrar|telefonar</token>
+                    <token>para</token>
+                    <token>ti</token>
+                </marker>
+                <token min='0' max='1' regexp='yes'>ontem|hoje|amanhã|novamente|frequentemente|recentemente</token>
+                <token regexp='yes'>[.!?]</token>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>\1-te</suggestion>
-            <suggestion>\1-lhe</suggestion>
-            <example correction="Telefonei-te|Telefonei-lhe"><marker>Telefonei para ti</marker>.</example>
+            <message>Num contexto formal, pondere empregar o pronome pessoal átono para tornar a frase mais concisa.</message>
+            <suggestion>\3-te</suggestion>
+            <example correction="Telefonei-te"><marker>Telefonei para ti</marker>.</example>
+            <example correction="liguei-te">Eu <marker>liguei para ti</marker> ontem.</example>
+            <example correction="Disse-te"><marker>Disse para ti</marker>.</example>
+            <example correction="Falei-te"><marker>Falei para ti</marker>.</example>
+            <example correction="Prometi-te"><marker>Prometi para ti</marker>.</example>
+            <example>Telefonarei para ti amanhã.</example>
+            <example>Nunca telefonei para ti.</example>
+            <example>Telefonei para ti e para o teu irmão.</example>
+            <example>Comprei este livro para ti.</example>
+            <example>Disse para ti próprio.</example>
+            <example>Também falei para ti.</example>
         </rule>
 
-        <rule> <!-- ELE(S)/ELA(S) -->
+        <rule> <!-- ELE/ELA/VOCÊ → LHE -->
             <pattern>
-                <token postag='V.+' postag_regexp='yes'/>
-                <token>para</token>
-                <token regexp='yes'>el[ae]s?</token>
+                <token postag='SENT_START'/>
+                <token min='0' max='1' regexp='yes'>eu|tu|el[ae]s?|nós|vós|vocês?</token>
+                <marker>
+                    <token inflected='yes' regexp='yes' postag='VMI[PIS].+|VMM0[123][SP]0.*' postag_regexp='yes'>confessar|contar|dizer|explicar|falar|gritar|ligar|murmurar|perguntar|prometer|responder|sussurrar|telefonar</token>
+                    <token>para</token>
+                    <token regexp='yes'>ele|ela|você</token>
+                </marker>
+                <token min='0' max='1' regexp='yes'>ontem|hoje|amanhã|novamente|frequentemente|recentemente</token>
+                <token regexp='yes'>[.!?]</token>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>\1-<match no='3' postag='PP3(.)(.)N00' postag_replace='PP3C$2D00'>ele</match></suggestion>
+            <message>Num contexto formal, pondere empregar o pronome pessoal átono para tornar a frase mais concisa.</message>
+            <suggestion>\3-lhe</suggestion>
             <example correction="Telefonei-lhe"><marker>Telefonei para ela</marker>.</example>
+            <example correction="liguei-lhe">Eu <marker>liguei para ele</marker> ontem.</example>
+            <example correction="Telefonei-lhe"><marker>Telefonei para você</marker>.</example>
+            <example correction="Confessei-lhe"><marker>Confessei para ela</marker>.</example>
+            <example correction="Contei-lhe"><marker>Contei para ela</marker>.</example>
+            <example correction="Expliquei-lhe"><marker>Expliquei para ele</marker>.</example>
+            <example correction="Perguntei-lhe"><marker>Perguntei para ela</marker>.</example>
+            <example correction="Respondi-lhe"><marker>Respondi para ele</marker>.</example>
+            <example correction="Murmurou-lhe"><marker>Murmurou para ela</marker>.</example>
+            <example>Ele telefonou para si próprio.</example>
+            <example>Ela telefonou para ela própria.</example>
+            <example>Disse para ele descansar.</example>
+            <example>Pedi para ele descansar.</example>
+            <example>A carta foi escrita para ela.</example>
+            <example>Disse para ela não sair de casa.</example>
+            <example>Escrevi para ela.</example>
+            <example>Nunca respondi para ele.</example>
+        </rule>
+
+        <rule> <!-- ELES/ELAS/VOCÊS → LHES -->
+            <pattern>
+                <token postag='SENT_START'/>
+                <token min='0' max='1' regexp='yes'>eu|tu|el[ae]s?|nós|vós|vocês?</token>
+                <marker>
+                    <token inflected='yes' regexp='yes' postag='VMI[PIS].+|VMM0[123][SP]0.*' postag_regexp='yes'>confessar|contar|dizer|explicar|falar|gritar|ligar|murmurar|perguntar|prometer|responder|sussurrar|telefonar</token>
+                    <token>para</token>
+                    <token regexp='yes'>eles|elas|vocês</token>
+                </marker>
+                <token min='0' max='1' regexp='yes'>ontem|hoje|amanhã|novamente|frequentemente|recentemente</token>
+                <token regexp='yes'>[.!?]</token>
+            </pattern>
+            <message>Num contexto formal, pondere empregar o pronome pessoal átono para tornar a frase mais concisa.</message>
+            <suggestion>\3-lhes</suggestion>
             <example correction="Telefonei-lhes"><marker>Telefonei para elas</marker>.</example>
+            <example correction="liguei-lhes">Eu <marker>liguei para eles</marker> ontem.</example>
+            <example correction="Telefonaram-lhes"><marker>Telefonaram para vocês</marker>.</example>
+            <example correction="Expliquei-lhes"><marker>Expliquei para elas</marker>.</example>
+            <example correction="Respondi-lhes"><marker>Respondi para eles</marker>.</example>
+            <example correction="Perguntei-lhes"><marker>Perguntei para vocês</marker>.</example>
+            <example>Não telefonaram para vocês.</example>
+            <example>Pedi para eles entrarem.</example>
+            <example>Telefonei para vocês dois.</example>
+            <example>Disse para eles não entrarem.</example>
+            <example>Disse para vocês irem embora.</example>
+            <example>Telefonaria para elas amanhã.</example>
         </rule>
 
-        <rule> <!-- NÓS -->
+        <rule> <!-- NÓS → NOS -->
             <pattern>
-                <token postag='V.+' postag_regexp='yes'/>
-                <token>para</token>
-                <token>nós</token>
+                <token postag='SENT_START'/>
+                <token min='0' max='1' regexp='yes'>eu|tu|el[ae]s?|nós|vós|vocês?</token>
+                <marker>
+                    <token inflected='yes' regexp='yes' postag='VMI[PIS].+|VMM0[123][SP]0.*' postag_regexp='yes'>confessar|contar|dizer|explicar|falar|gritar|ligar|murmurar|perguntar|prometer|responder|sussurrar|telefonar
+                        <exception regexp='yes'>.*mos</exception>
+                    </token>
+                    <token>para</token>
+                    <token>nós</token>
+                </marker>
+                <token min='0' max='1' regexp='yes'>ontem|hoje|amanhã|novamente|frequentemente|recentemente</token>
+                <token regexp='yes'>[.!?]</token>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>\1-nos</suggestion>
+            <message>Num contexto formal, pondere empregar o pronome pessoal átono para tornar a frase mais concisa.</message>
+            <suggestion>\3-nos</suggestion>
             <example correction="Telefonaram-nos"><marker>Telefonaram para nós</marker>.</example>
+            <example correction="ligaram-nos">Eles <marker>ligaram para nós</marker> ontem.</example>
+            <example correction="Explicaram-nos"><marker>Explicaram para nós</marker>.</example>
+            <example correction="Contaram-nos"><marker>Contaram para nós</marker>.</example>
+            <example correction="Responderam-nos"><marker>Responderam para nós</marker>.</example>
+            <example>Telefonaram para nós todos.</example>
+            <example>Telefonámos para nós próprios.</example>
+            <example>Quando telefonaram para nós, estávamos fora.</example>
+            <example>Disse para nós sairmos.</example>
+            <example>Não explicaram para nós.</example>
         </rule>
 
-        <rule> <!-- VÓS/VOCÊS -->
+        <rule> <!-- VÓS → VOS -->
             <pattern>
-                <token postag='V.+' postag_regexp='yes'/>
-                <token>para</token>
-                <token regexp='yes'>vocês|vós</token>
+                <token postag='SENT_START'/>
+                <token min='0' max='1' regexp='yes'>eu|tu|el[ae]s?|nós|vós|vocês?</token>
+                <marker>
+                    <token inflected='yes' regexp='yes' postag='VMI[PIS].+|VMM0[123][SP]0.*' postag_regexp='yes'>confessar|contar|dizer|explicar|falar|gritar|ligar|murmurar|perguntar|prometer|responder|sussurrar|telefonar</token>
+                    <token>para</token>
+                    <token>vós</token>
+                </marker>
+                <token min='0' max='1' regexp='yes'>ontem|hoje|amanhã|novamente|frequentemente|recentemente</token>
+                <token regexp='yes'>[.!?]</token>
             </pattern>
-            <message>&simplify_msg;</message>
-            <suggestion>\1-vos</suggestion>
-            <example correction="Telefonaram-vos"><marker>Telefonaram para vocês</marker>.</example>
+            <message>Num contexto formal, pondere empregar o pronome pessoal átono para tornar a frase mais concisa.</message>
+            <suggestion>\3-vos</suggestion>
+            <example correction="Telefonaram-vos"><marker>Telefonaram para vós</marker>.</example>
+            <example correction="Telefonei-vos"><marker>Telefonei para vós</marker> ontem.</example>
+            <example correction="Expliquei-vos"><marker>Expliquei para vós</marker>.</example>
+            <example correction="Disse-vos"><marker>Disse para vós</marker>.</example>
+            <example>Nunca telefonaram para vós.</example>
+            <example>Telefonaram para vós e para os vossos colegas.</example>
+            <example>Disse para vós entrarem.</example>
         </rule>
 
     </rulegroup>
 
 
-    <rule id='VERBO_PRONOMINAL_DE_V3' name="🇵🇹✂️ 'V. Pronominal + de' → V. Pronominal" type="style" tone_tags="formal">
-        <!-- IDEA shorten_it -->
-        <!-- Used ChatGPT 4o for enhancements and extra accuracy -->
-        <pattern>
-            <marker>
-                 <token regexp='yes' inflected='yes'>apelidar|chamar|classificar|cognominar|denominar|designar|intitular<exception scope='previous' postag_regexp='yes' postag='AO.+'/></token>
-                 <token>de</token>
-            </marker>
-            <token min='0' postag='_QUOT' postag_regexp='no'/>
-            <token postag='NC.+|AQ.+' postag_regexp='yes'>
-                <exception postag_regexp='yes' postag='NP.+'/>
-                <exception regexp='yes' inflected='yes'>ac?ção|acesso|acontecimento|ajuda|alerta|análise|ansiedade|assistência|atenção|atitude|áudio|ausência|aviso|base|capacidade|cara|causa|cautela|chamada|chance|circunstância|comando|competência|condição|conhecimento|consciência|consequência|consideração|conta|contagem|crédito|cuidado|custo|desejo|deslocação|destaque|dica|dinheiro|direc?ção|direito|dúvida|efeito|emprego|entrada|escolha|esforço|estado|estima|estudo|eventualidade|exame|experiência|facto|falta|fato|fac?tura|finalidade|forma|frente|fronteira|função|fundamento|habilidade|homenagem|honra|imagem|importância|incerteza|indicação|indício|intenção|jeito|justificação|lembrança|liderança|limite|localização|maneira|medida|meio|melhoria|memória|menção|mérito|modo|momento|motivo|movimento|necessidade|notificação|objec?tivo|observação|opção|opinião|oportunidade|ordem|papel|parecer|parte|porção|posição|possibilidade|posto|precaução|preço|prémio|preocupação|prevenção|princípio|privilégio|progresso|propósito|prova|razão|recompensa|recordação|referência|regresso|relevância|respeito|resposta|resultado|retorno|retribuição|sabedoria|significância|situação|solução|telefone|tempo|tentativa|teste|trabalho|troco|urgência|uso|utilização|valor|vídeo|volta|vontade|voz</exception>
-                <exception regexp='yes' inflected='yes'>ac?tuação|aflição|alarme|amparo|ânsia|aparência|aptidão|assento|ac?tividade|auxílio|avaliação|barreira|capital|carência|cargo|celeridade|celular|certeza|citação|clima|cobrança|controle|controlo|decisão|deferência|defesa|desenvolvimento|deslocamento|destreza|determinação|distinção|encargo|ensaio|evidência|exemplo|face|firmeza|frac?ção|fronte|fundação|ganho|gasto|gesto|incidência|influência|ingresso|início|intercâmbio|intuito|ligação|local|manejo|meta|moral|movimentação|ocupação|orgulho|orientação|pagamento|pago|passagem|percepção|peso|pressa|presságio|presunção|procedimento|protec?ção|prudência|realce|regressão|reversão|rosto|segurança|significado|som|sugestão|talento|técnica|tributo|trocado|vantagem|vigilância|vulto|zelo</exception>
-            </token>
-        </pattern>
-        <message>Para certos verbos que indicam nomeação, designação ou categorização, o uso da preposição &quot;de&quot; é opcional, mas a sua omissão confere maior formalidade ou concisão à frase.</message>
-        <suggestion>\1</suggestion>
-        <example correction="denominada">Temos uma teoria <marker>denominada de</marker> matemática.</example>
-        <example>Ele foi denominado de João.</example>
-        <example>A cidade foi denominada de Lisboa.</example>
-        <example>Ele foi chamado de volta, em meio à sua viagem.</example>
-        <example>O que chamamos de efeito Joule pode ser facilmente entendido com o exemplo do chuveiro.</example>
-        <example>É possível fazer chamadas de vídeo no WhatsApp.</example>
-        <example>O MNE é, commumente, apelidado de “Necessidades” em virtude de ter a sua sede no Palácio das Necessidades em Lisboa.</example>
-        <example>Simão recebe chamada de Augusto para ir a um jantar mais logo.</example>
-        <example>CHAMADAS DE VOZ E VÍDEO: Chamadas de voz e vídeo de alta qualidade para qualquer lugar do mundo.</example>
-        <example>30/06/2020 2ª CHAMADA DE HISTÓRIA, GEOGRAFIA, FILOSOFIA, SOCIOLOGIA / 2ª ETAPA, 1ª E 2ª SÉRIES - EM.</example>
-    </rule>
+        <rule id='VERBO_SER_ÚTIL_PARA_SERVIR_PARA' name="🇵🇹✂️ Ser útil para → Servir para" type='style' tone_tags='clarity' tags='picky'>
+            <!-- Rewritten with ChatGPT 6.2, 2026-12-16 -->
+            <!-- Use conservative lexical patterns because usefulness
+                 and functionality are not always semantically equivalent. -->
+
+            <pattern>
+                <token regexp='yes' postag='NC.+' postag_regexp='yes'>ferramentas?|instrumentos?|dispositivos?|aparelhos?|máquinas?|equipamentos?|utensílios?</token>
+                <marker>
+                    <token inflected='yes' postag='VMI.+' postag_regexp='yes'>ser</token>
+                    <token regexp='yes'>út(il|eis)</token>
+                </marker>
+                <token>para</token>
+                <token regexp='yes' postag='VMN0000'>abrir|fechar|cortar|perfurar|apertar|desapertar|medir|pesar|misturar|triturar|aquecer|arrefecer|filtrar|bombear|transportar|levantar|fixar|prender|segurar|ligar|desligar|imprimir|digitalizar|gravar|ampliar</token>
+            </pattern>
+            <message>Se pretende descrever a função ou finalidade do objeto, pondere esta formulação mais concisa.</message>
+            <suggestion><match no='2' postag='VMI.+' postag_regexp='yes'>servir</match></suggestion>
+            <short>Formulação mais concisa</short>
+            <example correction="serve">Esta ferramenta <marker>é útil</marker> para cortar madeira.</example>
+            <example correction="servem">Estes instrumentos <marker>são úteis</marker> para medir distâncias.</example>
+            <example correction="serviu">Este aparelho <marker>foi útil</marker> para medir a temperatura.</example>
+            <example correction="servirá">Este dispositivo <marker>será útil</marker> para gravar imagens.</example>
+            <example correction="serviam">Estas máquinas <marker>eram úteis</marker> para transportar materiais.</example>
+            <example>Esta equação foi útil para ajudar a população.</example>
+            <example>Esta equação foi útil nomeadamente para ajudar a população.</example>
+            <example>Esta investigação foi útil para compreender a doença.</example>
+            <example>O relatório foi útil para esclarecer as dúvidas.</example>
+            <example>O medicamento é útil para aliviar a dor.</example>
+            <example>O exercício físico é útil para melhorar a saúde.</example>
+            <example>Esta informação será útil para tomar uma decisão.</example>
+            <example>Esta ferramenta é útil para aprender matemática.</example>
+            <example>Esta ferramenta é útil para melhorar a produtividade.</example>
+            <example>Esta ferramenta não é útil para cortar madeira.</example>
+            <example>Esta ferramenta pode ser útil para cortar madeira.</example>
+            <example>Esta ferramenta é útil sobretudo para cortar madeira.</example>
+            <example>Este instrumento é útil para os investigadores.</example>
+        </rule>
 
 
-    <rule id='VERBO_SER_ÚTIL_PARA_SERVIR_PARA' name="🇵🇹✂️ Ser útil para → servir para" type="style">
-        <!-- ChatGPT 5 and new disambiguator for 2026+ -->
-        <pattern>
-            <marker>
-                <token inflected='yes'>ser</token>
-                <token regexp='yes'>út(il|eis)</token>
-            </marker>
-            <token min='0' max='1' postag='RM'/>
-            <token>para</token>
-            <token postag='VMN0000'>
-                <exception regexp='yes' inflected='yes'>ser|estar|ficar|parecer|ter|haver|existir|sentir|gostar|odiar|amar|pensar|achar|crer|acreditar|lembrar|lembrar-se|recordar|imaginar|sonhar|ver|ouvir|perceber|notar|observar|reconhecer|servir</exception></token> <!-- ChatGPT 5 said these exceptions make the rule ~99% accurate -->
-        </pattern>
-        <message>Pode substituir &quot;ser útil&quot; por &quot;servir&quot; para uma formulação mais simples e natural.</message>
-        <suggestion><match no='1' postag='V.+' postag_regexp='yes'>servir</match></suggestion>
-        <example correction="serviu">Esta equação <marker>foi útil</marker> para ajudar a população.</example>
-        <example correction="serviu">Esta equação <marker>foi útil</marker> nomeadamente para ajudar a população.</example>
-    </rule>
+    </category>
+
+
+
+    <category id='INFORMAL_PT_PT' name="🇵🇹🤗 Linguagem informal" type='style' tone_tags='informal'>
+
+
+        <rulegroup id='ARCHAISMS_PT_PT' name="🇵🇹🤗 Arcaísmos e formas de uso pouco corrente" type='style' tone_tags='informal'>
+            <!-- Created by Tiago F. Santos, Portuguese rule, BARBARISMS 2017-05-08 -->
+            <!-- Rewritten for European Portuguese with ChatGPT 6.2, 2026-12-15 -->
+            <!-- Use conservative patterns to avoid false positives with modern,
+                 regional, technical and legal vocabulary. -->
+
+            <url>https://pt.wiktionary.org/wiki/Categoria:Arca%C3%ADsmo_(Portugu%C3%AAs)</url>
+            <short>Arcaísmo</short>
+
+            <rule> <!-- Vosmecê / Vossemecê / Vomecê -->
+                <pattern>
+                    <token regexp='yes'>vos(?:se)?mecê|vomecê</token>
+                </pattern>
+                <message>Em linguagem contemporânea, pondere utilizar uma forma de tratamento mais corrente, como <suggestion>você</suggestion>, se for adequada ao contexto.</message>
+                <example correction="você">Pois <marker>vosmecê</marker> tem razão!</example>
+                <example correction="Você"><marker>Vossemecê</marker> sabe a resposta?</example>
+                <example>Você sabe a resposta?</example>
+            </rule>
+
+            <rule> <!-- Plural -->
+                <pattern>
+                    <token regexp='yes'>vos(?:se)?mecês|vomecês</token>
+                </pattern>
+                <message>Em linguagem contemporânea, pondere utilizar <suggestion>vocês</suggestion>, se for adequado ao contexto.</message>
+                <example correction="vocês">Pois <marker>vosmecês</marker> têm razão!</example>
+                <example correction="Vocês"><marker>Vosmecês</marker> sabem a resposta?</example>
+                <example correction="vocês">Será que <marker>vossemecês</marker> compreenderam?</example>
+                <example>Vocês sabem a resposta?</example>
+            </rule>
+
+            <rule> <!-- Aqueste / Aquesse -->
+                <pattern>
+                    <token regexp='yes'>aquest[ae]s?|aquess[ae]s?</token>
+                </pattern>
+                <message>Este demonstrativo é antiquado. Pondere utilizar uma forma mais corrente.</message>
+                <suggestion><match no='1' regexp_match='(?i)^aqu(.*)$' regexp_replace='$1'/></suggestion>
+                <example correction="este">Observe <marker>aqueste</marker> documento.</example>
+                <example correction="esta">Leia <marker>aquesta</marker> carta.</example>
+                <example correction="estes">Consulte <marker>aquestes</marker> livros.</example>
+                <example correction="estas">Leia <marker>aquestas</marker> páginas.</example>
+                <example correction="esse">Consulte <marker>aquesse</marker> livro.</example>
+                <example correction="essa">Leia <marker>aquessa</marker> carta.</example>
+                <example>Estes bens são considerados aquestos.</example>
+                <example>Observe este documento.</example>
+            </rule>
+
+            <rule> <!-- Leixar -->
+                <pattern>
+                    <token>leixar</token>
+                </pattern>
+                <message>Este verbo é um arcaísmo. Em linguagem contemporânea, prefira <suggestion>deixar</suggestion>.</message>
+                <example correction="deixar">Não devemos <marker>leixar</marker> os nossos amigos.</example>
+                <example>Não devemos deixar os nossos amigos.</example>
+                <example>O poeta utilizou uma leixa na composição.</example>
+            </rule>
+
+            <rule> <!-- Diabro -->
+                <pattern>
+                    <token regexp='yes'>diabros?</token>
+                </pattern>
+                <message>Esta forma é arcaica. Pondere utilizar uma forma mais corrente.</message>
+                <suggestion><match no='1' regexp_match='(?i)^diabro(s?)$' regexp_replace='diabo$1'/></suggestion>
+                <example correction="diabo">Ele tinha medo do <marker>diabro</marker>.</example>
+                <example correction="diabos">Temia todos os <marker>diabros</marker>.</example>
+                <example>Ele tinha medo do diabo.</example>
+            </rule>
+
+            <rule> <!-- Adir: restrict to explicit arithmetic contexts -->
+                <pattern>
+                    <marker>
+                        <token inflected='yes' postag='V.+' postag_regexp='yes'>adir</token>
+                    </marker>
+                    <token regexp='yes'>[0-9]+</token>
+                    <token regexp='yes'>a|com</token>
+                    <token regexp='yes'>[0-9]+</token>
+                </pattern>
+                <message>Em contextos aritméticos, prefira um verbo mais corrente, como &quot;adicionar&quot;.</message>
+                <suggestion><match no='1' postag='V.+' postag_regexp='yes'>adicionar</match></suggestion>
+                <example correction="adicionamos">Se <marker>adimos</marker> 2 a 3, obtemos 5.</example>
+                <example>O herdeiro decidiu adir a herança.</example>
+                <example>Os herdeiros adiram a herança.</example>
+                <example>Se adicionamos 2 a 3, obtemos 5.</example>
+            </rule>
+        </rulegroup>
 
 
     </category>

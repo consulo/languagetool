@@ -1,5 +1,93 @@
 #Catalan multiwords file used for chunking
 #separatorRegExp=[\t;]
+Trias Fargas;NPCNSP0
+Birch-Swinnerton-Dyer;NPCNSP0
+Swinnerton-Dyer;NPCNSP0
+Birch i Swinnerton-Dyer;NPCNSP0
+conjectura de Birch;NCFS000
+conjectura BSD;NCFS000
+Bryan Birch;NPMSSP0
+Francisco Javier;NPMSSP0
+Francesc Xavier;NPMSSP0
+capital llavor;NCMS000
+Stephen Langton;NPMSSP0
+Gregorio Modrego;NPMSSP0
+Rocío de Meer Méndez;NPFSSP0
+Rocío de Meer;NPFSSP0
+Nastro d'argento;NPMSO00
+Ciak d'oro;NPMSO00
+Tierno Galván;NPCNSP0
+Vidal i Quadras;NPCNSP0
+Ferdinand von Lindemann;NPMSSP0
+home guard;NCFS000
+Nineteen Eighty-Four;NPCNO00
+Àlex Martín;NPMSSP0
+Jan Svartvik;NPMSSP0
+conjectura abc;NCFS000
+Orquestra Hallé;NPFSO00
+Fernández de Heredia;NPCNSP0
+Walford Davies;NPMSSP0
+De Gasperi;NPCNSP0
+Alberto Marvelli;NPMSSP0
+Wystan Hugh Auden;NPMSSP0
+Leopoldo O'Donnell;NPMSSP0
+Agnes Martin;NPFSSP0
+Antonin Carême;NPMSSP0
+Marie-Antoine Carème;NPMSSP0
+César Ritz;NPMSSP0
+grup de Lie;NCMS000
+grups de Lie;NCMP000
+Rey Pastor;NPCNSP0
+Manuel Lattur;NPMSSP0
+P versus NP;NCCN000
+flux de Ricci;NCMS000
+conjectura de Collatz;NCFS000
+BCN Checkpoint;NPMSO00
+Giuseppe Guarneri;NPMSSP0
+Guarneri del Gesù;NPMSSP0
+Prélude à l'après-midi d'un faune;NPMSO00
+Peter Schmidl;NPMSSP0
+La Cañada Flintridge;NPFSG00
+Jet Propulsion Laboratory;NPMSO00
+Mariner 10;NPFSO00
+Iuri Temirkànov;NPMSSP0
+Serguei Kírov;NPMSSP0
+Anna Ivànovna;NPFSSP0
+Gottfried Leibniz;NPMSSP0
+Eider Rodriguez Martin;NPFSSP0
+Eider Rodriguez;NPFSSP0
+Le Parisien;NPMSO00
+France Info;NPCNO00
+llibre catàleg;NCMS000
+castell de Santueri;NPMSG00
+Oliva Sabuco;NPFSSP0
+Pablo Sarasate;NPMSSP0
+Milutin Milanković;NPMSSP0
+caporal furrier;NCMS000
+vaixell hospital;NCMS000
+avió ambulància;NCMS000
+helicòpter ambulància;NCMS000
+Panait Istrati;NPMSSP0
+Cristina de Pizan;NPFSSP0
+El Alamein;NPMSG00
+Giuliano della Rovere;NPMSSP0
+Tomàs de los Santos;NPMSSP0
+Jordi Rios Gravalosa;NPMSSP0
+Jordi Rios;NPMSSP0
+Luka Ščuka;NPMSSP0
+Andrey Gurov;NPMSSP0
+Nastro d'Argento;NPMSO00
+Nastri d'Argento;NPMPO00
+San Mamés;NPMSG00
+José Alvalade;NPMSO00
+OK Diario;NPMSO00
+Martín Fernández;NPMSSP0
+Maria Fernández;NPFSSP0
+María Fernández;NPFSSP0
+Dolores del Río;NPFSSP0
+Ab Urbe Condita;NPCNO00
+Ab Urbe Condita Libri;NPCNO00
+José Couso;NPMSSP0
 llengües d'oïl;NCFP000
 llengua d'oïl;NCFS000
 Emile Berliner;NPMSSP0
@@ -8849,7 +8937,7 @@ Julià de Jòdar;NPMSSP0
 Roger Español;NPMSSP0
 Vassili Petrenko;NPMSSP0
 José Luis Villacañas;NPMSSP0
-Sex Pistols;NPMSO00
+Sex Pistols;NPMPO00
 Ígor Stravinski;NPMSSP0
 Igor Stravinsky;NPMSSP0 #internacional
 Pol Guasch;NPMSSP0
@@ -11808,7 +11896,7 @@ Google Assistant	NCMS000
 Sant Silvestre	NCCS000
 Santa Coloma	NPCSG00
 Temporada Alta	NPCSO00
-Santa Claus	NPMSSP0
+Santa Claus	NPMNSP0
 Cole Porter	NPMSSP0
 Pax Romana	NCFS000
 Pax Americana	NCFS000
@@ -12451,7 +12539,7 @@ ciutat estat	NCFS000
 ciutats estat	NCFP000
 #estat membre	NCMS000 #requires disambiguation
 #estat nació	NCMS000 #requires disambiguation
-estats membre	NCMP000
+#estats membre	NCMP000
 estats membres	NCMP000
 estats nació	NCMP000
 país membre	NCMS000
@@ -13222,6 +13310,7 @@ andante moderato;LOC_ADV
 andante sostenuto;LOC_ADV
 andante cantabile;LOC_ADV
 andante con moto;LOC_ADV
+andante molto;LOC_ADV
 andante tranquillo;LOC_ADV
 andante maestoso;LOC_ADV
 moderato assai;LOC_ADV

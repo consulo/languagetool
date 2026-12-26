@@ -1,6 +1,8 @@
 # adaptacions
 #gay=gai
 #gays=gais
+preprint=prepublicació|publicació preliminar
+preprints=prepublicacions|publicacions preliminars
 desbalanç|imbalaç|desbalançament=desequilibri
 desbalança=desequilibri|desequilibra
 desbalanços|imbalanços|desbalançaments=desequilibris
@@ -509,8 +511,8 @@ webmasters=administradors de webs
 flyer=full de mà|fullet|full volander
 flyers=fulls de mà|fullets|fulls volanders
 phishing=pesca de dades|pesca de credencials|pesca
-frame=fotograma
-frames=fotogrames
+frame=fotograma|marc
+frames=fotogrames|marcs
 rebranding=redefinició de marca|actualització de marca|renovació de marca
 shutdown=tancament administratiu
 NATO=OTAN
@@ -528,3 +530,4 @@ de running=per a córrer|de córrer
 running club=club de corredors
 running route=circuit per a córrer
 AI slop=gasòfia IA|brossa IA
+burnout=esgotament|apatia|desgast|síndrome del cremat|síndrome del treballador cremat

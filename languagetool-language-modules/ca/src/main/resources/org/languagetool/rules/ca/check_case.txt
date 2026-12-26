@@ -387,6 +387,7 @@ repúbliques bàltiques
 estats bàltics
 estat membre
 estats membres
+països membres
 cop d'estat
 colp d'estat
 cops d'estat
@@ -692,6 +693,8 @@ revetlla de Sant Joan
 revetla de Sant Joan
 Estats Units d'Amèrica
 Estats Units
+Amèrica del Nord
+Amèrica del Sud
 Lady Di
 urbi et orbi
 Mies van der Rohe
@@ -821,7 +824,11 @@ la Play Store
 la Play
 una Play
 App Store
+Parlament de Catalunya
 Parlament de les Illes Balears
+Parlament Centreamericà
+mesa d'edat del Parlament
+Diputació Permanent del Parlament
 presidenta de les Illes Balears
 president de les Illes Balears
 Govern de les Illes Balears
@@ -1159,6 +1166,7 @@ el Misteri d'Elx
 Najat El Hachmi
 Nova Caledònia
 Àsia Menor
+Organització del Tractat de l'Atlàntic Nord
 Atlàntic Nord
 Atlàntic Sud
 Camp de Tarragona
@@ -2648,3 +2656,24 @@ llei dels cosinus
 La La Land
 Santa Cristina d'Aro
 Gobierno de España
+Diari de Balears
+Dicasteri per als Bisbes
+Congregació per als Bisbes
+Alcalá de Henares
+Pozuelo de Alarcón
+Premi Cervantes
+Premi Ciutadà Europeu
+Premi Ciutat de Barcelona
+Premi Crítica Serra d'Or
+Premi d'Honor de les Lletres Catalanes
+Premi de la Hispanitat
+Premi Europeu Carles V
+Premi Internacional Carlemany
+Premi Internacional Catalunya
+Premi Joan Crexells
+Premi Joan Miró
+Premi Llibreter
+Premi Pritzker
+Premi Prudenci Bertrana
+Premi Ramon Llull
+Premi Sant Jordi

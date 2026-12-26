@@ -25,8 +25,6 @@ import org.languagetool.Language;
 
 import java.util.*;
 
-import static org.languagetool.tools.StringInterner.intern;
-
 /**
  * A base class for {@link PatternToken}-based rules.
  * It's public for implementation reasons and should not be used outside LanguageTool.
@@ -43,7 +41,7 @@ public abstract class AbstractTokenBasedRule extends AbstractPatternRule {
 
   // POS tags that each pattern token requires (used as a fast discard check)
   @Nullable
-  private final List<Set<String>> posHints;
+  private final String[][] posHints;
 
   // Maximum number of tokens a match can span, or -1 if unbounded. Used to limit matching to a window.
   private final int maxSpanTokens;
@@ -53,7 +51,7 @@ public abstract class AbstractTokenBasedRule extends AbstractPatternRule {
   protected AbstractTokenBasedRule(String id, String description, Language language, List<PatternToken> patternTokens, boolean getUnified) {
     super(id, description, language, patternTokens, getUnified);
 
-    Set<TokenHint> tokenHints = new HashSet<>();
+    ArrayList<TokenHint> tokenHints = new ArrayList<>();
     TokenHint anchorHint = null;
     List<Set<String>> collectedPosHints = new ArrayList<>();
 
@@ -100,13 +98,9 @@ public abstract class AbstractTokenBasedRule extends AbstractPatternRule {
       }
     }
 
-    this.tokenHints = tokenHints.isEmpty() ? null : tokenHints.stream()
-      .sorted(Comparator
-        .comparing((TokenHint th) -> th.lowerCaseValues.length)
-        .thenComparing(th -> -Arrays.stream(th.lowerCaseValues).mapToInt(String::length).min().orElse(0))
-      ).toArray(TokenHint[]::new);
+    this.tokenHints = tokenHints.isEmpty() ? null : tokenHints.stream().sorted(TokenHint.comparator).toArray(TokenHint[]::new);
     this.anchorHint = anchorHint;
-    this.posHints = collectedPosHints.isEmpty() ? null : collectedPosHints;
+    this.posHints = collectedPosHints.isEmpty() ? null : collectedPosHints.stream().map(s -> s.toArray(String[]::new)).toArray(String[][]::new);
     this.maxSpanTokens = maxSpanBounded ? maxSpanTokens : -1;
     this.minTokenCount = (byte) Math.min(minTokenCount, Byte.MAX_VALUE);
   }
@@ -131,7 +125,7 @@ public abstract class AbstractTokenBasedRule extends AbstractPatternRule {
     }
     if (posHints != null && !isInterpretPosTagsPreDisambiguation()) {
       Set<String> sentencePosTags = sentence.getPosTagSet();
-      for (Set<String> posHint : posHints) {
+      for (String[] posHint : posHints) {
         boolean found = false;
         for (String posTag : posHint) {
           if (sentencePosTags.contains(posTag)) {
@@ -164,30 +158,51 @@ public abstract class AbstractTokenBasedRule extends AbstractPatternRule {
    * Represents possible values of a {@link PatternToken}'s lemma or text.
    */
   static class TokenHint {
+    private static final Comparator<TokenHint> comparator = Comparator
+      .comparing(TokenHint::size)
+      .thenComparing(th -> -th.minValueLength);
+
     final boolean inflected;
-    final String[] lowerCaseValues;
-    final Set<String> lowerCaseValueSet;
     final int tokenIndex;
+    final byte minValueLength;
+    final String[] values;
 
     private TokenHint(boolean inflected, Set<String> possibleValues, int tokenIndex) {
       this.inflected = inflected;
       this.tokenIndex = tokenIndex;
-      lowerCaseValues = possibleValues.stream().map(s -> intern(s.toLowerCase())).distinct().toArray(String[]::new);
-      lowerCaseValueSet = new HashSet<>(Arrays.asList(lowerCaseValues));
+
+      byte minValueLength = Byte.MAX_VALUE;
+      String[] values = new String[possibleValues.size()];
+      int valueCount = 0;
+      for (String possibleValue : possibleValues) {
+        String low = possibleValue.toLowerCase();
+        values[valueCount++] = low;
+        if (low.length() < minValueLength) {
+          minValueLength = (byte) low.length();
+        }
+      }
+
+      this.minValueLength = minValueLength;
+      this.values = sortedDistinct(values);
     }
 
-    @Override
-    public boolean equals(Object o) {
-      if (this == o) return true;
-      if (!(o instanceof TokenHint tokenHint)) return false;
-      return inflected == tokenHint.inflected &&
-             tokenIndex == tokenHint.tokenIndex &&
-             Arrays.equals(lowerCaseValues, tokenHint.lowerCaseValues);
+    private static String[] sortedDistinct(String[] values) {
+      Arrays.sort(values);
+      int uniqueCount = 0;
+      for (String value : values) {
+        if (uniqueCount == 0 || !value.equals(values[uniqueCount - 1])) {
+          values[uniqueCount++] = value;
+        }
+      }
+      return uniqueCount == values.length ? values : Arrays.copyOf(values, uniqueCount);
     }
 
-    @Override
-    public int hashCode() {
-      return Objects.hash(inflected, tokenIndex, Arrays.hashCode(lowerCaseValues));
+    private int size() {
+      return values.length;
+    }
+
+    private boolean contains(String value) {
+      return Arrays.binarySearch(values, value) >= 0;
     }
 
     /**
@@ -199,8 +214,8 @@ public abstract class AbstractTokenBasedRule extends AbstractPatternRule {
       List<Integer> result = null;
       // iterate over the smaller of the two sets: for tokens with thousands of possible values this
       // avoids scanning all of them for every sentence
-      if (lowerCaseValueSet.size() <= sentenceValues.size()) {
-        for (String hint : lowerCaseValues) {
+      if (size() <= sentenceValues.size()) {
+        for (String hint : values) {
           List<Integer> hintIndices = getHintIndices(sentence, hint);
           if (hintIndices != null) {
             if (result == null) {
@@ -216,7 +231,7 @@ public abstract class AbstractTokenBasedRule extends AbstractPatternRule {
         }
       } else {
         for (String value : sentenceValues) {
-          if (lowerCaseValueSet.contains(value)) {
+          if (contains(value)) {
             List<Integer> hintIndices = getHintIndices(sentence, value);
             if (hintIndices != null) {
               if (result == null) {
@@ -238,15 +253,15 @@ public abstract class AbstractTokenBasedRule extends AbstractPatternRule {
 
     private boolean canBeIgnoredFor(AnalyzedSentence sentence) {
       Set<String> sentenceValues = inflected ? sentence.getLemmaSet() : sentence.getTokenSet();
-      if (lowerCaseValueSet.size() <= sentenceValues.size()) {
-        for (String hint : lowerCaseValues) {
+      if (size() <= sentenceValues.size()) {
+        for (String hint : values) {
           if (getHintIndices(sentence, hint) != null) {
             return false;
           }
         }
       } else {
         for (String value : sentenceValues) {
-          if (lowerCaseValueSet.contains(value)) {
+          if (contains(value)) {
             return false;
           }
         }

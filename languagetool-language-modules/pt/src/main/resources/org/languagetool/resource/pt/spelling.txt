@@ -386,6 +386,10 @@ atemi-waza
 Atkinson
 Ator
 Atores
+autoelogiosa
+autoelogiosas
+autoelogioso
+autoelogiosos
 autoevidência
 autoevidências
 autoimposta
@@ -577,6 +581,8 @@ fabulística
 fabulísticas
 fabulístico
 fabulísticos
+FAQ
+FAQs
 fartinha
 fartinhas
 fartinho
@@ -592,6 +598,8 @@ fingerprint
 fingerprints
 firewall
 firewalls
+flagship
+flagships
 flood
 Fogg
 footprint
@@ -681,6 +689,14 @@ hifenizador
 hifenizadores
 hijacking
 hikiwake
+hipogeusia
+hipogeusias
+hiposmia
+hiposmias
+hipósmica
+hipósmicas
+hipósmico
+hipósmicos
 histamínica
 histamínicas
 histamínico
@@ -699,6 +715,7 @@ honeypot
 honeypots
 hostilização
 hostilizações
+htm
 Hunspell
 ICMP
 Impress
@@ -706,6 +723,8 @@ inexiste
 inexistindo
 inseríveis
 inserível
+Inside
+Intel
 inumada
 inumadas
 inumado
@@ -714,6 +733,7 @@ ippon
 ippons
 Ippyakureihachi
 Ispell
+Itanium
 Jakob
 Jason
 Jiin
@@ -808,6 +828,10 @@ longeva
 longevas
 longevo
 longevos
+lógico-matemática
+lógico-matemáticas
+lógico-matemático
+lógico-matemáticos
 Lorber
 Lotrionte
 Louisiana
@@ -943,8 +967,10 @@ peer-to-peer
 peers
 peixe-dourado
 peixes-dourados
+Pentium
 Perplexity
 PhDs
+Phi
 phisher
 phishers
 Pinan
@@ -980,6 +1006,13 @@ prontinho
 prontinhos
 protésico
 protésicos
+psicométrica
+psicometricamente
+psicométricas
+psicométrico
+psicométricos
+psicometria
+psicometrias
 Pspell
 Publisher
 PureBasic
@@ -988,6 +1021,8 @@ Qaeda
 QAOA
 QEC
 QFT
+quispo
+quispos
 QKD
 QPE
 QPU
@@ -1040,10 +1075,12 @@ russófila
 russófilas
 russófilo
 russófilos
+Ryzen
 safardana
 safardanas
 Safari
 Saifa
+Samhain
 Sanchin
 sanchin-dachi
 sandan
@@ -1150,8 +1187,8 @@ Syed
 Sylla
 Takeuchi
 tao
-tatami
 tatâmi
+tatami
 tatamis
 tatâmis
 tate-tsuki
@@ -1226,6 +1263,7 @@ Von
 von
 vossência
 vossências
+vPro
 VQE
 Vries
 Wacks
@@ -1248,6 +1286,7 @@ worms
 Writer
 WritingTool
 X
+Xeon
 Yager
 yame
 yoko-geri

@@ -171,7 +171,46 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </phrase>
     </phrases>
 
-    <category id='GRAMMAR' name="Gramática Geral" type="grammar">
+
+
+    <category id='GRAMMAR' name="Gramática Geral" type='grammar'>
+
+
+        <rule id='MAIS_MELHOR' name="💬 Mais melhor → Melhor" type='grammar'>
+            <!-- ChatGPT 6.2 and new disambiguator for 2026+ -->
+
+            <!-- Protect comparative constructions. -->
+            <antipattern>
+                <token regexp='yes'>quant[ao]s?</token>
+                <token>mais</token>
+                <token regexp='yes'>melhor(es)?</token>
+            </antipattern>
+
+            <!-- "Mais" may quantify the expression "melhores práticas". -->
+            <antipattern>
+                <token>mais</token>
+                <token>melhores</token>
+                <token>práticas</token>
+            </antipattern>
+
+            <pattern>
+                <token>mais</token>
+                <token regexp='yes'>melhor(es)?</token>
+            </pattern>
+            <message>&pleonasm_msg;</message>
+            <suggestion>\2</suggestion>
+            <example correction="melhor">Esta escola é <marker>mais melhor</marker>.</example>
+            <example correction="melhores">Estas escolas são <marker>mais melhores</marker>.</example>
+            <example correction="melhor">Este programa está cada vez <marker>mais melhor</marker>.</example>
+            <example correction="melhor">Agora consigo trabalhar <marker>mais melhor</marker>.</example>
+            <example correction="Melhor"><marker>Mais melhor</marker> não podia ser.</example>
+            <example>Quanto mais, melhor.</example>
+            <example>Quanto mais melhor.</example>
+            <example>Precisamos de identificar mais melhores práticas.</example>
+            <example>Esta escola é muito melhor.</example>
+            <example>Estas escolas são melhores.</example>
+
+        </rule>
 
 
         <rule id="SUBST_DE_QUE_TER_DIREITO_A_QUE" name="Substantivo 'de que' … tem direito' → 'a que'">
@@ -16973,19 +17012,91 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='DERIVADO_AO' name="Devido ao">
-            <!--      Created by Marco A.G.Pinto, Portuguese rule      -->
+        <rule id='DERIVADO_AO' name="Derivado a → Devido a">
+            <antipattern>
+                <token regexp='yes'>derivad[oa]s?</token>
+                <token>a</token>
+                <token regexp='yes'>partir|pedido|título|nível</token>
+                <token regexp='yes'>de|do|da|dos|das</token>
+            </antipattern>
+            <antipattern>
+                <token regexp='yes'>derivad[oa]s?</token>
+                <token>ao</token>
+                <token regexp='yes'>longo|fim|cabo|nível|contrário|abrigo|lado</token>
+                <token regexp='yes'>de|do|da|dos|das</token>
+            </antipattern>
+            <antipattern>
+                <token regexp='yes'>derivad[oa]s?</token>
+                <token>à</token>
+                <token regexp='yes'>luz|custa|semelhança|margem|base</token>
+                <token regexp='yes'>de|do|da|dos|das</token>
+            </antipattern>
+            <antipattern>
+                <token regexp='yes'>derivad[oa]s?</token>
+                <token>à</token>
+                <token regexp='yes'>mão|pressa|direita|esquerda</token>
+            </antipattern>
+            <antipattern>
+                <token regexp='yes'>derivad[oa]s?</token>
+                <token>aos</token>
+                <token>olhos</token>
+                <token regexp='yes'>de|do|da|dos|das</token>
+            </antipattern>
+            <antipattern>
+                <token regexp='yes'>derivad[oa]s?</token>
+                <token>a</token>
+                <token regexp='yes'>um|certo|determinado</token>
+                <token>nível</token>
+            </antipattern>
+            <antipattern>
+                <token regexp='yes'>derivad[oa]s?</token>
+                <token>aos</token>
+                <token>poucos</token>
+            </antipattern>
+            <antipattern>
+                <token regexp='yes'>derivad[oa]s?</token>
+                <token>às</token>
+                <token regexp='yes'>vezes|escondidas|claras|cegas|pressas</token>
+            </antipattern>
+            <antipattern>
+                <token postag='D.+' postag_regexp='yes'/>
+                <token regexp='yes'>derivad[oa]s?</token>
+            </antipattern>
             <pattern>
                 <marker>
-                    <token>derivado</token>
+                    <token regexp='yes'>derivad[oa]s?</token>
                 </marker>
-                <token>ao</token>
-                <token regexp="yes">calor|frio</token>
+                <token regexp='yes'>a|ao|aos|à|às</token>
+                <token postag='NC.+|NP.+|AQ.+|D.+|PI.+' postag_regexp='yes'/>
             </pattern>
-            <message>Substitua por: </message>
-            <suggestion>devido</suggestion>
-            <example correction='devido'>Tudo isto é <marker>derivado</marker> ao calor.</example>
+            <message>Para exprimir uma causa, utilize a construção &quot;devido a&quot;. Para indicar uma origem ou proveniência, utilize &quot;derivado de&quot;.</message>
+            <suggestion><match no='1' regexp_match='(?iu)^derivad' regexp_replace='devid'/></suggestion>
+            <example correction="devido">Tudo isto é <marker>derivado</marker> ao calor.</example>
+            <example correction="devido">O atraso foi <marker>derivado</marker> a problemas técnicos.</example>
+            <example correction="devida">A interrupção foi <marker>derivada</marker> à falta de energia.</example>
+            <example correction="devidos">Os prejuízos foram <marker>derivados</marker> aos incêndios.</example>
+            <example correction="devidas">As falhas foram <marker>derivadas</marker> às fortes chuvas.</example>
+            <example correction="Devido"><marker>Derivado</marker> à greve, os serviços foram suspensos.</example>
+            <example>A expressão foi derivada aos olhos de todos.</example>
+            <example>O risco foi derivado a um nível elevado.</example>
+            <example>A fórmula foi derivada aos poucos.</example>
+            <example>O resultado foi derivado às pressas.</example>
+            <example correction="devido">O problema foi <marker>derivado</marker> a uma falha técnica.</example>
+            <example correction="devido">O atraso foi <marker>derivado</marker> a vários problemas.</example>
+            <example>O produto é derivado do petróleo.</example>
+            <example>A fórmula foi derivada a partir da equação original.</example>
+            <example>O modelo foi derivado ao longo de vários anos.</example>
+            <example>O resultado foi derivado ao aplicar a fórmula.</example>
+            <example>A expressão foi derivada à mão.</example>
+            <example>A expressão foi derivada aos olhos dos alunos.</example>
+            <example>O modelo foi derivado ao longo do tempo.</example>
+            <example>A equação foi derivada à luz da teoria.</example>
+            <example>A fórmula foi derivada a partir dos dados disponíveis.</example>
+            <example>Adicione o derivado à mistura.</example>
+            <example>Adicione este derivado à solução.</example>
+            <example>Adicione os derivados aos restantes compostos.</example>
         </rule>
+
 
         <rule id='ESQUECER_VERB' name="esquecer de">
             <!--      Created by Marco A.G.Pinto, Portuguese rule      -->
@@ -17408,19 +17519,33 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <example correction="contrapartida">A <marker>contra partida</marker> é grande.</example>
         </rule>
 
-        <rule id='DA' name="Dá" default='off'>
-            <!--      Created by Marco A.G.Pinto, Portuguese rule      -->
+
+        <rule id='DA' name="Da → Dá" default='on'>
+            <!-- ChatGPT 6 and new disambiguator for 2026+ -->
             <pattern>
+                <or>
+                    <token postag='SENT_START'/>
+                    <token regexp='yes'>ele|ela|você|isto|isso|aquilo</token>
+                </or>
+                <token regexp='yes' min='0' max='2'>não|já|ainda|também|sempre|nunca|talvez</token>
                 <marker>
                     <token>da</token>
                 </marker>
-                <token postag="SPS00">
-                    <exception regexp='yes'>de|contra</exception></token>
+                <token>para</token>
+                <token postag='VMN.+' postag_regexp='yes'/>
             </pattern>
-            <message>Substitua por <suggestion>dá</suggestion>.</message>
+            <message>Neste contexto, utilize a forma verbal <suggestion>dá</suggestion>, com acento agudo.</message>
             <example correction="dá">Não <marker>da</marker> para acreditar.</example>
-            <example>O uso sistemático da agressão ou da contra agressão por parte de</example>
+            <example correction="Dá"><marker>Da</marker> para resolver o problema?</example>
+            <example correction="dá">Isso não <marker>da</marker> para explicar tudo.</example>
+            <example correction="dá">Ainda <marker>da</marker> para corrigir o erro.</example>
+            <example correction="dá">Será que isso <marker>da</marker> para aproveitar?</example>
+            <example>O uso sistemático da agressão ou da contra agressão por parte de terceiros.</example>
+            <example>Gosto mais da sem açúcar.</example>
+            <example>Prefiro a versão original e não gosto da para imprimir em casa.</example>
+            <example>Gosto mais da com chocolate.</example>
         </rule>
+
 
         <rule id='DAR_OS_BONS_DIAS' name="Dar os bons-dias">
             <!--      Created by Marco A.G.Pinto, Portuguese rule      -->
@@ -17553,91 +17678,287 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <rule id='ESTAR_SOBRE_O_EFEITO_DE' name="V.Estar 'sobre' o efeito de → sob">
-            <!-- Created by Marco A.G.Pinto, Portuguese rule 2023-03-31 (Checked/Enhanced) (2-MAR-2023+) -->
-            <!--
-      Ele estava sobre o efeito de drogas. → Ele estava sob o efeito de drogas.
-      Ele estava sobre o efeito dessa droga. → Ele estava sob o efeito dessa droga.
-      -->
+        <rule id='ESTAR_SOBRE_O_EFEITO_DE' name="Estar sobre o(s) efeito(s) de → Estar sob o(s) efeito(s) de">
+            <!-- ChatGPT 6.2 and new disambiguator for 2026+ -->
+
+            <!-- Preserve common topical uses of "sobre" with sentence-initial subjects -->
+            <antipattern>
+                <token postag='SENT_START'/>
+                <token regexp='yes' min='0' max='1'>o|a|os|as|um|uma|uns|umas</token>
+                <token inflected='yes' regexp='yes'>conversa|discussão|debate|diálogo</token>
+                <token inflected='yes'>estar</token>
+                <token>sobre</token>
+                <token regexp='yes'>os?</token>
+                <token regexp='yes'>efeitos?</token>
+            </antipattern>
             <pattern>
                 <token inflected='yes'>estar</token>
                 <marker>
                     <token>sobre</token>
                 </marker>
-                <token regexp="yes">os?</token>
-                <token regexp="yes">efeitos?</token>
-                <token postag='SPS00|SPS00:D[ADI].+' postag_regexp='yes'/>
+                <token regexp='yes'>os?</token>
+                <token regexp='yes'>efeitos?</token>
+                <token regexp='yes'>de|d[oa]s?|dum|duma|duns|dumas|d(?:est|ess|aquel)[ea]s?|d(?:ist|iss|aquil)o</token>
             </pattern>
-            <message>Neste caso empregue 'sob'.</message>
+            <message>Nesta expressão, empregue a preposição &quot;sob&quot; em vez de &quot;sobre&quot;.</message>
             <suggestion>sob</suggestion>
             <example correction="sob">Ele estava <marker>sobre</marker> o efeito de drogas.</example>
             <example correction="sob">Ele estava <marker>sobre</marker> o efeito dessa droga.</example>
+            <example correction="sob">Ela estava <marker>sobre</marker> o efeito da anestesia.</example>
+            <example correction="sob">Ele estava <marker>sobre</marker> os efeitos do medicamento.</example>
+            <example correction="sob">Ele estava <marker>sobre</marker> o efeito de um sedativo.</example>
+            <example correction="sob">Ele estava <marker>sobre</marker> o efeito dum sedativo.</example>
+            <example>Ele estava sob o efeito de drogas.</example>
+            <example>Ela estava sob os efeitos da anestesia.</example>
+            <example>Ele estava a falar sobre o efeito dessa droga.</example>
+            <example>O medicamento atua sobre o efeito de outra substância.</example>
+            <example>A conversa estava já sobre os efeitos da medida.</example>
+            <example>A conversa estava sobre os efeitos da medida.</example>
+            <example>O debate estava sobre os efeitos da medida.</example>
+            <example correction="sob">O autor do livro estava <marker>sobre</marker> o efeito de drogas.</example>
+            <example correction="sob">O autor de um livro estava <marker>sobre</marker> o efeito de drogas.</example>
+            <example correction="sob">O livro estava <marker>sobre</marker> o efeito das altas temperaturas e as páginas amarelaram.</example>
         </rule>
 
 
-        <rule id='ESTAR-ESTÃO_A_PLURAL' name="Usar infinitivo ESTAR/ESTÃO + A + INFINITIVO">
-            <!-- Created by Marco A.G.Pinto, 2016-XX-XX -->
+        <rule id='ESTAR-ESTÃO_A_PLURAL' name="Estar + a + infinitivo não flexionado">
+            <!-- ChatGPT 6 and new disambiguator for 2026+ -->
+            <antipattern>
+                <token postag='VMN0(2S|[123]P)0' postag_regexp='yes'/>
+                <token regexp='yes' spacebefore='no'>&hifen;</token>
+            </antipattern>
             <pattern>
+                <token inflected='yes' postag='VM[ISNMG].+' postag_regexp='yes'>estar</token>
+                <token>a</token>
                 <marker>
-                    <token inflected="yes">estar
-                        <exception>estado</exception></token>
-                    <token>a</token>
-                    <token postag="VMN03P0">
-                        <exception negate_pos='yes' postag_regexp='yes' postag="V.+"/></token>
+                    <token postag='VMN0(2S|[123]P)0' postag_regexp='yes'>
+                        <exception negate_pos='yes' postag='V.+' postag_regexp='yes'/>
+                    </token>
                 </marker>
-                <token>
-                    <exception regexp='yes' spacebefore='no'>&hifen;</exception></token>
             </pattern>
-            <message>Usar infinitivo: <suggestion><match no='3' postag_regexp= "yes" postag="V.+" postag_replace="VMN0000"/></suggestion></message>
-            <example correction="pedir">Alguns carteiros <marker>estão a pedirem</marker> a reforma.</example>
-            <example>Alguns carteiros <marker>estão a pedi-la</marker>.</example>
+            <message>Na construção perifrástica &quot;estar a + infinitivo&quot;, utilize o infinitivo não flexionado: <suggestion><match no='3' postag='VMN0(2S|[123]P)0' postag_regexp='yes' postag_replace='VMN0000'/></suggestion>.</message>
+            <example correction="pedir">Alguns carteiros estão a <marker>pedirem</marker> a reforma.</example>
+            <example correction="trabalhar">Tu estás a <marker>trabalhares</marker> muito.</example>
+            <example correction="estudar">Nós estamos a <marker>estudarmos</marker> matemática.</example>
+            <example correction="falar">Vós estais a <marker>falardes</marker> demasiado alto.</example>
+            <example>Alguns carteiros estão a pedir a reforma.</example>
+            <example>Alguns carteiros estão a pedi-la.</example>
+            <example>É importante estarmos a trabalhar.</example>
+            <example>É importante pedirem ajuda.</example>
         </rule>
 
-        <rule id='FALARAM-SE_DE' name="Falou-se de">
-            <pattern>
-                <marker>
-                    <token postag_regexp="yes" postag="V...3P.:PP3CNO00" inflected="yes">falar</token>
-                </marker>
-                <token>de</token>
-            </pattern>
-            <message>Substitua por <suggestion><match no="1" postag_regexp="yes" postag="(V...)3P(.+)" postag_replace="$13S$2"/></suggestion>.</message>
-            <example correction="falara-se|falou-se">Hoje <marker>falaram-se</marker> de vários problemas.</example>
-        </rule>
 
-        <rule id='FOI_ATRAVÉS_DAS_QUAIS' name="Foi pelas quais">
-            <!--      Created by Marco A.G.Pinto, Portuguese rule      -->
-            <pattern>
-                <token>foi</token>
-                <marker>
+        <rulegroup id='FALARAM-SE_DE' name="Falou-se de — construção impessoal">
+            <!-- ChatGPT 6 and new disambiguator for 2026+ -->
+
+            <!-- Standard impersonal construction -->
+            <rule>
+                <antipattern>
+                    <token inflected='yes' postag_regexp='yes' postag='V...3P.:PP3CNO00'>falar</token>
+                    <token>de</token>
+                    <token regexp='yes'>manhã|tarde|noite|madrugada|longe|perto</token>
+                </antipattern>
+                <antipattern>
+                    <token inflected='yes' postag_regexp='yes' postag='V...3P.:PP3CNO00'>falar</token>
+                    <token>de</token>
+                    <token>vez</token>
+                    <token>em</token>
+                    <token>quando</token>
+                </antipattern>
+                <pattern>
+                    <marker>
+                        <token inflected='yes' postag_regexp='yes' postag='V...3P.:PP3CNO00'>falar</token>
+                    </marker>
+                    <token>de</token>
+                </pattern>
+                <message>Na construção impessoal, o verbo deve estar na terceira pessoa do singular: <suggestion><match no='1' postag_regexp='yes' postag='(V...)3P(.:PP3CNO00)' postag_replace='$13S$2'/></suggestion>.</message>
+                <example correction="falara-se|falou-se">Hoje <marker>falaram-se</marker> de vários problemas.</example>
+                <example correction="falava-se">Antigamente <marker>falavam-se</marker> de outros assuntos.</example>
+                <example>Hoje falou-se de vários problemas.</example>
+                <example>Os dois amigos falaram-se de manhã.</example>
+                <example>Os dois amigos falaram-se de manhã</example>
+                <example>Os dois amigos falaram-se de manhã, no café.</example>
+                <example>Os vizinhos falavam-se de vez em quando.</example>
+            </rule>
+
+            <!-- Short adverbial expression followed by a topic complement -->
+            <rule>
+                <pattern>
+                    <marker>
+                        <token inflected='yes' postag_regexp='yes' postag='V...3P.:PP3CNO00'>falar</token>
+                    </marker>
+                    <token>de</token>
+                    <token regexp='yes'>manhã|tarde|noite|madrugada|longe|perto</token>
+                    <token min='0' max='2' regexp='yes'>cedo|tarde|bem|muito|logo|mesmo</token>
+                    <token min='0'>,</token>
+                    <token regexp='yes'>de|do|da|dos|das</token>
+                </pattern>
+                <message>Na construção impessoal, o verbo deve estar na terceira pessoa do singular: <suggestion><match no='1' postag_regexp='yes' postag='(V...)3P(.:PP3CNO00)' postag_replace='$13S$2'/></suggestion>.</message>
+                <example correction="falara-se|falou-se">Hoje <marker>falaram-se</marker> de manhã de vários problemas.</example>
+                <example correction="falara-se|falou-se">Hoje <marker>falaram-se</marker> de manhã, de vários problemas.</example>
+                <example correction="falara-se|falou-se">Hoje <marker>falaram-se</marker> de manhã dos problemas.</example>
+                <example correction="falara-se|falou-se">Hoje <marker>falaram-se</marker> de manhã, dos problemas.</example>
+                <example>Os dois amigos falaram-se de manhã, no café.</example>
+                <example correction="falara-se|falou-se">Hoje <marker>falaram-se</marker> de manhã cedo de vários problemas.</example>
+                <example correction="falara-se|falou-se">Hoje <marker>falaram-se</marker> de manhã bem cedo, dos problemas.</example>
+                <example>Os dois amigos falaram-se de manhã bem cedo, no café.</example>
+            </rule>
+
+            <!-- "De vez em quando" followed by a topic complement -->
+            <rule>
+                <pattern>
+                    <marker>
+                        <token inflected='yes' postag_regexp='yes' postag='V...3P.:PP3CNO00'>falar</token>
+                    </marker>
+                    <token>de</token>
+                    <token>vez</token>
+                    <token>em</token>
+                    <token>quando</token>
+                    <token min='0'>,</token>
+                    <token regexp='yes'>de|do|da|dos|das</token>
+                </pattern>
+                <message>Na construção impessoal, o verbo deve estar na terceira pessoa do singular: <suggestion><match no='1' postag_regexp='yes' postag='(V...)3P(.:PP3CNO00)' postag_replace='$13S$2'/></suggestion>.</message>
+                <example correction="falava-se">Antigamente <marker>falavam-se</marker> de vez em quando de outros assuntos.</example>
+                <example correction="falava-se">Antigamente <marker>falavam-se</marker> de vez em quando, de outros assuntos.</example>
+                <example correction="falava-se">Antigamente <marker>falavam-se</marker> de vez em quando dos assuntos.</example>
+                <example correction="falava-se">Antigamente <marker>falavam-se</marker> de vez em quando, dos assuntos.</example>
+                <example>Os vizinhos falavam-se de vez em quando.</example>
+                <example>Os vizinhos falavam-se de vez em quando, no café.</example>
+            </rule>
+        </rulegroup>
+
+
+        <rulegroup id='FOI_ATRAVÉS_DAS_QUAIS' name="Foi através do qual/da qual/dos quais/das quais → Foi através dele/dela/deles/delas">
+            <!-- ChatGPT 6 and new disambiguator for 2026+ -->
+            <rule>
+                <pattern>
+                    <token postag='SENT_START'/>
+                    <token>foi</token>
                     <token>através</token>
-                    <token>das</token>
-                </marker>
-                <token>quais</token>
-            </pattern>
-            <message>Substitua por <suggestion>pelas</suggestion>.</message>
-            <example correction="pelas">Foi <marker>através das</marker> quais que ele estudou.</example>
-        </rule>
+                    <marker>
+                        <token>do</token>
+                        <token>qual</token>
+                    </marker>
+                    <token>que</token>
+                </pattern>
+                <message>Utilize o pronome pessoal <suggestion>dele</suggestion> em vez do pronome relativo sem antecedente.</message>
+                <example correction="dele">Foi através <marker>do qual</marker> que ele obteve o documento.</example>
+                <example>Este é o sistema através do qual ele obteve o documento.</example>
+                <example>Foi através dele que ele obteve o documento.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <token postag='SENT_START'/>
+                    <token>foi</token>
+                    <token>através</token>
+                    <marker>
+                        <token>da</token>
+                        <token>qual</token>
+                    </marker>
+                    <token>que</token>
+                </pattern>
+                <message>Utilize o pronome pessoal <suggestion>dela</suggestion> em vez do pronome relativo sem antecedente.</message>
+                <example correction="dela">Foi através <marker>da qual</marker> que ele conseguiu ajuda.</example>
+                <example>Esta é a instituição através da qual ele conseguiu ajuda.</example>
+                <example>Foi através dela que ele conseguiu ajuda.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <token postag='SENT_START'/>
+                    <token>foi</token>
+                    <token>através</token>
+                    <marker>
+                        <token>dos</token>
+                        <token>quais</token>
+                    </marker>
+                    <token>que</token>
+                </pattern>
+                <message>Utilize o pronome pessoal <suggestion>deles</suggestion> em vez do pronome relativo sem antecedente.</message>
+                <example correction="deles">Foi através <marker>dos quais</marker> que ele obteve os dados.</example>
+                <example>Estes são os serviços através dos quais ele obteve os dados.</example>
+                <example>Foi através deles que ele obteve os dados.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <token postag='SENT_START'/>
+                    <token>foi</token>
+                    <token>através</token>
+                    <marker>
+                        <token>das</token>
+                        <token>quais</token>
+                    </marker>
+                    <token>que</token>
+                </pattern>
+                <message>Utilize o pronome pessoal <suggestion>delas</suggestion> em vez do pronome relativo sem antecedente.</message>
+                <example correction="delas">Foi através <marker>das quais</marker> que ele estudou.</example>
+                <example>Estas são as plataformas através das quais ele estudou.</example>
+                <example>Foi através delas que ele estudou.</example>
+            </rule>
+        </rulegroup>
 
-        <rule id='FOI_SOU_UM-UMA' name="Foi só um/uma">
-            <!-- Created by Marco A.G.Pinto -->
+
+        <rule id='FOI_SOU_UM-UMA' name="Verbo Ser + sou + um/uma/uns/umas → Verbo Ser + só + um/uma/uns/umas">
+            <!-- Rewritten with ChatGPT 6 and the new disambiguator for 2026+ -->
+
             <pattern>
                 <token inflected='yes'>ser</token>
-                <token>sou</token>
-                <token regexp="yes">uma?</token>
+                <marker>
+                    <token>sou</token>
+                </marker>
+                <token regexp='yes'>um|uma|uns|umas</token>
             </pattern>
-            <message>Substitua por <suggestion>\1 só \3</suggestion>.</message>
-            <example correction="foi só um">Na realidade <marker>foi sou um</marker> esquecimento.</example>
+            <message>Substitua por <suggestion>só</suggestion>.</message>
+            <example correction="só">Na realidade foi <marker>sou</marker> um esquecimento.</example>
+            <example correction="só">Era <marker>sou</marker> uma brincadeira.</example>
+            <example correction="só">São <marker>sou</marker> uns amigos.</example>
+            <example correction="só">Eram <marker>sou</marker> umas crianças.</example>
+            <example>Eu sou um investigador.</example>
+            <example>Foi só um esquecimento.</example>
+            <example>Eu sou uma pessoa responsável.</example>
+            <example>São só uns amigos.</example>
         </rule>
 
-        <rule id='FORMAS_INOVADORES' name="Formas inovadoras">
-            <!-- Created by Marco A.G.Pinto -->
-            <pattern>
-                <token regexp='yes'>formas?</token>
-                <token regexp='yes'>inovadores?</token>
-            </pattern>
-            <message>Substitua por <suggestion>\1 inovadora<match no='1' regexp_match='(forma)(s?)' regexp_replace='$2'/></suggestion>.</message>
-            <example correction="formas inovadoras">Tudo são <marker>formas inovadores</marker>.</example>
-        </rule>
+
+        <rulegroup id='FORMAS_INOVADORES' name="Concordância: forma inovadora / formas inovadoras">
+            <!-- Rewritten with ChatGPT 6 and the new disambiguator for 2026+ -->
+
+            <!-- Singular -->
+            <rule>
+                <pattern>
+                    <token postag='NCFS000'>forma
+                        <exception postag='V.+' postag_regexp='yes'/>
+                    </token>
+                    <marker>
+                        <token regexp='yes'>inovador|inovadores|inovadoras</token>
+                    </marker>
+                </pattern>
+                <message>O adjetivo deve concordar em género e número com o substantivo &quot;forma&quot;.</message>
+                <suggestion>inovadora</suggestion>
+                <example correction="inovadora">É uma forma <marker>inovador</marker> de trabalhar.</example>
+                <example correction="inovadora">É uma forma <marker>inovadoras</marker> de ensinar.</example>
+                <example>É uma forma inovadora de trabalhar.</example>
+                <example>A universidade forma inovadores.</example>
+            </rule>
+
+            <!-- Plural -->
+            <rule>
+                <pattern>
+                    <token postag='NCFP000'>formas
+                        <exception postag='V.+' postag_regexp='yes'/>
+                    </token>
+                    <marker>
+                        <token regexp='yes'>inovador|inovadores|inovadora</token>
+                    </marker>
+                </pattern>
+                <message>O adjetivo deve concordar em género e número com o substantivo &quot;formas&quot;.</message>
+                <suggestion>inovadoras</suggestion>
+                <example correction="inovadoras">Tudo são formas <marker>inovadores</marker>.</example>
+                <example correction="inovadoras">Existem formas <marker>inovadora</marker> de ensino.</example>
+                <example>Existem formas inovadoras de ensino.</example>
+                <example>Tu formas inovadores.</example>
+            </rule>
+        </rulegroup>
+
 
         <rule id='GUARDAS-CHUVAS' name="Guarda-chuvas">
             <!-- Created by Marco A.G.Pinto -->
@@ -17777,29 +18098,22 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <!-- PALAVRAS DE ORDENS palavras de ordem -->
-        <rule id='PALAVRAS_DE_ORDENS' name="Palavras de ordem">
+        <rule id='PALAVRAS_DE_ORDENS' name="Palavra(s) de ordem">
+            <!-- ChatGPT 6 and new disambiguator for 2026+ -->
             <pattern>
-                <token>palavras</token>
+                <token regexp='yes'>palavras?</token>
                 <token>de</token>
-                <token>ordens</token>
+                <marker>
+                    <token>ordens</token>
+                </marker>
             </pattern>
-            <message>Substitua por <suggestion>palavras de ordem</suggestion>.</message>
-            <example correction="palavras de ordem">Manifestantes gritam <marker>palavras de ordens</marker>.</example>
+            <message>Na expressão &quot;palavra(s) de ordem&quot;, utiliza-se &quot;ordem&quot; no singular. Substitua por <suggestion>ordem</suggestion>.</message>
+            <example correction="ordem">Os manifestantes gritam palavras de <marker>ordens</marker>.</example>
+            <example correction="ordem">Esta é a nossa palavra de <marker>ordens</marker>.</example>
+            <example>Os manifestantes gritam palavras de ordem.</example>
+            <example>Esta é a nossa palavra de ordem.</example>
         </rule>
 
-        <rule id='PREFERIR_ANTES' name="Preferir">
-            <!--      Created by Marco A.G.Pinto, Portuguese rule      -->
-            <pattern>
-                <marker>
-                    <token inflected='yes'>preferir</token>
-                    <token>antes</token>
-                </marker>
-                <token negate='yes' regexp='yes'>d[eoa]s?</token>
-            </pattern>
-            <message>Substitua por <suggestion>\1</suggestion>.</message>
-            <example correction="prefere">A Ana <marker>prefere antes</marker> a Matemática.</example>
-        </rule>
 
         <!-- O MAIS/MENOS + ADJ-PLURAL + POSSÍVEIS - o mais/menos adj/subst-plural possível -->
         <!--      Created and improved by Marco A.G.Pinto, Portuguese rule 2020-10-27 (21-OCT-2020+)     -->
@@ -17833,19 +18147,28 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <example correction="ocupar">Fotografa na vertical para <marker>ficar a ocupar</marker> a imagem toda.</example>
         </rule>
 
-        <rule id='PERFILHAR_DA_DOUTRINA_DE' name="Perfilhar a doutrina de">
-            <!--      Created by Marco A.G.Pinto, Portuguese rule      -->
+
+        <rule id='PERFILHAR_DA_DOUTRINA_DE' name="Perfilhar + artigo definido">
+            <!-- ChatGPT 6.2 and new disambiguator for 2026+ -->
             <pattern>
                 <token inflected='yes'>perfilhar</token>
                 <marker>
-                    <token>da</token>
+                    <token regexp='yes'>d[oa]s?</token>
                 </marker>
-                <token>doutrina</token>
-                <token>de</token>
+                <token regexp='yes' inflected='yes'>doutrina|ideia|opinião|tese|teoria|ideologia|filosofia|crença|convicção|posição|perspetiva|perspectiva|visão|interpretação|princípio|conceito|pensamento|entendimento|ideal|argumento</token>
             </pattern>
-            <message>Substitua por <suggestion>a</suggestion>.</message>
+            <message>O verbo &quot;perfilhar&quot;, no sentido de adotar ou defender, é transitivo direto e não rege a preposição &quot;de&quot;. Substitua por <suggestion><match no='2' regexp_match='(?i)d([oa]s?)' regexp_replace='$1'/></suggestion>.</message>
             <example correction="a">O Rui perfilha <marker>da</marker> doutrina de Buda.</example>
+            <example correction="o">O professor perfilha <marker>do</marker> pensamento de Platão.</example>
+            <example correction="as">Eles perfilham <marker>das</marker> ideias do autor.</example>
+            <example correction="os">Nós perfilhamos <marker>dos</marker> princípios democráticos.</example>
+            <example correction="a">O tribunal perfilhou <marker>da</marker> interpretação apresentada.</example>
+            <example>O Rui perfilha a doutrina de Buda.</example>
+            <example>O professor perfilha os princípios democráticos.</example>
+            <example>O investigador perfilha de forma inequívoca esta teoria.</example>
+            <example correction="A">O Rui perfilha <marker>DA</marker> doutrina de Buda.</example>
         </rule>
+
 
         <!-- PIOR EDUCADO mais mal-educado -->
         <rule id='PIOR_EDUCADO' name="Mais mal-educado">
@@ -17857,17 +18180,6 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <example correction="mais mal-educado">O Jorge é <marker>pior educado</marker> do que parecia.</example>
         </rule>
 
-        <rule id='PÔR_PERGUNTAS' name="Fazer perguntas">
-            <!--      Created by Marco A.G.Pinto, Portuguese rule      -->
-            <pattern>
-                <token inflected='yes'>pôr</token>
-                <token postag_regexp='yes' postag='D.+' min='0'/>
-                <token regexp="yes">perguntas?</token>
-            </pattern>
-            <message>Substitua por <match no='1' postag='V.+' postag_regexp='yes'>fazer</match>.</message>
-            <suggestion><match no='1' postag='V.+' postag_regexp='yes'>fazer</match> \2 \3</suggestion>
-            <example correction="fazer uma pergunta">Vou <marker>pôr uma pergunta</marker> pertinente.</example>
-        </rule>
 
         <rule id='QUANDO_MAIS_NÃO_FOSSE' name="Quanto mais não fosse">
             <!--      Created by Marco A.G.Pinto, Portuguese rule      -->
@@ -17898,18 +18210,66 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <example correction="puder">Avise quando <marker>possa</marker> ser a melhor altura.</example>
         </rule>
 
-        <rule id='RECOMENDÁVEL_DE' name="recomendável">
-            <!--      Created by Marco A.G.Pinto, 2017-07-XX      -->
-            <pattern>
-                <token inflected='yes'>ser</token>
-                <marker>
-                    <token inflected='yes' regexp='yes'>recomendável|recomendar</token>
-                    <token>de</token>
-                </marker>
-            </pattern>
-            <message>Substitua por <suggestion>recomendável</suggestion>.</message>
-            <example correction="recomendável">É <marker>recomendável de</marker> fazer um backup mensal.</example>
-        </rule>
+
+        <rulegroup id='RECOMENDÁVEL_DE' name="Regência: recomendável/recomendado + infinitivo">
+            <!--      Improved by ChatGPT 6, 2026-12-25          -->
+            <rule>
+                <pattern>
+                    <token inflected='yes' regexp='yes'>ser|parecer</token>
+                    <token regexp='yes' min='0'>muito|mais|menos|sempre|geralmente|especialmente|particularmente|altamente|bastante|pouco</token>
+                    <marker>
+                        <token regexp='yes'>recomendável|recomendado</token>
+                        <token>de</token>
+                    </marker>
+                    <token min='0'>não</token>
+                    <token postag='R.+' postag_regexp='yes' min='0'>
+                        <exception regexp='yes'>não|novo</exception>
+                    </token>
+                    <token min='0'>se</token>
+                    <token postag='V.N.+|VMSF[13]S0' postag_regexp='yes'/>
+                </pattern>
+                <message>Nesta construção, a preposição &quot;de&quot; é desnecessária antes do infinitivo. Substitua por <suggestion>\3</suggestion>.</message>
+                <example correction="recomendável">É <marker>recomendável de</marker> fazer um backup mensal.</example>
+                <example correction="recomendado">É <marker>recomendado de</marker> consultar um especialista.</example>
+                <example correction="recomendável">Seria muito <marker>recomendável de</marker> atualizar o programa.</example>
+                <example correction="recomendável">Parece bastante <marker>recomendável de</marker> guardar uma cópia.</example>
+                <example correction="recomendável">É <marker>recomendável de</marker> não divulgar informações pessoais.</example>
+                <example correction="recomendável">É <marker>recomendável de</marker> se fazer um backup mensal.</example>
+                <example correction="recomendável">É <marker>recomendável de</marker> não se divulgar informação confidencial.</example>
+                <example correction="recomendável">É <marker>recomendável de</marker> sempre fazer um backup.</example>
+                <example>É recomendável fazer um backup mensal.</example>
+                <example>É recomendável fazer-se um backup mensal.</example>
+                <example>É recomendável não se divulgar informação confidencial.</example>
+                <example>É recomendado de manhã.</example>
+                <example>É recomendado de acordo com as instruções.</example>
+                <example>É recomendável de facto.</example>
+                <example>Parece recomendável de novo fazer uma cópia.</example>
+                <example>É recomendável de novo consultar um especialista.</example>
+            </rule>
+            <rule>
+                <pattern>
+                    <token inflected='yes' regexp='yes'>ser|parecer</token>
+                    <token regexp='yes'>muito|mais|menos|sempre|geralmente|especialmente|particularmente|altamente|bastante|pouco</token>
+                    <token regexp='yes'>muito|mais|menos|sempre|geralmente|especialmente|particularmente|altamente|bastante|pouco</token>
+                    <marker>
+                        <token regexp='yes'>recomendável|recomendado</token>
+                        <token>de</token>
+                    </marker>
+                    <token min='0'>não</token>
+                    <token postag='R.+' postag_regexp='yes' min='0'>
+                        <exception regexp='yes'>não|novo</exception>
+                    </token>
+                    <token min='0'>se</token>
+                    <token postag='V.N.+|VMSF[13]S0' postag_regexp='yes'/>
+                </pattern>
+                <message>Nesta construção, a preposição &quot;de&quot; é desnecessária antes do infinitivo. Substitua por <suggestion>\4</suggestion>.</message>
+                <example correction="recomendável">É muito mais <marker>recomendável de</marker> fazer</example>
+                <example correction="recomendável">É muito mais <marker>recomendável de</marker> sempre fazer um backup.</example>
+                <example correction="recomendado">É muito mais <marker>recomendado de</marker> não se divulgar informação confidencial.</example>
+                <example>É muito mais recomendável fazer</example>
+                <example>É muito mais recomendável de novo fazer uma cópia.</example>
+            </rule>
+        </rulegroup>
 
 
         <!-- REFORMAR PARA SEMPRE reformar de vez	-->
@@ -17935,20 +18295,59 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
         </rule>
 
 
-        <!-- SE CASO caso -->
-        <!--      Created by Marco A.G.Pinto, Portuguese rule 2020-10-20 (2-JUL-2020+)     -->
-        <rule id='SE_CASO-CASO' name="Se caso → caso">
-            <pattern>
-                <marker>
-                    <token>se</token>
-                    <token>caso</token>
-                </marker>
-                <token min="1" max="2"><exception>com</exception><exception postag='V.+' postag_regexp='yes'/></token>
-                <token postag='V.+' postag_regexp='yes'/>
-            </pattern>
-            <message>Substitua por <suggestion>caso</suggestion>.</message>
-            <example correction="Caso"><marker>Se caso</marker> eles vierem, não os atenda.</example>
-        </rule>
+        <rulegroup id='SE_CASO-CASO' name="Redundância: Se caso → Se/Caso">
+            <!-- Improved by ChatGPT 6 (2026). -->
+
+            <!-- Future subjunctive -->
+            <rule>
+                <pattern>
+                    <marker>
+                        <token>se</token>
+                        <token regexp='yes' case_sensitive='yes'>caso|CASO</token>
+                    </marker>
+                    <token regexp='yes' min='0' max='2'>[\p{L}\p{N}]+
+                        <exception>com</exception>
+                        <exception postag='V.+' postag_regexp='yes'/>
+                    </token>
+                    <token postag='V[MAS]SF.+|V[MAS]N0000' postag_regexp='yes'/>
+                </pattern>
+                <message>Evite a redundância das conjunções condicionais &quot;se&quot; e &quot;caso&quot;. Utilize apenas <suggestion>\1</suggestion>.</message>
+                <example correction="Se"><marker>Se caso</marker> eles vierem, não os atenda.</example>
+                <example correction="Se"><marker>Se caso</marker> chover, ficaremos em casa.</example>
+                <example correction="Se"><marker>Se caso</marker> 2 pessoas vierem, avise.</example>
+                <example correction="Se"><marker>Se caso</marker> ele estiver disponível, avise.</example>
+                <example correction="Se"><marker>Se caso</marker> houver problemas, telefone-me.</example>
+                <example correction="SE"><marker>SE CASO</marker> ELES VIEREM, NÃO OS ATENDA.</example>
+                <example>Se caso com ela, serei feliz.</example>
+                <example>Não sei se caso amanhã.</example>
+                <example>Se Caso 1 falhar, avise.</example>
+                <example>Se Caso A apresentar erros, avise.</example>
+            </rule>
+
+            <!-- Present or imperfect subjunctive -->
+            <rule>
+                <pattern>
+                    <marker>
+                        <token>se</token>
+                        <token regexp='yes' case_sensitive='yes'>caso|CASO</token>
+                    </marker>
+                    <token regexp='yes' min='0' max='2'>[\p{L}\p{N}]+
+                        <exception>com</exception>
+                        <exception postag='V.+' postag_regexp='yes'/>
+                    </token>
+                    <token postag='V[MAS]S[PI].+' postag_regexp='yes'/>
+                </pattern>
+                <message>Evite a redundância das conjunções condicionais &quot;se&quot; e &quot;caso&quot;. Utilize apenas <suggestion>\2</suggestion>.</message>
+                <example correction="Caso"><marker>Se caso</marker> eles venham, não os atenda.</example>
+                <example correction="Caso"><marker>Se caso</marker> chova, ficaremos em casa.</example>
+                <example correction="Caso"><marker>Se caso</marker> ele viesse, seria bem recebido.</example>
+                <example correction="Caso"><marker>Se caso</marker> 2 pessoas venham, avise.</example>
+                <example correction="Caso"><marker>Se caso</marker> ele seja selecionado, avise.</example>
+                <example correction="Caso"><marker>Se caso</marker> haja problemas, telefone-me.</example>
+                <example correction="CASO"><marker>SE CASO</marker> ELES VENHAM, NÃO OS ATENDA.</example>
+            </rule>
+        </rulegroup>
+
 
         <rule id='SERVIR_A_FAZER' name="Servir para fazer">
             <!--      Created by Marco A.G.Pinto, Portuguese rule      -->
@@ -17978,71 +18377,119 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <example correction='sobremesa'>Vai comer a <marker>sobre mesa</marker>.</example>
         </rule>
 
-        <!-- A. C. D. C. A. D. a.C. d.C. A.D. -->
-        <!--      Created by Marco A.G.Pinto, Portuguese rule 2021-08-05 (25-JUN-2021+)      -->
-        <rulegroup id='ANTES_DEPOIS_CRISTO' name="Abreviações 'antes/depois de Cristo' e 'Anno Domini'">
-            <!--
-      Faleceu aos oitenta anos de idade, em 483 a. C., em Kushinagar, na Índia. → Faleceu aos oitenta anos de idade, em 483 a.C., em Kushinagar, na Índia.
-      Por volta de 950 d.c. esses assentamentos foram amplamente eslavizados. → Por volta de 950 d.C. esses assentamentos foram amplamente eslavizados.
-      Isto aconteceu em 10 a.D. uma vez. → Isto aconteceu em 10 A.D. uma vez.
-      -->
+
+        <rulegroup id='ANTES_DEPOIS_CRISTO' name='Abreviaturas cronológicas: a.C., d.C. e A.D.'>
+            <!-- Created by Marco A.G.Pinto, Portuguese rule -->
+            <!-- Improved with the assistance of ChatGPT (GPT-6.2) -->
+
             <rule>
-                <!--
-        4 a.C.
-        4 d.C.
-        -->
                 <antipattern>
                     <token postag='Z0.+' postag_regexp='yes'/>
-                    <token regexp='yes'>a|d</token>
-                    <token spacebefore='no' regexp='yes'>[.]</token>
+                    <token regexp='yes' case_sensitive='yes'>a|d</token>
+                    <token spacebefore='no'>.</token>
                     <token spacebefore='no' case_sensitive='yes'>C</token>
-                    <token spacebefore='no' regexp='yes'>[.]</token>
+                    <token spacebefore='no'>.</token>
                 </antipattern>
                 <pattern>
                     <token postag='Z0.+' postag_regexp='yes'/>
                     <marker>
-                        <token regexp="yes">a|d</token>
-                        <token regexp="yes">[.]</token>
-                        <token regexp="yes">c</token>
-                        <token min="0" regexp="yes">[.]</token>
+                        <token regexp='yes'>a|d</token>
+                        <token>.</token>
+                        <token>c</token>
+                        <token>.</token>
                     </marker>
                 </pattern>
-                <message>Capitalize sem espaços as abreviações 'antes/depois de Cristo' e 'Anno Domini'.</message>
-                <suggestion><match no='2' case_conversion='startlower'/>.<match no='4' case_conversion='startupper'/>.</suggestion>
-                <example correction="a.C.">Isto aconteceu no ano 500 <marker>a.c.</marker>.</example>
-                <example>Faleceu aos oitenta anos de idade, em 483 a.C., em Kushinagar, na Índia.</example>
+                <message>Escreva a abreviatura sem espaços, com a primeira letra minúscula, a segunda maiúscula e os respetivos pontos.</message>
+                <suggestion><match no='2' case_conversion='startlower'/>.C.</suggestion>
+                <example correction='a.C.'>O acontecimento ocorreu em 500 <marker>a.c.</marker>, segundo os historiadores.</example>
+                <example correction='a.C.'>Faleceu em 483 <marker>a. C.</marker>, na Índia.</example>
+                <example correction='a.C.'>A cidade foi fundada em 300 <marker>A.C.</marker>, segundo a tradição.</example>
+                <example correction='d.C.'>Por volta de 950 <marker>d.c.</marker>, esses assentamentos foram amplamente eslavizados.</example>
+                <example correction='d.C.'>O acontecimento ocorreu em 200 <marker>D. C.</marker>, durante o Império Romano.</example>
+                <example>Faleceu em 483 a.C., na Índia.</example>
                 <example>Por volta de 950 d.C. esses assentamentos foram amplamente eslavizados.</example>
             </rule>
 
             <rule>
-                <!--
-        10 A.D.
-        -->
                 <antipattern>
                     <token postag='Z0.+' postag_regexp='yes'/>
-                    <token case_sensitive='yes'>A</token>
-                    <token spacebefore='no' regexp='yes'>[.]</token>
-                    <token spacebefore='no' case_sensitive='yes'>D</token>
-                    <token spacebefore='no' regexp='yes'>[.]</token>
+                    <token regexp='yes'>a|d</token>
+                    <token>.</token>
+                    <token>c</token>
+                    <token>.</token>
                 </antipattern>
                 <pattern>
                     <token postag='Z0.+' postag_regexp='yes'/>
                     <marker>
-                        <token regexp="yes">a</token>
-                        <token regexp="yes">[.]</token>
-                        <token regexp="yes">d</token>
-                        <token min="0" regexp="yes">[.]</token>
+                        <token regexp='yes'>a|d</token>
+                        <token>.</token>
+                        <token>c</token>
                     </marker>
                 </pattern>
-                <message>Capitalize sem espaços as abreviações 'antes/depois de Cristo' e 'Anno Domini'.</message>
-                <suggestion><match no='2' case_conversion='startupper'/>.<match no='4' case_conversion='startupper'/>.</suggestion>
-                <example correction="A.D.">Isto aconteceu no ano 500 <marker>a.d.</marker>.</example>
-                <example>Isto aconteceu em 10 A.D. uma vez.</example>
+                <message>Escreva a abreviatura sem espaços, com a primeira letra minúscula, a segunda maiúscula e os respetivos pontos.</message>
+                <suggestion><match no='2' case_conversion='startlower'/>.C.</suggestion>
+                <example correction='d.C.'>O acontecimento ocorreu em 200 <marker>d.C</marker>, durante o Império Romano.</example>
+                <example correction='a.C.'>A cidade foi fundada em 300 <marker>a.C</marker>, segundo a tradição.</example>
+                <example correction='a.C.'>Faleceu em 483 <marker>A. c</marker>, na Índia.</example>
+                <example correction='d.C.'>O acontecimento ocorreu em 200 <marker>d.C</marker></example>
+                <example correction='a.C.'>A cidade foi fundada em 300 <marker>a.C</marker></example>
+                <example>O acontecimento ocorreu em 200 d.C., durante o Império Romano.</example>
+                <example>Faleceu em 483 a.C., na Índia.</example>
+                <example>O acontecimento ocorreu em 200 d.C.</example>
+                <example>A cidade foi fundada em 300 a.C.</example>
             </rule>
 
+            <rule>
+                <antipattern>
+                    <token postag='Z0.+' postag_regexp='yes'/>
+                    <token case_sensitive='yes'>A</token>
+                    <token spacebefore='no'>.</token>
+                    <token spacebefore='no' case_sensitive='yes'>D</token>
+                    <token spacebefore='no'>.</token>
+                </antipattern>
+                <pattern>
+                    <token postag='Z0.+' postag_regexp='yes'/>
+                    <marker>
+                        <token>a</token>
+                        <token>.</token>
+                        <token>d</token>
+                        <token>.</token>
+                    </marker>
+                </pattern>
+                <message>Escreva a abreviatura latina de &quot;Anno Domini&quot; com letras maiúsculas, sem espaços e com os respetivos pontos.</message>
+                <suggestion>A.D.</suggestion>
+                <example correction='A.D.'>O acontecimento ocorreu em 500 <marker>a.d.</marker>, segundo os historiadores.</example>
+                <example correction='A.D.'>O acontecimento ocorreu em 500 <marker>a.D.</marker>, segundo os historiadores.</example>
+                <example correction='A.D.'>O documento data de 500 <marker>A. D.</marker>, segundo os especialistas.</example>
+                <example>O acontecimento ocorreu em 500 A.D., segundo os historiadores.</example>
+            </rule>
+
+            <rule>
+                <antipattern>
+                    <token postag='Z0.+' postag_regexp='yes'/>
+                    <token>a</token>
+                    <token>.</token>
+                    <token>d</token>
+                    <token>.</token>
+                </antipattern>
+                <pattern>
+                    <token postag='Z0.+' postag_regexp='yes'/>
+                    <marker>
+                        <token>a</token>
+                        <token>.</token>
+                        <token>d</token>
+                    </marker>
+                </pattern>
+                <message>Escreva a abreviatura latina de &quot;Anno Domini&quot; com letras maiúsculas, sem espaços e com os respetivos pontos.</message>
+                <suggestion>A.D.</suggestion>
+                <example correction='A.D.'>O documento data de 500 <marker>A.D</marker>, segundo os especialistas.</example>
+                <example correction='A.D.'>O documento data de 500 <marker>a.d</marker>, segundo os especialistas.</example>
+                <example correction='A.D.'>O documento data de 500 <marker>A. D</marker>, segundo os especialistas.</example>
+                <example correction='A.D.'>O documento data de 500 <marker>A.D</marker></example>
+                <example>O documento data de 500 A.D., segundo os especialistas.</example>
+                <example>O documento data de 500 A.D.</example>
+            </rule>
         </rulegroup>
-
-
 
 
         <!-- VÍDEO CONFERÊNCIA videoconferência -->
@@ -23053,10 +23500,137 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
                 <example correction="deve">Acho que o meu pai ainda não <marker>dever</marker> ter chegado lá.</example>
             </rule>
         </rulegroup>
+
+
     </category>
 
 
     <category id='CONFUSED_WORDS' name="❓ Confusão de Palavras">
+
+
+        <rulegroup id='BEM_DITO_BENDITO_RELIGIOSO' name="❓ Bem dito/dita → bendito/bendita (invocações religiosas)">
+            <!-- ChatGPT 6 and new disambiguator for 2026+ -->
+            <!-- Correção lexical e ortográfica em contextos de louvor ou bênção. -->
+            <!-- Inclui variantes de nomes religiosos em PT-PT e PT-BR. -->
+
+            <url>https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/bem-dizer-ou-bendizer/12909</url>
+
+            <rule> <!-- #1: Deus, Jesus, Cristo, Senhor e Satanás. -->
+                <!-- Evitar tratamentos formais, como "Senhor Presidente". -->
+                <antipattern>
+                    <token case_sensitive='yes'>Senhor</token>
+                    <token case_sensitive='yes' regexp='yes'>Presidente|Doutor</token>
+                    <example>bem dito o Senhor Presidente.</example>
+                    <example>No discurso, escreveu-se: «bem dito seja o Senhor Presidente».</example>
+                    <example>bem dito o Senhor Doutor.</example>
+                </antipattern>
+
+                <pattern>
+                    <marker>
+                        <token>bem</token>
+                        <token regexp='yes'>dit[ao]</token>
+                    </marker>
+                    <token min='0' regexp='yes'>seja|é</token>
+                    <token min='0'>o</token>
+                    <token case_sensitive='yes' regexp='yes'>[Dd]eus|Jesus|Cristo|Senhor|[Ss]atanás</token>
+                </pattern>
+                <message>Em expressões de louvor ou bênção, utilize <suggestion>bendito</suggestion>.</message>
+                <suggestion>bendito</suggestion>
+                <example correction="bendito">És a vida, <marker>bem dito</marker> Deus.</example>
+                <example correction="bendito">Na oração, escreveu-se: «<marker>bem dito</marker> seja Deus».</example>
+                <example correction="bendito">O texto dizia: «<marker>bem dito</marker> Jesus».</example>
+                <example correction="bendito">Na sátira, lia-se: «<marker>bem dito</marker> Satanás».</example>
+                <example correction="bendito">Na oração, escreveu-se: «<marker>bem dito</marker> seja o Senhor».</example>
+                <example correction="bendito">O sacerdote afirmou: «<marker>bem dito</marker> é o Senhor».</example>
+                <example>O discurso foi bem dito pelo padre.</example>
+            </rule>
+
+            <rule> <!-- #2: Santos com o título São. -->
+                <pattern>
+                    <marker>
+                        <token>bem</token>
+                        <token regexp='yes'>dit[ao]</token>
+                    </marker>
+                    <token min='0' regexp='yes'>seja|é</token>
+                    <token min='0'>o</token>
+                    <token case_sensitive='yes'>São</token>
+                    <token case_sensitive='yes' regexp='yes'>Pedro|Paulo|João|José|Francisco|Jorge|Bento|Vicente|Sebastião|Gonçalo|Tiago|Lucas|Marcos|Mateus|Tomé|Tomás|Nicolau|Valentim|Martinho</token>
+                </pattern>
+                <message>Em expressões de louvor ou bênção, utilize <suggestion>bendito</suggestion>.</message>
+                <suggestion>bendito</suggestion>
+                <example correction="bendito">A oração dizia: «<marker>bem dito</marker> São Pedro».</example>
+                <example correction="bendito">O devoto escreveu: «<marker>bem dito</marker> seja São João».</example>
+                <example correction="bendito">Na homenagem, lia-se: «<marker>bem dito</marker> São Francisco».</example>
+                <example correction="bendito">No texto religioso, escreveu-se: «<marker>bem dita</marker> São José».</example>
+                <example correction="bendito">Na homenagem, escreveu-se: «<marker>bem dito</marker> seja o São Pedro».</example>
+                <example>«Bem dito, Pedro!», comentou Ana.</example>
+                <example>O discurso foi bem dito por São Pedro.</example>
+            </rule>
+
+            <rule> <!-- #3: Santos com o título Santo. -->
+                <pattern>
+                    <marker>
+                        <token>bem</token>
+                        <token regexp='yes'>dit[ao]</token>
+                    </marker>
+                    <token min='0' regexp='yes'>seja|é</token>
+                    <token min='0'>o</token>
+                    <token case_sensitive='yes'>Santo</token>
+                    <token case_sensitive='yes' regexp='yes'>Ant[óô]nio|Agostinho|Inácio|Ambrósio|Estêvão|Estevão|Tomás</token>
+                </pattern>
+                <message>Em expressões de louvor ou bênção, utilize <suggestion>bendito</suggestion>.</message>
+                <suggestion>bendito</suggestion>
+                <example correction="bendito">Em Portugal, escreveu-se: «<marker>bem dito</marker> Santo António».</example>
+                <example correction="bendito">No Brasil, escreveu-se: «<marker>bem dito</marker> Santo Antônio».</example>
+                <example correction="bendito">Na oração, lia-se: «<marker>bem dito</marker> seja Santo Agostinho».</example>
+                <example correction="bendito">Na homenagem, escreveu-se: «<marker>bem dito</marker> seja o Santo António».</example>
+                <example>O nome de Santo António foi bem dito.</example>
+            </rule>
+
+            <rule> <!-- #4: Santas, incluindo variantes de PT-PT e PT-BR. -->
+                <pattern>
+                    <marker>
+                        <token>bem</token>
+                        <token regexp='yes'>dit[ao]</token>
+                    </marker>
+                    <token min='0' regexp='yes'>seja|é</token>
+                    <token min='0'>a</token>
+                    <token case_sensitive='yes'>Santa</token>
+                    <token case_sensitive='yes' regexp='yes'>Maria|Ana|Rita|Teresa|Tere[sz]inha|Clara|Isabel|Catarina|Luzia|Bárbara|Cecília|Inês|Joana|M[óô]nica|Apol[óô]nia|Paulina|Dulce|Filomena|Edwiges|Águeda</token>
+                </pattern>
+                <message>Em expressões de louvor ou bênção, utilize <suggestion>bendita</suggestion>.</message>
+                <suggestion>bendita</suggestion>
+                <example correction="bendita">Na oração, lia-se: «<marker>bem dita</marker> Santa Maria».</example>
+                <example correction="bendita">A devota escreveu: «<marker>bem dito</marker> Santa Ana».</example>
+                <example correction="bendita">Na homenagem, escreveu-se: «<marker>bem dita</marker> Santa Rita de Cássia».</example>
+                <example correction="bendita">Em Portugal, escreveu-se: «<marker>bem dita</marker> Santa Mónica».</example>
+                <example correction="bendita">No Brasil, escreveu-se: «<marker>bem dita</marker> Santa Mônica».</example>
+                <example correction="bendita">A oração dizia: «<marker>bem dita</marker> Santa Teresinha».</example>
+                <example correction="bendita">No Brasil, escreveu-se: «<marker>bem dita</marker> Santa Terezinha».</example>
+                <example correction="bendita">Na homenagem, escreveu-se: «<marker>bem dita</marker> seja a Santa Rita de Cássia».</example>
+                <example>O elogio a Santa Rita foi bem dito.</example>
+            </rule>
+
+            <rule> <!-- #5: Invocação mariana: Nossa Senhora. -->
+                <pattern>
+                    <marker>
+                        <token>bem</token>
+                        <token regexp='yes'>dit[ao]</token>
+                    </marker>
+                    <token min='0' regexp='yes'>seja|é</token>
+                    <token min='0'>a</token>
+                    <token case_sensitive='yes'>Nossa</token>
+                    <token case_sensitive='yes'>Senhora</token>
+                </pattern>
+                <message>Em expressões de louvor ou bênção, utilize <suggestion>bendita</suggestion>.</message>
+                <suggestion>bendita</suggestion>
+                <example correction="bendita">Na oração, repetiu-se: «<marker>bem dita</marker> Nossa Senhora».</example>
+                <example correction="bendita">Na invocação, escreveu-se: «<marker>bem dito</marker> seja Nossa Senhora».</example>
+                <example correction="bendita">Na oração, escreveu-se: «<marker>bem dita</marker> seja a Nossa Senhora».</example>
+                <example correction="bendita">O devoto afirmou: «<marker>bem dito</marker> é a Nossa Senhora».</example>
+                <example>O nome de Nossa Senhora foi bem dito.</example>
+            </rule>
+        </rulegroup>
 
 
         <rulegroup id="CONFUSÃO_VESTIR_CALÇAR" name="❓ vestir/calçar">

@@ -18,6 +18,7 @@
  */
 package org.languagetool.rules.patterns;
 
+import it.unimi.dsi.fastutil.objects.ObjectOpenHashSet;
 import org.apache.commons.lang3.ObjectUtils;
 import org.apache.commons.lang3.tuple.Triple;
 import org.jetbrains.annotations.Nullable;
@@ -26,10 +27,7 @@ import org.languagetool.chunking.ChunkTag;
 import org.languagetool.rules.CorrectExample;
 import org.languagetool.rules.ErrorTriggeringExample;
 import org.languagetool.rules.IncorrectExample;
-import org.languagetool.synthesis.BaseSynthesizer;
-import org.languagetool.synthesis.Synthesizer;
 import org.languagetool.tagging.disambiguation.rules.DisambiguationPatternRule;
-import org.languagetool.tools.StringInterner;
 import org.languagetool.tools.StringTools;
 import org.xml.sax.Attributes;
 import org.xml.sax.Locator;
@@ -39,6 +37,7 @@ import org.xml.sax.helpers.DefaultHandler;
 
 import java.io.IOException;
 import java.util.*;
+import java.util.function.Function;
 import java.util.function.Supplier;
 
 /**
@@ -451,7 +450,7 @@ public class XMLRuleHandler extends DefaultHandler {
     exceptionStringInflected = YES.equals(attrs.getValue(INFLECTED));
 
     if (attrs.getValue(POSTAG) != null) {
-      exceptionPosToken = StringInterner.intern(attrs.getValue(POSTAG));
+      exceptionPosToken = internString(attrs.getValue(POSTAG));
       exceptionPosRegExp = YES.equals(attrs.getValue(POSTAG_REGEXP));
       exceptionPosNegation = YES.equals(attrs.getValue(NEGATE_POS));
     }
@@ -528,7 +527,7 @@ public class XMLRuleHandler extends DefaultHandler {
     }
     elements = new StringBuilder();
     if (attrs.getValue(POSTAG) != null) {
-      posToken = StringInterner.intern(attrs.getValue(POSTAG));
+      posToken = internString(attrs.getValue(POSTAG));
       posRegExp = YES.equals(attrs.getValue(POSTAG_REGEXP));
       posNegation = YES.equals(attrs.getValue(NEGATE_POS));
     }
@@ -536,9 +535,9 @@ public class XMLRuleHandler extends DefaultHandler {
       throw new SAXException("You cannot set both 'chunk' and 'chunk_re' for " + id);
     }
     if (attrs.getValue(CHUNKTAG) != null) {
-      chunkTag = new ChunkTag(StringInterner.intern(attrs.getValue(CHUNKTAG)));
+      chunkTag = new ChunkTag(internString(attrs.getValue(CHUNKTAG)));
     } else if (attrs.getValue(CHUNKTAG_REGEXP) != null) {
-      chunkTag = new ChunkTag(StringInterner.intern(attrs.getValue(CHUNKTAG_REGEXP)), true);
+      chunkTag = new ChunkTag(internString(attrs.getValue(CHUNKTAG_REGEXP)), true);
     }
     regExpression = YES.equals(attrs.getValue(REGEXP));
     if (attrs.getValue(SPACEBEFORE) != null) {
@@ -629,8 +628,9 @@ public class XMLRuleHandler extends DefaultHandler {
     if (tokenReference != null) {
       patternToken.setMatch(tokenReference);
     }
+    int repetitions = 0;
     if (inAndGroup && andGroupCounter > 0) {
-      patternTokens.get(patternTokens.size() - 1).setAndGroupElement(patternToken);
+      setGroupElementOnLastRepetition(patternToken, true);
         if (minOccurrence !=1 || maxOccurrence !=1) {
             throw new SAXException("Please set min and max attributes on the " +
                     "first token in the AND group.\n You attempted to set these " +
@@ -639,16 +639,13 @@ public class XMLRuleHandler extends DefaultHandler {
                     + pLocator.getColumnNumber() + ".");
         }
     } else if (inOrGroup && orGroupCounter > 0) {
-      patternTokens.get(patternTokens.size() - 1).setOrGroupElement(patternToken);
+      setGroupElementOnLastRepetition(patternToken, false);
     } else {
-      if (minOccurrence < 1) {
-        patternTokens.add(patternToken);
-      }
-      for (int i = 1; i <= minOccurrence; i ++) {
-        patternTokens.add(patternToken);
-      }
-      minOccurrence = 1;
+      // tokens with min="n">1 are added n times at the very end of this method, once all
+      // attributes have been set, so that the copies carry them (see addWithRepetitions)
+      repetitions = Math.max(1, minOccurrence);
     }
+    minOccurrence = 1; // reset for every token, also in OR groups, so it's not applied to the next token
     if (inAndGroup) {
       andGroupCounter++;
     }
@@ -669,13 +666,50 @@ public class XMLRuleHandler extends DefaultHandler {
     if (tokenSpaceBeforeSet) {
       patternToken.setWhitespaceBefore(tokenSpaceBefore);
     }
+    if (repetitions > 0 && !inUnificationDef) {
+      addWithRepetitions(repetitions);
+    }
     resetToken();
+  }
+
+  private void addWithRepetitions(int repetitions) throws SAXException {
+    try {
+      for (int i = 0; i < repetitions; i++) {
+        PatternToken token = i == repetitions - 1 ? patternToken : (PatternToken) patternToken.clone();
+        token.setCopiesAhead(repetitions - i - 1);
+        patternTokens.add(token);
+      }
+    } catch (CloneNotSupportedException e) {
+      throw new SAXException(e);
+    }
+  }
+
+  /**
+   * Applies an AND/OR group element to the last pattern token and to all its repetition copies
+   * (a token with min="n">1 is added n times, see {@link #addWithRepetitions}). Without this, the
+   * group element would only be attached to the last copy.
+   */
+  private void setGroupElementOnLastRepetition(PatternToken element, boolean isAndGroup) {
+    int i = patternTokens.size() - 1;
+    while (true) {
+      PatternToken token = patternTokens.get(i);
+      if (isAndGroup) {
+        token.setAndGroupElement(element);
+      } else {
+        token.setOrGroupElement(element);
+      }
+      if (i == 0 || patternTokens.get(i - 1).getCopiesAhead() != token.getCopiesAhead() + 1) {
+        break;
+      }
+      i--;
+    }
   }
 
   private PatternToken.PosToken obtainPosToken(String posToken, boolean regExp, boolean negated) {
     return internedPos.computeIfAbsent(Triple.of(posToken, regExp, negated), t -> {
       StringMatcher matcher = t.getMiddle()
-        ? StringMatcher.createWithKnownValues(StringInterner.intern(t.getLeft()), true, true, getKnownPostagsSupplier())
+        ? StringMatcher.createWithKnownValues(
+          internString(t.getLeft()), true, true, getKnownPostagsSupplier(), this::internString)
         : null;
       return new PatternToken.PosToken(t.getLeft(), t.getRight(), matcher);
     });
@@ -698,12 +732,18 @@ public class XMLRuleHandler extends DefaultHandler {
     }
   }
 
+  private final Map<String, String> internedStrings = new HashMap<>();
+
+  protected String internString(String string) {
+    return internedStrings.computeIfAbsent(string, Function.identity());
+  }
+
   private final Map<Triple<String, Boolean, Boolean>, StringMatcher> internedMatchers = new HashMap<>();
 
   private StringMatcher internMatcher(String text, boolean regexp, boolean caseSensitive) {
-    text = StringInterner.intern(PatternToken.normalizeTextPattern(text));
+    text = internString(PatternToken.normalizeTextPattern(text));
     return internedMatchers.computeIfAbsent(Triple.of(text, regexp, caseSensitive), t ->
-      StringMatcher.create(t.getLeft(), t.getMiddle(), t.getRight()));
+      StringMatcher.create(t.getLeft(), t.getMiddle(), t.getRight(), this::internString));
   }
 
   private final Map<Triple<String, Boolean, Boolean>, PatternToken.PosToken> internedPos = new HashMap<>();
@@ -712,20 +752,21 @@ public class XMLRuleHandler extends DefaultHandler {
 
   private Supplier<Set<String>> getKnownPostagsSupplier() {
     if (knownPostagsSupplier == null) {
-      knownPostagsSupplier = memoize(() -> {
-        if (language == null) {
-          return null;
-        }
-        try {
-          List<String> tags = language.getAllPossibleTags();
-          return tags == null ? null : new HashSet<>(tags);
-        } catch (IOException e) {
-          //LoggerFactory.getLogger(XMLRuleHandler.class).warn("Could not load possible postags for {}: {}", language, e.getMessage());
-        }
-        return null;
-      });
+      knownPostagsSupplier = memoize(posTagSupplier(language));
     }
     return knownPostagsSupplier;
+  }
+
+  private static Supplier<Set<String>> posTagSupplier(Language language) {
+    if (language == null) return () -> null;
+    return () -> {
+      try {
+        return new ObjectOpenHashSet<>(language.getAllPossibleTags());
+      } catch (IOException e) {
+        //LoggerFactory.getLogger(XMLRuleHandler.class).warn("Could not load possible postags for {}: {}", language, e.getMessage());
+        return null;
+      }
+    };
   }
 
   /** Wraps a Supplier so its (possibly expensive) computation runs at most once. */

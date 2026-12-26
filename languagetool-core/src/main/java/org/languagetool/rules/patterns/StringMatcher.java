@@ -23,7 +23,6 @@ import com.google.common.collect.Sets;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import org.languagetool.tools.InterruptibleCharSequence;
-import org.languagetool.tools.StringInterner;
 
 import java.util.*;
 import java.util.function.Function;
@@ -33,8 +32,6 @@ import java.util.stream.Stream;
 import java.util.function.IntPredicate;
 import java.util.function.Supplier;
 import java.util.regex.PatternSyntaxException;
-
-import static org.languagetool.tools.StringInterner.intern;
 
 /**
  * An object encapsulating a text pattern and the way it's matched (case-sensitivity / regular expression),
@@ -51,17 +48,17 @@ public abstract class StringMatcher {
 
   private static final Map<String, IntPredicate> PROPERTY_PREDICATES = new HashMap<>();
   static {
-    PROPERTY_PREDICATES.put("L", Character::isLetter);
-    PROPERTY_PREDICATES.put("Ll", cp -> Character.getType(cp) == Character.LOWERCASE_LETTER);
-    PROPERTY_PREDICATES.put("Lu", cp -> Character.getType(cp) == Character.UPPERCASE_LETTER);
-    PROPERTY_PREDICATES.put("N", cp -> Character.getType(cp) >= Character.DECIMAL_DIGIT_NUMBER
-                                      && Character.getType(cp) <= Character.OTHER_NUMBER);
-    PROPERTY_PREDICATES.put("P", StringMatcher::isPunctuation);
+    PROPERTY_PREDICATES.put("L", toCharPredicate(Character::isLetter));
+    PROPERTY_PREDICATES.put("Ll", toCharPredicate(cp -> Character.getType(cp) == Character.LOWERCASE_LETTER));
+    PROPERTY_PREDICATES.put("Lu", toCharPredicate(cp -> Character.getType(cp) == Character.UPPERCASE_LETTER));
+    PROPERTY_PREDICATES.put("N", toCharPredicate(cp -> Character.getType(cp) >= Character.DECIMAL_DIGIT_NUMBER
+                                                         && Character.getType(cp) <= Character.OTHER_NUMBER));
+    PROPERTY_PREDICATES.put("P", toCharPredicate(StringMatcher::isPunctuation));
     // add more here later (e.g. others) using the same map
   }
 
   private StringMatcher(String pattern, boolean isRegExp, boolean caseSensitive) {
-    this.pattern = intern(pattern);
+    this.pattern = pattern;
     this.caseSensitive = caseSensitive;
     this.isRegExp = isRegExp;
   }
@@ -87,6 +84,11 @@ public abstract class StringMatcher {
   }
 
   public static StringMatcher create(String pattern, boolean isRegExp, boolean caseSensitive) {
+    return create(pattern, isRegExp, caseSensitive, Function.identity());
+  }
+
+  static StringMatcher create(String pattern, boolean isRegExp, boolean caseSensitive,
+                              Function<String, String> internString) {
     if (!isRegExp || "\\0".equals(pattern)) {
       return stringEquals(pattern, isRegExp, caseSensitive);
     }
@@ -100,7 +102,7 @@ public abstract class StringMatcher {
 
     Set<String> possibleRegexpValues = getPossibleRegexpValues(pattern);
     if (possibleRegexpValues != null) {
-      Set<String> set = possibleRegexpValues.stream().map(StringInterner::intern).collect(Collectors.toSet());
+      Set<String> set = possibleRegexpValues.stream().map(internString).collect(Collectors.toSet());
       if (set.size() == 1) {
         return stringEquals(set.iterator().next(), true, caseSensitive);
       }
@@ -191,8 +193,6 @@ public abstract class StringMatcher {
    */
   @Nullable
   static Substrings getRequiredSubstrings(String regexp) {
-    Substrings UNKNOWN = new Substrings(false, false, new String[0]);
-
     RegexpParser<Substrings> parser = new RegexpParser<>(regexp) {
       @Override
       Substrings handleConcatenation(Substrings left, Substrings right) {
@@ -201,17 +201,17 @@ public abstract class StringMatcher {
 
       @Override
       Substrings handleOr(List<Substrings> components) {
-        return UNKNOWN;
+        return Substrings.UNKNOWN;
       }
 
       @Override
       protected Substrings optional(Substrings groupResults, char op) {
-        return UNKNOWN;
+        return Substrings.UNKNOWN;
       }
 
       @Override
       protected Substrings unknown() {
-        return UNKNOWN;
+        return Substrings.UNKNOWN;
       }
 
       @Override
@@ -479,11 +479,19 @@ public abstract class StringMatcher {
       || type == Character.FINAL_QUOTE_PUNCTUATION;
   }
 
-  private static final IntPredicate ANY_CODE_POINT = cp -> !isLineTerminator(cp);
-  private static final IntPredicate ASCII_DIGIT = cp -> cp >= '0' && cp <= '9';
-  private static final IntPredicate ASCII_WORD = cp ->
-    (cp >= 'a' && cp <= 'z') || (cp >= 'A' && cp <= 'Z') || (cp >= '0' && cp <= '9') || cp == '_';
-  private static final IntPredicate ASCII_SPACE = cp -> cp == ' ' || cp == '\t' || cp == '\n' || cp == 0x0B || cp == '\f' || cp == '\r';
+  private static final CharPredicate ANY_CODE_POINT = new CharPredicate(cp -> !isLineTerminator(cp));
+  private static final CharPredicate ASCII_DIGIT = new CharPredicate(cp -> cp >= '0' && cp <= '9');
+  private static final CharPredicate ASCII_WORD = new CharPredicate(cp ->
+    (cp >= 'a' && cp <= 'z') || (cp >= 'A' && cp <= 'Z') || (cp >= '0' && cp <= '9') || cp == '_');
+  private static final CharPredicate ASCII_SPACE = new CharPredicate(
+    cp -> cp == ' ' || cp == '\t' || cp == '\n' || cp == 0x0B || cp == '\f' || cp == '\r');
+  private static final CharPredicate CASE_INSENSITIVE_LETTER = new CharPredicate(cp -> {
+    int type = Character.getType(cp);
+    return type == Character.UPPERCASE_LETTER || type == Character.LOWERCASE_LETTER
+      || type == Character.TITLECASE_LETTER;
+  });
+  private static final CharPredicate[] CASE_SENSITIVE_ASCII_LITERALS = createAsciiLiteralPredicates(true);
+  private static final CharPredicate[] CASE_INSENSITIVE_ASCII_LITERALS = createAsciiLiteralPredicates(false);
 
   private static boolean isLineTerminator(int cp) {
     return cp == '\n' || cp == '\r' || cp == 0x85 || cp == 0x2028 || cp == 0x2029;
@@ -513,13 +521,14 @@ public abstract class StringMatcher {
     if (alternatives == null) {
       return null;
     }
-    List<RunAlternative> runAlternatives = new ArrayList<>(alternatives.size());
-    for (List<IntTerm> terms : alternatives) {
+    RunAlternative[] runAlternatives = new RunAlternative[alternatives.size()];
+    for (int i = 0; i < alternatives.size(); i++) {
+      List<IntTerm> terms = alternatives.get(i);
       RunAlternative runAlternative = toRunAlternative(terms);
       if (runAlternative == null) {
         return null; // more than one quantified atom: let java.util.regex handle it
       }
-      runAlternatives.add(runAlternative);
+      runAlternatives[i] = runAlternative;
     }
     // The matcher is built with the original case-sensitivity flag (not the one overridden by a
     // leading "(?-i)"), because PatternToken.isCaseSensitive() is used to inherit the case
@@ -539,33 +548,19 @@ public abstract class StringMatcher {
         runIndex = i;
       }
     }
-    if (runIndex < 0) {
-      CharPredicate[] all = new CharPredicate[terms.size()];
-      for (int i = 0; i < terms.size(); i++) {
-        all[i] = toCharPredicate(terms.get(i).predicate);
-      }
-      return new RunAlternative(all, null, 0, 0, EMPTY_PREDICATES);
+    CharPredicate[] predicates = new CharPredicate[terms.size()];
+    for (int i = 0; i < predicates.length; i++) {
+      predicates[i] = toCharPredicate(terms.get(i).predicate);
     }
-    CharPredicate[] prefix = new CharPredicate[runIndex];
-    for (int i = 0; i < runIndex; i++) {
-      prefix[i] = toCharPredicate(terms.get(i).predicate);
+    if (runIndex < 0) {
+      return new RunAlternative(predicates, -1, 0, 0);
     }
     IntTerm run = terms.get(runIndex);
-    CharPredicate[] suffix = new CharPredicate[terms.size() - runIndex - 1];
-    for (int i = 0; i < suffix.length; i++) {
-      suffix[i] = toCharPredicate(terms.get(runIndex + 1 + i).predicate);
-    }
-    return new RunAlternative(prefix, toCharPredicate(run.predicate), run.min, run.max, suffix);
+    return new RunAlternative(predicates, runIndex, run.min, run.max);
   }
 
-  private static final CharPredicate[] EMPTY_PREDICATES = new CharPredicate[0];
-
   private static CharPredicate toCharPredicate(IntPredicate predicate) {
-    boolean[] ascii = new boolean[128];
-    for (int c = 0; c < ascii.length; c++) {
-      ascii[c] = predicate.test(c);
-    }
-    return new CharPredicate(ascii, predicate);
+    return predicate instanceof CharPredicate ? (CharPredicate) predicate : new CharPredicate(predicate);
   }
 
   @Nullable
@@ -828,71 +823,116 @@ public abstract class StringMatcher {
     return false;
   }
 
-  private static IntPredicate literalPredicate(char c, boolean caseSensitive) {
-    if (caseSensitive) {
-      return cp -> cp == c;
+  private static CharPredicate[] createAsciiLiteralPredicates(boolean caseSensitive) {
+    CharPredicate[] predicates = new CharPredicate[128];
+    for (int c = 0; c < predicates.length; c++) {
+      predicates[c] = new CharPredicate(createLiteralPredicate(c, caseSensitive));
     }
-    int lower = Character.toLowerCase(c);
-    int upper = Character.toUpperCase(c);
-    return cp -> cp == c || Character.toLowerCase(cp) == lower || Character.toUpperCase(cp) == upper;
+    return predicates;
+  }
+
+  private static IntPredicate literalPredicate(char c, boolean caseSensitive) {
+    if (c < 128) {
+      return (caseSensitive ? CASE_SENSITIVE_ASCII_LITERALS : CASE_INSENSITIVE_ASCII_LITERALS)[c];
+    }
+    return createLiteralPredicate(c, caseSensitive);
+  }
+
+  private static IntPredicate createLiteralPredicate(int codePoint, boolean caseSensitive) {
+    if (caseSensitive) {
+      return cp -> cp == codePoint;
+    }
+    int lower = Character.toLowerCase(codePoint);
+    int upper = Character.toUpperCase(codePoint);
+    return cp -> cp == codePoint || Character.toLowerCase(cp) == lower || Character.toUpperCase(cp) == upper;
   }
 
   // Mirrors java.util.regex CharPredicates.forProperty(name, caseIns=true)
   private static IntPredicate caseInsensitivePredicate(String name, IntPredicate base) {
     if (name.equals("Lu") || name.equals("Ll")) {
-      return cp -> {
-        int t = Character.getType(cp);
-        return t == Character.UPPERCASE_LETTER || t == Character.LOWERCASE_LETTER || t == Character.TITLECASE_LETTER;
-      };
+      return CASE_INSENSITIVE_LETTER;
     }
     return base;
   }
 
   /** A single atom together with how many times it may repeat. */
-  private static final class IntTerm {
-    final IntPredicate predicate;
-    final int min;
-    final int max;
+  private record IntTerm(IntPredicate predicate, int min, int max) {}
 
-    IntTerm(IntPredicate predicate, int min, int max) {
-      this.predicate = predicate;
-      this.min = min;
-      this.max = max;
+  /**
+   * Tests a single code point, with two inline ASCII bitmaps to keep the common case fast and compact.
+   * All predicates share this class so that {@link #test} stays monomorphic and gets inlined.
+   */
+  private static final class CharPredicate implements IntPredicate {
+    private final long asciiLow;
+    private final long asciiHigh;
+    private final IntPredicate fallback;
+
+    CharPredicate(IntPredicate fallback) {
+      long low = 0;
+      long high = 0;
+      for (int c = 0; c < 64; c++) {
+        if (fallback.test(c)) {
+          low |= 1L << c;
+        }
+      }
+      for (int c = 64; c < 128; c++) {
+        if (fallback.test(c)) {
+          high |= 1L << (c - 64);
+        }
+      }
+      this.asciiLow = low;
+      this.asciiHigh = high;
+      this.fallback = fallback;
+    }
+
+    @Override
+    public boolean test(int codePoint) {
+      if (codePoint < 64) {
+        return (asciiLow & (1L << codePoint)) != 0;
+      }
+      if (codePoint < 128) {
+        return (asciiHigh & (1L << (codePoint - 64))) != 0;
+      }
+      return fallback.test(codePoint);
     }
   }
 
   /**
-   * Tests a single code point, with an ASCII lookup table to keep the common case fast.
-   * All predicates share this class so that {@link #test} stays monomorphic and gets inlined.
+   * One alternative of a pattern that contains at most one quantified atom.
+   *
+   * @param runIndex -1 if there is no quantified atom
    */
-  private static final class CharPredicate {
-    private final boolean[] ascii;
-    private final IntPredicate fallback;
+  private record RunAlternative(CharPredicate[] predicates, int runIndex, int runMin, int runMax) {
+    private boolean matchesAlternative(String s) {
+      if (runIndex < 0) {
+        return s.length() == predicates.length && predicatesMatch(s, 0, predicates.length, 0);
+      }
 
-    CharPredicate(boolean[] ascii, IntPredicate fallback) {
-      this.ascii = ascii;
-      this.fallback = fallback;
+      int runCount = s.length() - (predicates.length - 1);
+      return runCount >= runMin && runCount <= runMax &&
+        predicatesMatch(s, 0, runIndex, 0) &&
+        matchesRun(s, runCount) &&
+        predicatesMatch(s, runIndex + 1, predicates.length, runIndex + runCount);
     }
 
-    boolean test(char c) {
-      return c < 128 ? ascii[c] : fallback.test(c);
+    private boolean matchesRun(String s, int runCount) {
+      CharPredicate run = predicates[runIndex];
+      int pos = runIndex;
+      for (int i = 0; i < runCount; i++, pos++) {
+        if (!run.test(s.charAt(pos))) {
+          return false;
+        }
+      }
+      return true;
     }
-  }
 
-  /** One alternative of a pattern that contains at most one quantified atom. */
-  private static final class RunAlternative {
-    final CharPredicate[] prefix;
-    final CharPredicate run;  // null if there is no quantified atom
-    final int runMin;
-    final int runMax;
-    final CharPredicate[] suffix;
-
-    RunAlternative(CharPredicate[] prefix, CharPredicate run, int runMin, int runMax, CharPredicate[] suffix) {
-      this.prefix = prefix;
-      this.run = run;
-      this.runMin = runMin;
-      this.runMax = runMax;
-      this.suffix = suffix;
+    private boolean predicatesMatch(String s, int predStart, int predEnd, int pos) {
+      for (int i = predStart; i < predEnd; i++, pos++) {
+        if (!predicates[i].test(s.charAt(pos))) {
+          return false;
+        }
+      }
+      return true;
     }
   }
 
@@ -902,10 +942,10 @@ public abstract class StringMatcher {
    * points are delegated to the compiled regexp to preserve exact semantics.
    */
   private static final class RunSequenceMatcher extends StringMatcher {
-    private final List<RunAlternative> alternatives;
+    private final RunAlternative[] alternatives;
     private final Pattern regexFallback;
 
-    RunSequenceMatcher(String pattern, boolean caseSensitive, List<RunAlternative> alternatives, Pattern regexFallback) {
+    RunSequenceMatcher(String pattern, boolean caseSensitive, RunAlternative[] alternatives, Pattern regexFallback) {
       super(pattern, true, caseSensitive);
       this.alternatives = alternatives;
       this.regexFallback = regexFallback;
@@ -927,7 +967,7 @@ public abstract class StringMatcher {
         return regexFallback.matcher(new InterruptibleCharSequence(s)).matches();
       }
       for (RunAlternative alt : alternatives) {
-        if (matchesAlternative(alt, s, len)) {
+        if (alt.matchesAlternative(s)) {
           return true;
         }
       }
@@ -942,54 +982,12 @@ public abstract class StringMatcher {
       }
       return false;
     }
-
-    private static boolean matchesAlternative(RunAlternative alt, String s, int len) {
-      int i = 0;
-      CharPredicate[] prefix = alt.prefix;
-      for (int k = 0; k < prefix.length; k++) {
-        if (i >= len || !prefix[k].test(s.charAt(i))) {
-          return false;
-        }
-        i++;
-      }
-      CharPredicate run = alt.run;
-      if (run == null) {
-        if (len - i != alt.suffix.length) {
-          return false;
-        }
-        return suffixMatches(alt.suffix, s, i);
-      }
-      int maxEnd = i;
-      while (maxEnd < len && run.test(s.charAt(maxEnd))) {
-        maxEnd++;
-      }
-      int runCount = maxEnd - i;
-      if (alt.suffix.length == 0) {
-        return maxEnd == len && runCount >= alt.runMin && runCount <= alt.runMax;
-      }
-      int upper = Math.min(runCount, alt.runMax);
-      for (int rc = upper; rc >= alt.runMin; rc--) {
-        int pos = i + rc;
-        if (len - pos == alt.suffix.length && suffixMatches(alt.suffix, s, pos)) {
-          return true;
-        }
-      }
-      return false;
-    }
-
-    private static boolean suffixMatches(CharPredicate[] suffix, String s, int pos) {
-      for (int k = 0; k < suffix.length; k++) {
-        if (!suffix[k].test(s.charAt(pos + k))) {
-          return false;
-        }
-      }
-      return true;
-    }
   }
 
   @Nullable
   private static StringMatcher tryCreateHybridPostagMatcher(String pattern, boolean caseSensitive,
-                                                            @Nullable Supplier<Set<String>> universeSupplier) {
+                                                            @Nullable Supplier<Set<String>> universeSupplier,
+                                                            Function<String, String> internString) {
     if (pattern.indexOf('(') >= 0 || pattern.indexOf(')') >= 0) {
       return null; // grups de captura: fora d'abast, com ja vam acordar
     }
@@ -1021,7 +1019,7 @@ public abstract class StringMatcher {
       return null;
     }
 
-    Set<String> internedLiterals = literals.stream().map(StringInterner::intern).collect(Collectors.toSet());
+    Set<String> internedLiterals = literals.stream().map(internString).collect(Collectors.toSet());
     PostagTemplate[] templateArray = templates.toArray(new PostagTemplate[0]);
     String unresolvedJoined = unresolved.isEmpty() ? null : String.join("|", unresolved);
 
@@ -1095,7 +1093,7 @@ public abstract class StringMatcher {
         if (universe != null && !universe.isEmpty()) {
           Set<String> intersected = intersectWithUniverse(unresolvedRegexp, caseSensitive, universe);
           if (intersected != null) {
-            return intersected.stream().map(StringInterner::intern).collect(Collectors.toSet());
+            return intersected;
           }
         }
       }
@@ -1314,6 +1312,13 @@ public abstract class StringMatcher {
    */
   public static StringMatcher createWithKnownValues(String pattern, boolean isRegExp, boolean caseSensitive,
                                                      @Nullable Supplier<Set<String>> possibleValuesUniverseSupplier) {
+    return createWithKnownValues(
+      pattern, isRegExp, caseSensitive, possibleValuesUniverseSupplier, Function.identity());
+  }
+
+  static StringMatcher createWithKnownValues(String pattern, boolean isRegExp, boolean caseSensitive,
+                                              @Nullable Supplier<Set<String>> possibleValuesUniverseSupplier,
+                                              Function<String, String> internString) {
     if (isRegExp) {
       // Enumerating the regexp against the known universe of postags, when it stays small enough, gives the
       // fastest possible matcher (a set lookup) and - unlike the specialized matchers below - one whose
@@ -1323,7 +1328,7 @@ public abstract class StringMatcher {
         if (universe != null && !universe.isEmpty()) {
           Set<String> matching = intersectWithUniverse(pattern, caseSensitive, universe);
           if (matching != null) {
-            return enumeratedSetMatcher(pattern, caseSensitive, matching);
+            return enumeratedSetMatcher(pattern, caseSensitive, matching, internString);
           }
         }
       }
@@ -1331,18 +1336,20 @@ public abstract class StringMatcher {
       if (postagTemplateMatcher != null) {
         return postagTemplateMatcher;
       }
-      StringMatcher hybrid = tryCreateHybridPostagMatcher(pattern, caseSensitive, possibleValuesUniverseSupplier);
+      StringMatcher hybrid = tryCreateHybridPostagMatcher(
+        pattern, caseSensitive, possibleValuesUniverseSupplier, internString);
       if (hybrid != null) {
         return hybrid;
       }
     }
-    return create(pattern, isRegExp, caseSensitive);
+    return create(pattern, isRegExp, caseSensitive, internString);
   }
 
-  private static StringMatcher enumeratedSetMatcher(String pattern, boolean caseSensitive, Set<String> set) {
+  private static StringMatcher enumeratedSetMatcher(String pattern, boolean caseSensitive, Set<String> set,
+                                                    Function<String, String> internString) {
     Set<String> interned = new HashSet<>(set.size());
     for (String s : set) {
-      interned.add(intern(s));
+      interned.add(internString.apply(s));
     }
     return new StringMatcher(pattern, true, caseSensitive) {
       @Override

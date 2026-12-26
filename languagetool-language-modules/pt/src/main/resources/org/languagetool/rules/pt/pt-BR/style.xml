@@ -49,17 +49,11 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
 ]>
 
 <rules lang="pt" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/languagetool-org/languagetool/master/languagetool-core/src/main/resources/org/languagetool/rules/rules.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-    <category id="STYLE" name="🇧🇷 Style" type="style">
 
-        <rule id="ENTRAR_DENTRO_BR" name="🇧🇷 Entrar" tone_tags="objective">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <token inflected="yes">entrar</token>
-                <token>dentro</token>
-            </pattern>
-            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
-            <example correction="Entrar"><marker>Entrar dentro</marker> na casa.</example>
-        </rule>
+
+
+    <category id='STYLE' name="🇧🇷🖌️ Style" type='style'>
+
 
         <rule id="MAIORES_INFORMACOES_BR" name="🇧🇷 Mais informações" tone_tags="objective">
             <pattern>
@@ -71,6 +65,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <message>O termo &quot;maior&quot; é um comparativo de tamanho. Substitua por <suggestion>mais</suggestion>.</message>
             <example correction="mais">Para <marker>maiores</marker> informações.</example>
         </rule>
+
 
         <rule id='E_QUE_VERBO_REMOVER_QUE_PT_BR' name="🇧🇷 Simplificar: E que → e" type="style" tone_tags="objective">
             <!-- IDEA shorten_it -->
@@ -110,116 +105,6 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <example correction=" e|, e| que|, que">Um romance eterno, perfeito para adolescentes<marker> e que</marker> conta com um jovem elenco.</example>
         </rule>
 
-        <rule id="EXPORTOU_PARA_FORA" name="🇧🇷 Exportou " tone_tags="objective">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <token inflected="yes">exportar</token>
-                <token>para</token>
-                <token>fora</token>
-            </pattern>
-            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
-            <example correction="exportou">O estado <marker>exportou para fora</marker> menos calçados este ano.</example>
-        </rule>
-
-        <rule id="ENCAROU_DE_FRENTE" name="🇧🇷 Encarou" tone_tags="objective">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <token inflected="yes">encarar</token>
-                <token>de</token>
-                <token>frente</token>
-            </pattern>
-            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
-            <example correction="encarou">O casal <marker>encarou de frente</marker> o problema.</example>
-        </rule>
-
-        <rule id="GELO_GELADO" name="🇧🇷 Gelo" tone_tags="clarity">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <token>gelo</token>
-                <token>gelado</token>
-            </pattern>
-            <message>Para evitar o pleonasmo, use simplesmente <suggestion>gelo</suggestion>.</message>
-            <example correction="gelo">Vendemos uma pedra de <marker>gelo gelado</marker>.</example>
-        </rule>
-
-        <rule id="GANHAR_Gratis" name="🇧🇷 Ganhar" tone_tags="clarity">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <token inflected="yes">ganhar</token>
-                <token>grátis</token>
-            </pattern>
-            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
-            <example correction="ganhar">Você vai <marker>ganhar grátis</marker> um livro.</example>
-        </rule>
-
-        <rule id="REPETIR_De_Novo" name="🇧🇷 Repetir" tone_tags="clarity">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <token inflected="yes">repetir</token>
-                <token>de</token>
-                <token>novo</token>
-            </pattern>
-            <message>Em alguns casos, esta expressão é um pleonasmo. Para evitá-lo, substitua por <suggestion>\1</suggestion>.</message>
-            <example correction="repetir">Você vai <marker>repetir de novo</marker> sua missão.</example>
-            <example correction="repetiremos">Mais uma vez, <marker>repetiremos de novo</marker> as instruções.</example>
-        </rule>
-
-        <rule id="PLANEJAR_Antecipadamente" name="🇧🇷 Planejar" tone_tags="clarity">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <token inflected="yes">planejar</token>
-                <token>antecipadamente</token>
-            </pattern>
-            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
-            <example correction="planejar">Vamos <marker>planejar antecipadamente</marker> como será feito.</example>
-        </rule>
-
-        <rule id="PEQUENOS_Detalhes" name="🇧🇷 Pequenos" tone_tags="clarity">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <token>pequenos</token>
-                <token>detalhes</token>
-            </pattern>
-            <message>Para evitar o pleonasmo, substitua por <suggestion>detalhes</suggestion>.</message>
-            <example correction="detalhes">Repare os <marker>pequenos detalhes</marker> do projeto.</example>
-        </rule>
-
-        <rule id="ELO_De_Ligacao" name="🇧🇷 Elo" tone_tags="clarity">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <token>elo</token>
-                <token>de</token>
-                <token>ligação</token>
-            </pattern>
-            <message>Para evitar o pleonasmo, substitua por <suggestion>elo</suggestion>.</message>
-            <example correction="elo">Eu e você temos um <marker>elo de ligação</marker>.</example>
-        </rule>
-
-        <rule id="ANTECIPAR_Para_Antes" name="🇧🇷 Antecipar" tone_tags="clarity">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <marker>
-                    <token inflected="yes">antecipar</token>
-                    <token>para</token>
-                    <token>antes</token>
-                </marker>
-                <!-- why is this here -->
-                <token regexp="yes">nossa|sua|aquela</token>
-            </pattern>
-            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
-            <example correction="antecipar">Vamos <marker>antecipar para antes</marker> nossa reunião.</example>
-        </rule>
-
-        <rule id="SUBIR_para_cima" name="🇧🇷 Subir" tone_tags="clarity">
-            <!-- IDEA shorten_it -->
-            <pattern>
-                <token inflected="yes">subir</token>
-                <token>para</token>
-                <token>cima</token>
-            </pattern>
-            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
-            <example correction="subir">Vamos <marker>subir para cima</marker>.</example>
-        </rule>
 
         <rule id="AVISO_BREVE" name="🇧🇷 Aviso prévio" tone_tags="professional">
             <pattern>
@@ -229,6 +114,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <message>Se &quot;aviso breve&quot; se refere a comunicação da rescisão do contrato de trabalho, substitua por <suggestion>aviso prévio</suggestion>.</message>
             <example correction="aviso prévio">O <marker>aviso breve</marker> é um direito.</example>
         </rule>
+
 
         <rule id='ESTIMAÇÃO_MÁXIMA_SEMELHANÇA_PT_BR' name="🇧🇷 Erro de tradução: 'estimação máxima verossimilhança" tone_tags="academic">
             <pattern>
@@ -243,6 +129,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <suggestion>verossimilhança</suggestion>
             <example correction='verossimilhança'>A estimativa de máxima <marker>semelhança</marker> é usada em Estatística.</example>
         </rule>
+
 
         <rule id='TAMBÉM_O_VERBO_PT_BR' name="🇧🇷 Evitar redundância de adjetivos" tone_tags="clarity">
             <pattern>
@@ -263,51 +150,6 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
             <example correction="esta também é">Eu fiz a formação MULTIBANCO que é obrigatória; <marker>esta também é obrigatória</marker>?</example>
         </rule>
 
-        <rule id='LHE_S_ME_TE_VOS_VERB' name="🇧🇷 Lhe(s)/me/te/vos + Verbo" tone_tags="formal">
-            <!--
-            Lhe amo muito. → Amo-lhe muito.
-            Te vejo amanhã na biblioteca. → Vejo-te amanhã na biblioteca.
-            Te vejo por aí. → Vejo-te por aí.
-            Me manda uma foto sua, por favor. → Manda-me uma foto sua, por favor.
-            -->
-            <pattern>
-                <token postag='SENT_START'/>
-                <marker>
-                    <!-- This doesn't have all the pronouns described in the thingy... -->
-                    <!-- TODO discuss! -->
-                    <token regexp='yes'>lhes?|vos</token>
-                    <token postag='VMIP[13]S0|VMM02S0' postag_regexp='yes'/>
-                </marker>
-            </pattern>
-            <message>Substitua por <suggestion><match no='3' case_conversion='startupper'/>-<match no="2" case_conversion="alllower"/></suggestion>.</message>
-            <example correction="Amo-lhes"><marker>Lhes amo</marker> muito.</example>
-        </rule>
-
-        <rule id='FAZER_DESPORTO' name="🇧🇷 Praticar desporto" tone_tags="formal">
-            <pattern>
-                <marker>
-                    <token inflected='yes'>fazer</token>
-                </marker>
-                <token min="0" regexp="yes">muito|pouco|algum|bastante|nenhum|mais|menos</token>
-                <token>desporto</token>
-            </pattern>
-            <message>Substitua por <suggestion><match no='1' postag='V.+' postag_regexp='yes'>praticar</match></suggestion>.</message>
-            <suggestion><match no='1' postag='V.+' postag_regexp='yes'>praticar</match></suggestion>
-            <example correction="praticar">Vou <marker>fazer</marker> muito desporto.</example>
-        </rule>
-
-        <rule id='FAZER_ESPORTE' name="🇧🇷 Praticar esporte" tone_tags="formal">
-            <pattern>
-                <marker>
-                    <token inflected='yes'>fazer</token>
-                </marker>
-                <token min="0" regexp="yes">muito|pouco|algum|bastante|nenhum|mais|menos</token>
-                <token>esporte</token>
-            </pattern>
-            <message>Substitua por <suggestion><match no='1' postag='V.+' postag_regexp='yes'>praticar</match></suggestion>.</message>
-            <suggestion><match no='1' postag='V.+' postag_regexp='yes'>praticar</match></suggestion>
-            <example correction="praticar">Vou <marker>fazer</marker> muito esporte.</example>
-        </rule>
 
         <rulegroup id="EMAIL" name="🇧🇷 E-mail (correio eletrônico)" tone_tags="formal">
             <rule>
@@ -329,53 +171,249 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
                 <example correction="Revistas eletrônicas"><marker>E-zines</marker> são "fanzines eletrônicas".</example>
             </rule>
         </rulegroup>
+
+
     </category>
 
-    <category id='FORMAL_SPEECH_PT_BR' name="🇧🇷 Linguagem Formal" type="register" tone_tags="formal">
-        <!-- COM A GENTE connosco/conosco -->
-        <rule id='COM_A_GENTE_CONNOSCO_CONOSCO_PT_BR' name="🇧🇷 Com a gente → Conosco" tags="picky">
-            <!-- IDEA shorten_it -->
-            <!--      Created by Tiago Santos and localised by Marco A.G.Pinto, Portuguese rule 2021-06-03 (17-MAR-2021+)      -->
-            <!--
-            Tu vens com a gente? → Tu vens conosco?
-            -->
-            <pattern>
-                <token>com</token>
-                <token>a</token>
-                <token>gente</token>
-            </pattern>
-            <message>O uso de &quot;com a gente&quot; é informal.</message>
-            <suggestion>conosco</suggestion>
-            <url>https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/connosco-com-a-gente-e-com-nos-no-portugues-europeu/26842</url>
-            <short>Linguagem informal</short>
-            <example correction="conosco">Ele veio <marker>com a gente</marker> para o revéillon.</example>
-        </rule>
 
-        <rule id='FORMAL_COM_NÓS_PT_BR' name="🇧🇷 Expressões 'com nós'">
-            <!-- IDEA shorten_it -->
-            <!--    Created by Tiago F. Santos, Portuguese rule, 2016-12-28      -->
-            <!-- MARCOAGPINTO 2021-06-09 (17-MAR-2021+) *START* -->
-            <!--
-            Ele veio com nós para o revéillon. → Ele veio conosco para o revéillon.
-            -->
+
+    <category id='FORMAL_SPEECH_PT_BR' name="🇧🇷🤵 Linguagem Formal" type='style' tone_tags='formal'>
+
+
+        <rule id='LHE_S_ME_TE_VOS_VERB' name="🇧🇷🤵 Pronome oblíquo no início da frase → ênclise" type='style' tone_tags='formal'>
+            <!-- Rewritten with ChatGPT 6.2, 2026-12-15 -->
+            <!-- Sentence-initial proclisis is common in Brazilian Portuguese.
+                 Prefer enclisis in formal writing.
+                 Future and conditional forms are excluded because they
+                 may require mesoclisis. -->
+
             <antipattern>
-                <token>com</token>
-                <token>nós</token>
-                <token postag='Z0.+|DI.+|PI.+' postag_regexp='yes'/>
-                <token postag='_PUNCT'/>
+                <token postag='SENT_START'/>
+                <token regexp='yes'>lhes?</token>
+                <token inflected='yes'>amar</token>
+                <example>Lhe amo muito.</example>
+                <example>Lhes amo muito.</example>
             </antipattern>
-            <!-- MARCOAGPINTO 2021-06-09 (17-MAR-2021+) *END* -->
+
             <pattern>
-                <token>com</token>
-                <token>nós</token>
+                <token postag='SENT_START'/>
+                <marker>
+                    <token regexp='yes'>lhes?|me|te|vos</token>
+                    <token postag='VMI[PIS][123][SP]0|VMM0[123][SP]0|VMSP3[SP]0' postag_regexp='yes'/>
+                </marker>
             </pattern>
-            <message>Será que quis dizer <suggestion>conosco</suggestion>?</message>
-            <url>https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/connosco-com-a-gente-e-com-nos-no-portugues-europeu/26842</url>
-            <short>Linguagem informal</short>
-            <example correction="conosco">Ele veio <marker>com nós</marker> para o revéillon.</example>
+            <message>Em textos formais, prefira a ênclise no início da frase: <suggestion><match no='3' case_conversion='startupper'/>-<match no='2' case_conversion='alllower'/></suggestion>.</message>
+            <example correction="Vejo-te"><marker>Te vejo</marker> amanhã na biblioteca.</example>
+            <example correction="Vejo-te"><marker>Te vejo</marker> por aí.</example>
+            <example correction="Manda-me"><marker>Me manda</marker> uma foto sua, por favor.</example>
+            <example correction="Desculpe-me"><marker>Me desculpe</marker> pelo atraso.</example>
+            <example correction="Disseram-me"><marker>Me disseram</marker> que você chegou.</example>
+            <example correction="Entreguei-lhe"><marker>Lhe entreguei</marker> o documento.</example>
+            <example correction="Enviei-lhes"><marker>Lhes enviei</marker> os documentos solicitados.</example>
+            <example correction="Agradeço-vos"><marker>Vos agradeço</marker> pela ajuda.</example>
+            <example correction="Parecia-me"><marker>Me parecia</marker> uma boa ideia.</example>
+
+            <!-- Imperative regression tests -->
+            <example correction="Dize-lhe"><marker>Lhe dize</marker> a verdade.</example>
+            <example correction="Faze-me"><marker>Me faze</marker> um favor.</example>
+            <example correction="Diga-me"><marker>Me diga</marker> a verdade.</example>
+            <example correction="Digam-me"><marker>Me digam</marker> o que aconteceu.</example>
+
+            <example>Eu te vejo amanhã na biblioteca.</example>
+            <example>Não me disseram nada.</example>
+            <example>Quem lhe entregou o documento?</example>
+            <example>Sempre me ajudaram.</example>
+            <example>Me avisará quando chegar.</example>
+            <example>Me avisaria se fosse necessário.</example>
+            <example>Te ver novamente foi maravilhoso.</example>
+            <example>Vejo-te amanhã na biblioteca.</example>
+            <example>Não me digas isso.</example>
+            <example>Dize-lhe a verdade.</example>
+            <example>Diga-me a verdade.</example>
         </rule>
 
-        <rulegroup id='DEPRECIATIVO_PT_BR' name="🇧🇷 Termos depreciativos" type="style" tags="picky">
+
+        <rule id='FAZER_ESPORTE_DESPORTO' name="🇧🇷🤵 Praticar esporte/desporto" type='style' tone_tags='formal'>
+            <!-- Rewritten and merged with ChatGPT 6.2, 2026-12-15 -->
+
+            <pattern>
+                <marker>
+                    <token inflected='yes'>fazer</token>
+                </marker>
+                <token min='0' regexp='yes'>muito|pouco|algum|bastante|nenhum|mais|menos</token>
+                <token regexp='yes'>esporte|desporto</token>
+            </pattern>
+            <message>Em textos formais, prefira <suggestion><match no='1' postag='V.+' postag_regexp='yes'>praticar</match></suggestion>.</message>
+            <example correction="praticar">Vou <marker>fazer</marker> muito esporte.</example>
+            <example correction="praticar">Vou <marker>fazer</marker> muito desporto.</example>
+            <example correction="pratico">Eu <marker>faço</marker> pouco esporte.</example>
+            <example correction="praticamos">Nós <marker>fazemos</marker> bastante desporto.</example>
+            <example correction="praticavam">Eles <marker>faziam</marker> esporte.</example>
+            <example correction="praticar">Devemos <marker>fazer</marker> mais desporto.</example>
+            <example>Devemos praticar mais esporte.</example>
+            <example>Eu faço muito exercício físico.</example>
+            <example>Ele gosta de assistir a programas de esporte.</example>
+        </rule>
+
+
+        <rulegroup id='FORMAL_COM_A_GENTE_COM_NÓS_PT_BR' name="🇧🇷🤵 Com a gente/com nós → Conosco" type='style' tone_tags='formal'>
+            <!-- IDEA shorten_it -->
+            <!-- Original rules created by Tiago F. Santos (2016/2021) -->
+            <!-- Localised by Marco A.G.Pinto in 2021 -->
+            <!-- Unified and enhanced with ChatGPT 6.2, 2026-12-15 -->
+
+            <url>https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/connosco-com-a-gente-e-com-nos-no-portugues-europeu/26842</url>
+            <short>Linguagem informal</short>
+
+            <rule tags='picky'> <!-- COM A GENTE -->
+
+                <!-- Preserve nominal complements introduced by contracted prepositions. -->
+                <!-- Exclude common temporal, modal and instrumental adjuncts. -->
+                <antipattern>
+                    <token>com</token>
+                    <token>a</token>
+                    <token>gente</token>
+                    <token regexp='yes'>do|da|dos|das</token>
+                    <token postag='NC.+|NP.+' postag_regexp='yes'>
+                        <exception regexp='yes'>manhã|tarde|noite|madrugada|dia|dias|forma|maneira|modo|jeito|início|começo|fim|carro|ônibus|trem|avião|barco|metrô|bicicleta|moto</exception>
+                    </token>
+                    <example>Ele conversou com a gente da aldeia.</example>
+                    <example>Ela falou com a gente do bairro.</example>
+                    <example>Ele trabalhou com a gente da empresa.</example>
+                </antipattern>
+
+                <!-- Preserve nominal complements introduced by "de"
+                     and followed by a proper noun. -->
+                <antipattern>
+                    <token>com</token>
+                    <token>a</token>
+                    <token>gente</token>
+                    <token>de</token>
+                    <token postag='NP.+' postag_regexp='yes'/>
+                </antipattern>
+
+                <!-- Preserve common nominal expressions with "de". -->
+                <antipattern>
+                    <token>com</token>
+                    <token>a</token>
+                    <token>gente</token>
+                    <token>de</token>
+                    <token regexp='yes'>bem|confiança|valor|respeito|origem|idade|paz|fé|talento|coragem|prestígio</token>
+                    <example>Ele gosta de conversar com a gente de bem.</example>
+                    <example>Ela trabalha com a gente de confiança.</example>
+                </antipattern>
+
+                <!-- Preserve relative clauses, but not cleft constructions. -->
+                <antipattern>
+                    <token>com
+                        <exception scope='previous' inflected='yes'>ser</exception>
+                    </token>
+                    <token>a</token>
+                    <token>gente</token>
+                    <token>que</token>
+                    <example>Ela falou com a gente que estava na praça.</example>
+                </antipattern>
+
+                <!-- Preserve the nominal meaning of "gente" with adjectives. -->
+                <antipattern>
+                    <token>com</token>
+                    <token>a</token>
+                    <token>gente</token>
+                    <token postag='AQ.+' postag_regexp='yes'/>
+                    <example>Ele gosta de conversar com a gente humilde.</example>
+                </antipattern>
+
+                <pattern>
+                    <token>com</token>
+                    <token>a</token>
+                    <token>gente</token>
+                </pattern>
+                <message>Em linguagem formal, prefira <suggestion>conosco</suggestion> quando se refere à primeira pessoa do plural.</message>
+                <example correction="conosco">Ele veio <marker>com a gente</marker> para a festa.</example>
+                <example correction="conosco">Você quer viajar <marker>com a gente</marker>?</example>
+                <example correction="conosco">Ela trabalhou <marker>com a gente</marker> durante vários anos.</example>
+                <example correction="conosco">Ele veio <marker>com a gente</marker> de carro.</example>
+                <example correction="conosco">Ela trabalhou <marker>com a gente</marker> de manhã.</example>
+                <example correction="conosco">Ele viajou <marker>com a gente</marker> de avião.</example>
+                <example correction="conosco">Foi <marker>com a gente</marker> que ela falou.</example>
+                <example>Ele veio conosco para a festa.</example>
+                <example>Ele gosta de conversar com gente inteligente.</example>
+            </rule>
+
+            <rule> <!-- COM NÓS -->
+
+                <!-- Preserve reinforced personal pronouns. -->
+                <antipattern>
+                    <token>com</token>
+                    <token>nós</token>
+                    <token regexp='yes'>mesmos|mesmas|próprios|próprias|todos|todas|ambos|ambas|outros|outras</token>
+                    <example>Ele precisa conversar com nós mesmos.</example>
+                    <example>Ela compartilhou a informação com nós todos durante a reunião.</example>
+                </antipattern>
+
+                <!-- Preserve specifying relative clauses with first-person plural verbs. -->
+                <!-- Exclude cleft constructions introduced by "ser". -->
+                <antipattern>
+                    <token>com
+                        <exception scope='previous' inflected='yes'>ser</exception>
+                    </token>
+                    <token>nós</token>
+                    <token>que</token>
+                    <token postag='R.+' postag_regexp='yes' min='0' max='2'/>
+                    <token postag='V...1P0' postag_regexp='yes'/>
+                    <example>Ele falou com nós que participamos do projeto.</example>
+                    <example>Ele falou com nós que também trabalhamos no projeto.</example>
+                    <example>Ele conversou com nós que não participamos da reunião.</example>
+                </antipattern>
+
+                <!-- Preserve numerals without requiring punctuation. -->
+                <antipattern>
+                    <token>com</token>
+                    <token>nós</token>
+                    <token postag='Z.+' postag_regexp='yes'/>
+                    <example>Ela quer viajar com nós dois amanhã.</example>
+                </antipattern>
+
+                <!-- Explicit protection for common numerals. -->
+                <antipattern>
+                    <token>com</token>
+                    <token>nós</token>
+                    <token regexp='yes'>dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez</token>
+                </antipattern>
+
+                <!-- Preserve nominal and adjectival complements. -->
+                <antipattern>
+                    <token>com</token>
+                    <token>nós</token>
+                    <token postag='NC.+|AQ.+' postag_regexp='yes'/>
+                    <example>Ele conversou com nós brasileiros.</example>
+                    <example>Utilizou uma corda com nós apertados.</example>
+                </antipattern>
+
+                <!-- Preserve "nós" as the plural of "nó". -->
+                <antipattern>
+                    <token regexp='yes'>cordas?|cordões|cordão|cabos?|fios?|barbantes?|linhas?|laços?</token>
+                    <token>com</token>
+                    <token>nós</token>
+                    <example>Utilizou uma corda com nós.</example>
+                </antipattern>
+
+                <pattern>
+                    <token>com</token>
+                    <token>nós</token>
+                </pattern>
+                <message>Em linguagem formal, prefira <suggestion>conosco</suggestion> quando o pronome não é acompanhado de uma expressão que o especifique ou reforce.</message>
+                <example correction="conosco">Ele veio <marker>com nós</marker> para a festa.</example>
+                <example correction="conosco">Você quer trabalhar <marker>com nós</marker>?</example>
+                <example correction="conosco">Ela falou <marker>com nós</marker> durante a reunião.</example>
+                <example correction="conosco">Foi <marker>com nós</marker> que ela falou.</example>
+                <example correction="conosco">É <marker>com nós</marker> que você precisa conversar.</example>
+                <example>Ele veio conosco para a festa.</example>
+            </rule>
+        </rulegroup>
+
+
+        <rulegroup id='DEPRECIATIVO_PT_BR' name="🇧🇷👎 Termos depreciativos" type="style" tags="picky">
             <!-- IDEA inclusive -->
             <rule>
                 <antipattern>
@@ -872,6 +910,149 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
                 <example correction="de forma mal feita">Ele fez tudo aquilo <marker>nas coxas</marker>.</example>
             </rule>
         </rulegroup>
+
+
     </category>
+
+
+
+    <category id='REDUNDANCY_PT_BR' name="🇧🇷💬 Pleonasmos/Redundância" type='style' tone_tags='clarity'>
+
+
+        <rule id="ENTRAR_DENTRO_BR" name="🇧🇷💬 Entrar" tone_tags="objective">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <token inflected="yes">entrar</token>
+                <token>dentro</token>
+            </pattern>
+            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
+            <example correction="Entrar"><marker>Entrar dentro</marker> na casa.</example>
+        </rule>
+
+
+        <rule id="EXPORTOU_PARA_FORA" name="🇧🇷💬 Exportou" tone_tags="objective">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <token inflected="yes">exportar</token>
+                <token>para</token>
+                <token>fora</token>
+            </pattern>
+            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
+            <example correction="exportou">O estado <marker>exportou para fora</marker> menos calçados este ano.</example>
+        </rule>
+
+
+        <rule id="ENCAROU_DE_FRENTE" name="🇧🇷💬 Encarou" tone_tags="objective">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <token inflected="yes">encarar</token>
+                <token>de</token>
+                <token>frente</token>
+            </pattern>
+            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
+            <example correction="encarou">O casal <marker>encarou de frente</marker> o problema.</example>
+        </rule>
+
+
+        <rule id="GELO_GELADO" name="🇧🇷💬 Gelo" tone_tags="clarity">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <token>gelo</token>
+                <token>gelado</token>
+            </pattern>
+            <message>Para evitar o pleonasmo, use simplesmente <suggestion>gelo</suggestion>.</message>
+            <example correction="gelo">Vendemos uma pedra de <marker>gelo gelado</marker>.</example>
+        </rule>
+
+
+        <rule id="GANHAR_Gratis" name="🇧🇷💬 Ganhar" tone_tags="clarity">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <token inflected="yes">ganhar</token>
+                <token>grátis</token>
+            </pattern>
+            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
+            <example correction="ganhar">Você vai <marker>ganhar grátis</marker> um livro.</example>
+        </rule>
+
+
+        <rule id="REPETIR_De_Novo" name="🇧🇷💬 Repetir" tone_tags="clarity">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <token inflected="yes">repetir</token>
+                <token>de</token>
+                <token>novo</token>
+            </pattern>
+            <message>Em alguns casos, esta expressão é um pleonasmo. Para evitá-lo, substitua por <suggestion>\1</suggestion>.</message>
+            <example correction="repetir">Você vai <marker>repetir de novo</marker> sua missão.</example>
+            <example correction="repetiremos">Mais uma vez, <marker>repetiremos de novo</marker> as instruções.</example>
+        </rule>
+
+
+        <rule id="PLANEJAR_Antecipadamente" name="🇧🇷💬 Planejar" tone_tags="clarity">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <token inflected="yes">planejar</token>
+                <token>antecipadamente</token>
+            </pattern>
+            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
+            <example correction="planejar">Vamos <marker>planejar antecipadamente</marker> como será feito.</example>
+        </rule>
+
+
+        <rule id="PEQUENOS_Detalhes" name="🇧🇷💬 Pequenos" tone_tags="clarity">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <token>pequenos</token>
+                <token>detalhes</token>
+            </pattern>
+            <message>Para evitar o pleonasmo, substitua por <suggestion>detalhes</suggestion>.</message>
+            <example correction="detalhes">Repare os <marker>pequenos detalhes</marker> do projeto.</example>
+        </rule>
+
+
+        <rule id="ELO_De_Ligacao" name="🇧🇷💬 Elo" tone_tags="clarity">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <token>elo</token>
+                <token>de</token>
+                <token>ligação</token>
+            </pattern>
+            <message>Para evitar o pleonasmo, substitua por <suggestion>elo</suggestion>.</message>
+            <example correction="elo">Eu e você temos um <marker>elo de ligação</marker>.</example>
+        </rule>
+
+
+        <rule id="ANTECIPAR_Para_Antes" name="🇧🇷💬 Antecipar" tone_tags="clarity">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <marker>
+                    <token inflected="yes">antecipar</token>
+                    <token>para</token>
+                    <token>antes</token>
+                </marker>
+                <!-- why is this here -->
+                <token regexp="yes">nossa|sua|aquela</token>
+            </pattern>
+            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
+            <example correction="antecipar">Vamos <marker>antecipar para antes</marker> nossa reunião.</example>
+        </rule>
+
+
+        <rule id="SUBIR_para_cima" name="🇧🇷💬 Subir" tone_tags="clarity">
+            <!-- IDEA shorten_it -->
+            <pattern>
+                <token inflected="yes">subir</token>
+                <token>para</token>
+                <token>cima</token>
+            </pattern>
+            <message>Para evitar o pleonasmo, substitua por <suggestion>\1</suggestion>.</message>
+            <example correction="subir">Vamos <marker>subir para cima</marker>.</example>
+        </rule>
+
+
+    </category>
+
+
 
 </rules>
